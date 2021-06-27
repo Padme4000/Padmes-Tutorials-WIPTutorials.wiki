@@ -8,9 +8,9 @@ LOD2 = lod.002
 LOD3 = lod.003
 LOD4 = lod.004
 
-So once you import the mesh into blender delete all but LOD0 (lod.000) and once you finish all edits make a new window and change it to text editor. If you downloaded my text click open, if you are copy and pasting copy and paste all but
-Notes: Change ratio depending on LOD you are working on
+So once you import the mesh into blender delete all but LOD0 (lod.000) and once you finish all edits make a new window and change it to text editor. If you downloaded my text click open, if you are copy and pasting copy and paste all but:
 
+> Notes: Change ratio depending on LOD you are working on
 > For me I do as so
 > LOD1 = 0.8
 > LOD2 = 0.7
