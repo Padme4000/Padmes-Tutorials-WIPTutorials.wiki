@@ -1,7 +1,5 @@
 For example creating a new Helmet, Armour, Casual for Shepard and their Crew that you don't want to be a replacement.
 
-This tutorial does presume you already know how to make your meshes and have your UPK's ready
-
 **What's the difference?**
 * A replacement replaces an already existing asset in a existing PCC, where a new asset will have its own PCC and be directed to the game as a new asset where it is needed. 
 
@@ -13,8 +11,8 @@ This tutorial does presume you already know how to make your meshes and have you
 
 First and foremost you want to create your DLC folder with ME3 Tweaks Mod Manager. Follow the beginning of this tutorial [here](https://github.com/ME3Tweaks/LegendaryExplorer/wiki/Mass-Effect-3-Tutorial:--Adding-Hair-to-the-Character-Creator) or use this one [here](https://me3tweaks.com/guides/creating_dlc_mods)
 
-Now create your mesh.
-If using blender 
+Now create your mesh. I won't show how to create your mesh itself, but here are instructions for import and export from blender
+
 this is the tool I use for import
 1. extract the tool
 2. In blender go to Edit > Preferences > Addons > Install
