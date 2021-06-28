@@ -33,3 +33,10 @@ this is the tool I use for import
 8. when exporting make sure to only have the mesh selected nothing else
 
 Then convert to UDK using [2015 Unreal Development Kit](https://www.indiedb.com/engines/unreal-development-kit/downloads/february-2015-unreal-development-kit-udk)
+
+Creating your PCC
+
+Editing your Default_DLC_MOD_MODNAMEHERE.bin to add your meshes to the game.
+1. Copy and paste your .bin into a unique folder. I have a folder I use purely for unpacking .bins
+2. Drag this copy over the ME3 Tweaks Mod Manager and it will unpack your .bin into a folder
+3. 
