@@ -33,11 +33,4 @@ Then convert to UDK using [2015 Unreal Development Kit](https://www.indiedb.com/
 6. save your mesh
 ![](https://i.imgur.com/jixpCf6.png)
 
-Creating your PCC
-1.Find a PCC you want to use as your base (for example BioG_HMF_HGR_SHP_R if making helmets)
-2. Either rename the PCC or make a new one using package editor.
-
-Editing your Default_DLC_MOD_MODNAMEHERE.bin to add your meshes to the game.
-1. Copy and paste your .bin into a unique folder. I have a folder I use purely for unpacking .bins
-2. Drag this copy over the ME3 Tweaks Mod Manager and it will unpack your .bin into a folder
-3. 
+Now you have your mesh in the correct format for importing into a PCC
