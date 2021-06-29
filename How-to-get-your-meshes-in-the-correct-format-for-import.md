@@ -12,6 +12,13 @@ this is the [tool](https://github.com/Befzz/blender3d_import_psk_psa) I use for 
 ![Step 6](https://i.imgur.com/mD7l6fM.png)
 _Figure 01_
 
+Quick Note on the scale of the meshes. So you'll know if you accidentally forgot to untick Scale Down
+Look at the blue circle on both images that is the Incorrect Size for making/editing models for Mass Effect.
+![](https://i.imgur.com/CLNTsEY.png)
+_Comparison 01_ Zoomed in on the incorrect size
+![](https://i.imgur.com/V8Tkt9a.png)
+_Comparison 02_Now zoomed out so you can see the correct size.
+
 [this](https://github.com/DarklightGames/io_export_psk_psa) is the tool I use to export as a psk from blender.
 1. To install this tool in latest blender unzip the download
 2. Go to your blender addons folder mine is C:\Program Files (x86)\Steam\steamapps\common\Blender\2.93\scripts\addons
