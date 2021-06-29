@@ -1,5 +1,6 @@
-Now create your mesh. I won't show how to create your mesh itself, but here are instructions for import and export from blender.
-All I will say it is best to import an existing game mesh to know the proper size proportions you need.
+In this tutorial I won't be showing you how to create your mesh itself, but here are instructions for import and export from blender. As well as using 2015 UDK Development kit to get your mesh into the UPK format.
+
+For creating your mesh though it is best to import an existing game mesh to know the proper size proportions you need. As well as having a skeleton to assign your mesh to, as well as weights.
 
 this is the [tool](https://github.com/Befzz/blender3d_import_psk_psa) I use for importing the games PSK's
 1. extract the tool
