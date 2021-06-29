@@ -36,18 +36,31 @@ _Comparison 02_
 Then convert to UDK using [2015 Unreal Development Kit Direct Download Link](https://www.indiedb.com/downloads/mirror/127947/123/b8a5f41f794b8ae4071306bc5bd3eafa/?referer=https%3A%2F%2Fgithub.com%2FPadme4000%2FPadmes-snippets%2Fwiki%2FHow-to-get-your-meshes-in-the-correct-format-for-import) and where it is [from](https://www.indiedb.com/engines/unreal-development-kit/downloads/february-2015-unreal-development-kit-udk)
 
 1. Drag your psk into the content browser. If it isn't already open press CTRL + SHIFT + F (See Figure 02)
+
 ![Step 1](https://i.imgur.com/7eNTcLl.png)
+
 _Figure 02_
+
 2. An import window will show (See Figure 03)
+
 3. Change Mypackage if you want (See Figure 03)
+
 ![Step 2 + 3](https://i.imgur.com/Jj8Yf1Y.png)
+
 _Figure 03_
+
 4. Click on the package name so in this case Mypackage (See Figure 04)
+
 5. Right click on your mesh and go to save (See Figure 04)
+
 ![Step 4 + 5](https://i.imgur.com/laeWsS0.png)
+
 _Figure 04_
+
 6. save your mesh (See Figure 05)
+
 ![Step 6](https://i.imgur.com/ETM5rMC.png)
+
 _Figure 05_
 
 Now you have your mesh in the correct format for importing into a PCC
