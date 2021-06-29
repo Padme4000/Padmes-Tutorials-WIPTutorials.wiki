@@ -9,7 +9,7 @@ this is the [tool](https://github.com/Befzz/blender3d_import_psk_psa) I use for 
 4. Click on the little box to the left of import/export Import Unreal Skeleton Mesh to turn it on. Should get a little tick
 5. now in import you should have an import option
 6. when importing do not have scale down ticked like the below image. Otherwise you end up with some very tiny meshes once in game. 
-![Step 6](![Step 6](https://i.imgur.com/mD7l6fM.png))
+![Step 6](https://i.imgur.com/mD7l6fM.png)
 
 [this](https://github.com/DarklightGames/io_export_psk_psa) is the tool I use to export as a psk from blender.
 1. To install this tool in latest blender unzip the download
@@ -27,7 +27,7 @@ Then convert to UDK using [2015 Unreal Development Kit Direct Download Link](htt
 ![Step 1](https://i.imgur.com/kqIArqx.png)
 2. An import window will show
 3. Change Mypackage if you want
-![Step 2 + 3](![Step 2 + 3](https://i.imgur.com/HTWW4GZ.png))
+![Step 2 + 3](https://i.imgur.com/HTWW4GZ.png)
 4. Click on the package name so in this case Mypackage
 5. Right click on your mesh and go to save
 ![Step 5](![Step 5](https://i.imgur.com/FKikNaP.png))
