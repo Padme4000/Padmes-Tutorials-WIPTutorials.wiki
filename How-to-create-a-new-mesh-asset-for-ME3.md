@@ -1,4 +1,4 @@
-For example creating a new Helmet, Armour, Casual for Shepard and their Crew that you don't want to be a replacement.
+For example creating a new Helmet, Armour, Casual for Shepard that you don't want to be a replacement.
 
 **What's the difference?**
 * A replacement replaces an already existing asset in a existing PCC, where a new asset will have its own PCC and be directed to the game as a new asset where it is needed. 
