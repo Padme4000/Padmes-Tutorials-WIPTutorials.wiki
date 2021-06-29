@@ -14,10 +14,14 @@ _Figure 01_
 
 Quick Note on the scale of the meshes. So you'll know if you accidentally forgot to untick Scale Down
 Look at the blue circle on both images that is the Incorrect Size for making/editing models for Mass Effect.
+
+Zoomed in on the incorrect size
 ![](https://i.imgur.com/CLNTsEY.png)
-_Comparison 01_ Zoomed in on the incorrect size
+_Comparison 01_
+
+Now zoomed out so you can see the correct size, with the small blue circle showing their size comparison
 ![](https://i.imgur.com/V8Tkt9a.png)
-_Comparison 02_Now zoomed out so you can see the correct size.
+_Comparison 02_
 
 [this](https://github.com/DarklightGames/io_export_psk_psa) is the tool I use to export as a psk from blender.
 1. To install this tool in latest blender unzip the download
