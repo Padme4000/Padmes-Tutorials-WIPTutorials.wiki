@@ -19,7 +19,7 @@ Zoomed in on the incorrect size
 ![](https://i.imgur.com/CLNTsEY.png)
 _Comparison 01_
 
-Now zoomed out so you can see the correct size, with the small blue circle showing their size comparison
+Now zoomed out so you can see the correct size, with the small blue circle showing the incorrect size to show a comparison
 ![](https://i.imgur.com/V8Tkt9a.png)
 _Comparison 02_
 
