@@ -2,6 +2,8 @@ In this tutorial I won't be showing you how to create your mesh itself, but here
 
 For creating your mesh though it is best to import an existing game mesh to know the proper size proportions you need. As well as having a skeleton to assign your mesh to, as well as weights.
 
+**Blender Import**
+
 this is the [tool](https://github.com/Befzz/blender3d_import_psk_psa) I use for importing the games PSK's
 1. extract the tool
 2. In blender go to Edit > Preferences > Addons > Install
@@ -22,6 +24,10 @@ _Comparison 01_
 Now zoomed out so you can see the correct size, with the small blue circle showing the incorrect size to show a comparison
 ![](https://i.imgur.com/V8Tkt9a.png)
 _Comparison 02_
+
+As you can see their is a major difference. I learnt this the hard way, my edits to Garrus' head ended up with his head being micro in game.
+
+**Blender Export**
 
 [this](https://github.com/DarklightGames/io_export_psk_psa) is the tool I use to export as a psk from blender.
 1. To install this tool in latest blender unzip the download
