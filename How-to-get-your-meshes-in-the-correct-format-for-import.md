@@ -8,7 +8,7 @@ this is the [tool](https://github.com/Befzz/blender3d_import_psk_psa) I use for 
 3. Find io_import_scene_unreal_psa_psk_280.py and click Install Addon
 4. Click on the little box to the left of import/export Import Unreal Skeleton Mesh to turn it on. Should get a little tick
 5. now in import you should have an import option
-6. when importing do not have scale down ticked like the below image (Figure 01). Otherwise you end up with some very tiny meshes once in game. 
+6. when importing do not have scale down ticked like the below image (See Figure 01). Otherwise you end up with some very tiny meshes once in game. 
 ![Step 6](https://i.imgur.com/mD7l6fM.png)
 _Figure 01_
 
