@@ -8,8 +8,9 @@ this is the [tool](https://github.com/Befzz/blender3d_import_psk_psa) I use for 
 3. Find io_import_scene_unreal_psa_psk_280.py and click Install Addon
 4. Click on the little box to the left of import/export Import Unreal Skeleton Mesh to turn it on. Should get a little tick
 5. now in import you should have an import option
-6. when importing do not have scale down ticked like the below image. Otherwise you end up with some very tiny meshes once in game. 
+6. when importing do not have scale down ticked like the below image (Figure 01). Otherwise you end up with some very tiny meshes once in game. 
 ![Step 6](https://i.imgur.com/mD7l6fM.png)
+_Figure 01_
 
 [this](https://github.com/DarklightGames/io_export_psk_psa) is the tool I use to export as a psk from blender.
 1. To install this tool in latest blender unzip the download
@@ -23,15 +24,19 @@ this is the [tool](https://github.com/Befzz/blender3d_import_psk_psa) I use for 
 
 Then convert to UDK using [2015 Unreal Development Kit Direct Download Link](https://www.indiedb.com/downloads/mirror/127947/123/b8a5f41f794b8ae4071306bc5bd3eafa/?referer=https%3A%2F%2Fgithub.com%2FPadme4000%2FPadmes-snippets%2Fwiki%2FHow-to-get-your-meshes-in-the-correct-format-for-import) and where it is [from](https://www.indiedb.com/engines/unreal-development-kit/downloads/february-2015-unreal-development-kit-udk)
 
-1. Drag your psk into the content browser. If it isn't already open press CTRL + SHIFT + F
+1. Drag your psk into the content browser. If it isn't already open press CTRL + SHIFT + F (See Figure 02)
 ![Step 1](https://i.imgur.com/7eNTcLl.png)
-2. An import window will show
-3. Change Mypackage if you want
+_Figure 02_
+2. An import window will show (See Figure 03)
+3. Change Mypackage if you want (See Figure 03)
 ![Step 2 + 3](https://i.imgur.com/Jj8Yf1Y.png)
-4. Click on the package name so in this case Mypackage
-5. Right click on your mesh and go to save
-![Step 5](https://i.imgur.com/laeWsS0.png)
-6. save your mesh
+_Figure 03_
+4. Click on the package name so in this case Mypackage (See Figure 04)
+5. Right click on your mesh and go to save (See Figure 04)
+![Step 4 + 5](https://i.imgur.com/laeWsS0.png)
+_Figure 04_
+6. save your mesh (See Figure 05)
 ![Step 6](https://i.imgur.com/ETM5rMC.png)
+_Figure 05_
 
 Now you have your mesh in the correct format for importing into a PCC
