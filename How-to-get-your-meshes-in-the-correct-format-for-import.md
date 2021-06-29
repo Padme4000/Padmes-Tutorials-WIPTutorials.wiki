@@ -29,7 +29,7 @@ Then convert to UDK using [2015 Unreal Development Kit](https://www.indiedb.com/
 3. Change Mypackage if you want
 4. Click on the package name so in this case Mypackage
 5. Right click on your mesh and go to save
-![](https://i.imgur.com/BHVXe1I.png)
+![](https://i.imgur.com/EJN2r31.png)
 6. save your mesh
 ![](https://i.imgur.com/jixpCf6.png)
 
