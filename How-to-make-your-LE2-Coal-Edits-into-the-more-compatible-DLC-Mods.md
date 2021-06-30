@@ -118,6 +118,8 @@ So this as my BioGame.ini would add these two outfits as armour. These are examp
  - bHideHead=False,bHideHair=False means the outfit won't hide the head or hair.
  - and again Id= has to be a Unique number
 
+So if I was happy with these I would save my BioGame.ini and then Deploy
+
 another example editing other lines is the ones for my [Increased Distance for Photo Mode](https://www.nexusmods.com/masseffectlegendaryedition/mods/332)
 
 > [SFXGame.BioPlayerController]
@@ -130,14 +132,53 @@ another example editing other lines is the ones for my [Increased Distance for P
 
 > +VehiclePhotoModeTetherDistance=100000.0
 
- - The first line is the location
+ - The first line is the Section/location in BioGame.ini
  - The second and third are removing the vanilla lines from the game
  - The fourth and fifth are adding them back in with my edits
 
 So
-+ = add a new entry
-- = delete an existing entry
+- minus sign = delete an existing entry
++ plus sign = add a new entry
+
 Using both together allows you to first remove a value and then replace it with your edited value
+As long as you use minus first with vanilla entry and then plus to add in your edited entry
+
+18. Now we are ready to test our mod in game before we think of releasing it (see Figure 14)
+    - Refresh the list in ME3 Tweaks Mod Manager
+    - Highlight your mod in the left panel
+    - Click on Apply Mod
+    - Click on start game and test your changes
+![](https://i.imgur.com/hSL63t0.png
+
+_Figure 14_
+
+19. If all is working, you are now ready to deploy your mod into a .7z so you can release it (see Figure 15)
+    - Right click your mod in the left panel
+    - Click Deploy mod to 7z file for distribution
+![](https://i.imgur.com/ZKMsB6U.png)
+
+_Figure 15_
+
+20. If everything is ticked on the window that pops up you are good to go and hit Deploy to .7z (see figure 16)
+![](https://i.imgur.com/RxsReFy.png)
+
+_Figure 16_
+
+21. Save the zip to your desired location and click save (see Figure 17)
+![](https://i.imgur.com/WLpOOdL.png)
+
+_Figure 17_
+
+22. Click yes on this pop window to take you to the pop up window that will let you upload the Mount Number, Mod name etc to the database (see Figure 18 + 19)
+![](https://i.imgur.com/5rFisIR.png)
+
+_Figure 18_
+
+![](https://i.imgur.com/8GTlNXv.png)
+
+_Figure 19_
+
+23. Congratulations your mod is now ready to be uploaded to Nexusmods. Can't wait to see what you make
 
 # Common things you will find in the Coalesced files
 
