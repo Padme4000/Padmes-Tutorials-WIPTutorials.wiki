@@ -1,6 +1,6 @@
 In this tutorial I won't be showing you how to create your mesh itself, but here are instructions for import and export from blender. As well as using 2015 UDK Development kit to get your mesh into the UPK format.
 
-For creating your mesh though it is best to import an existing game mesh to know the proper size proportions you need. As well as having a skeleton to assign your mesh to, as well as weights.
+For creating your mesh though it is best to import an existing game mesh to know the proper size proportions you need. As well as having a skeleton to assign your mesh to, as well as for making your weights.
 
 **Blender Import**
 
@@ -25,7 +25,7 @@ Now zoomed out so you can see the correct size, with the small blue circle showi
 ![](https://i.imgur.com/V8Tkt9a.png)
 _Comparison 02_
 
-As you can see their is a major difference. I learnt this the hard way, my edits to Garrus' head ended up with his head being micro in game.
+As you can see there is a major difference. I learnt this the hard way, my edits to Garrus' head ended up with his head being micro in game. Funny but it confused me for awhile as I couldn't see it, so assumed the mesh wasn't working. Then I spotted a little line going from the neck. Looked closer with flycam and there it was micro Garrus head.
 
 **Blender Export**
 
