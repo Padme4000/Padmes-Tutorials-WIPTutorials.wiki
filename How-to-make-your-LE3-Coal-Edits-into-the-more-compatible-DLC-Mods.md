@@ -26,13 +26,31 @@ _Figure 03_
    - For me it is in C:\Program Files (x86)\Origin Games\Mass Effect Legendary Edition\Game\ME3\BioGame\CookedPCConsole
 2. Copy it into a folder preferably not your DLC folder
    - For example I put it in D:\MELE\Coalesced Edits
-3. Rename the Coalesced.bin just so you know which one it is. So I renamed mine LE3Coalesced.bin
-4. Now drag the LE3Coalesced.bin over the ME3 Tweaks Window (see Figure 04)
-![](https://i.imgur.com/ZveDaEq.png)
+3. Rename the Coalesced.bin just so you know which one it is. So I renamed mine LE3Coalesced.bin (see Figure 04)
+![](blob:https://imgur.com/29216c1b-9da5-4dac-9a79-aa10f9ee34f1)
 
 _Figure 04_
 
+4. Now drag and drop the LE3Coalesced.bin over the ME3 Tweaks Window (see Figure 05)
+![](https://i.imgur.com/ZveDaEq.png)
 
+_Figure 05_
+
+5. you should now have a unpacked folder named LE3Coalesced if you named it like mine (see Figure 06)
+![](https://i.imgur.com/dszPlNx.png)
+
+_Figure 06_
+
+6. The folder should have BioGame.ini etc (see Figure 07)
+![](https://i.imgur.com/KTpNmqp.png)
+
+_Figure 07_
+
+7. Now in your DLC folder CookedPCConsole drag your .bin over the ME3 Tweaks Window (see Figure 08) like we did for the LE3Coalesced.bin (see Figure 05)
+   - mine is D:\MELE\ME3TweaksModManager\mods\LE3\LE3 Increased Distance for Photo Mode\DLC_MOD_LE3PhotoEdits\CookedPCConsole
+![](https://i.imgur.com/kNDIjQa.png)
+
+_Figure 08_
 
 **Common Terminology used in LE3 Coalesced Files**
 
