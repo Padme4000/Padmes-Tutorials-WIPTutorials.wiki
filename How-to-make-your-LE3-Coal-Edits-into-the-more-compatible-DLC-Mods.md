@@ -58,19 +58,19 @@ _Figure 08_
 
 _Figure 09_
 
-10. Now we can pick what we want to edit, look through the files till you find what you want to find. For the sake of this tutorial I will be showing photomodetetherdistance like I did in my [Increased Distance for Photo Mode](https://www.nexusmods.com/masseffectlegendaryedition/mods/332) so lets open the BioGame.ini
+10. Now we can pick what we want to edit, look through the files till you find what you want to find. For the sake of this tutorial I will be showing photomodetetherdistance like I did in my [Increased Distance for Photo Mode](https://www.nexusmods.com/masseffectlegendaryedition/mods/332) so lets open the BioGame.xml
  - When editing Coal files or anything that has long lines in Notepad++ I find it useful to turn on Word Wrap.
  - Go to View then click on Word Wrap (see Figure 10)
 ![](https://i.imgur.com/UgI1VUD.png)
 
 _Figure 10_
 
-11. This is what it looks like when we first open our LE3 BioGame.ini (see Figure 11)
+11. This is what it looks like when we first open our LE3 BioGame.xml (see Figure 11)
 ![](https://i.imgur.com/ggjec61.png)
 
 _Figure 11_
 
-12. Now let's open the LE3Coalesced unpacked BioGame.ini and locate what you want to edit (see Figure 12)
+12. Now let's open the LE3Coalesced unpacked BioGame.xml and locate what you want to edit (see Figure 12)
     - So we'll find that the property photomodetetherdistance (2) falls under is the section sfxgame.bioplayercontroller (1)
 ![](https://i.imgur.com/FO8WQza.png)
 
@@ -96,7 +96,7 @@ _Figure 12_
 
 _Figure 13_
 
-15. Now if we have finished our edits save the BioGame.ini 
+15. Now if we have finished our edits save the BioGame.xml 
 16. Drag and drop the Default_DLC_MOD_YOURMODNAME.xml over ME3Tweaks Mod Manager (see Figure 05)
 17. You should now have Default_DLC_MOD_YOURMODNAME.bin in your unpacked folder (see Figure 14)
 ![](https://i.imgur.com/MOEJG0O.png)
