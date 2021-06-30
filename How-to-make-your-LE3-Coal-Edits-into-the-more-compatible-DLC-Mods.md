@@ -46,11 +46,45 @@ _Figure 06_
 
 _Figure 07_
 
-7. Now in your DLC folder CookedPCConsole drag your .bin over the ME3 Tweaks Window (see Figure 08) like we did for the LE3Coalesced.bin (see Figure 05)
-   - mine is D:\MELE\ME3TweaksModManager\mods\LE3\LE3 Increased Distance for Photo Mode\DLC_MOD_LE3PhotoEdits\CookedPCConsole
-![](https://i.imgur.com/kNDIjQa.png)
+7. Now in your DLC folder CookedPCConsole copy your .bin 
+   - mine is in D:\MELE\ME3TweaksModManager\mods\LE3\LE3 Increased Distance for Photo Mode\DLC_MOD_LE3PhotoEdits\CookedPCConsole
+![](https://i.imgur.com/ORVgjyy.png)
 
 _Figure 08_
+
+8. Now drag and drop your Default_DLC_MOD_YOURMODNAMEHERE.bin over the ME3 Tweaks Window like we did for the LE3Coalesced.bin (see Figure 05)
+9. Your unpacked DLC bin should look like this (see Figure 09)
+![](https://i.imgur.com/QDR2eJS.png)
+
+_Figure 09_
+
+10. Now we can pick what we want to edit, look through the files till you find what you want to find. For the sake of this tutorial I will be first showing photomodetetherdistance like I did in my [Increased Distance for Photo Mode](https://www.nexusmods.com/masseffectlegendaryedition/mods/332) so lets open the BioGame.ini
+ - When editing Coal files or anything that has long lines in Notepad++ I find it useful to turn on Word Wrap.
+ - Go to View then click on Word Wrap (see Figure 10)
+![](https://i.imgur.com/UgI1VUD.png)
+
+_Figure 10_
+
+11. This is what it looks like when we first open our LE3 BioGame.ini (see Figure 11)
+![](https://i.imgur.com/ggjec61.png)
+
+_Figure 11_
+
+12. Now let's open the LE3Coalesced unpacked BioGame.ini and locate what you want to edit (see Figure 12)
+    - So we'll find that the section that photomodetetherdistance falls under is sfxgame.bioplayercontroller
+![](blob:https://imgur.com/89a0d3f4-31e1-4250-9933-5b1c91dde658)
+
+_Figure 12_
+
+13. So in our DLC BioGame.ini under <CoalesceAsset id="BioGame" name="biogame.ini" source="..\..\biogame\config\biogame.ini"> we copy 
+		<Section name="sfxgame.bioplayercontroller">
+ - and edit the <Sections/> to </Sections>
+ - So we get
+> <?xml version="1.0" encoding="utf-8"?>
+> <CoalesceAsset id="BioGame" name="biogame.ini" source="..\..\biogame\config\biogame.ini">
+> 		<Section name="sfxgame.bioplayercontroller">
+> 	</Sections>
+> </CoalesceAsset>
 
 **Common Terminology used in LE3 Coalesced Files**
 
