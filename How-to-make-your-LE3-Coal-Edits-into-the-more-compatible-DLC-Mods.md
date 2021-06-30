@@ -9,8 +9,7 @@ _Figure 01_
 
 2. Fill in the DLC mod form (See Figure 02) further explanations can be found by hovering over the red exclamation points
    - Right side shows used Mount Numbers from the games as well as Mount Numbers used by mods. 
-   - Remember the list needs updating for mods, so may be a good idea downloading others mods to make sure that you know what mount number they use
-   - So you can use a unique number
+   - Remember Mount number, TKL number have to be a unique number
 ![](https://i.imgur.com/1raWWJG.png)
 
 _Figure 02_
