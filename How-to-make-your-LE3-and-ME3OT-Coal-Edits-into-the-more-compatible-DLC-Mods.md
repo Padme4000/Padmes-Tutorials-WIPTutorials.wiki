@@ -166,12 +166,17 @@ bHasBreather=True or bHasBreather=False
 PlotFlag=-1 
  - when the PlotFlag is -1 it dictates to the game that the item/outfit should be in the locker as soon as you can access the locker
 
-You thought this was finished didn't you? xD So I decided to add a little example picture of what adding an outfit to LE3 Fullarmour would look like if you wanted to have no radio on, so it won't hide the head or hair as well. And then explain some of the extra information needed. Hopefully this will come in handy in the future for adding outfits rather than replacing them.
+**You thought this was finished didn't you? xD**
+
+So I decided to add a little example picture of what adding an outfit to LE3 Fullarmour would look like if you wanted to have no radio on, so it won't hide the head or hair as well. And then explain some of the extra information needed. Hopefully this will come in handy in the future for adding outfits rather than replacing them.
 
 ![](https://i.imgur.com/L8RdorU.png)
 
 So the (Mesh=(Male="BIOG_HMM_ARM_CTH_R.CTHa.HMM_ARM_CTHa_MDL",Female="biog_hmf_arm_cth_r.CTHa.HMF_ARM_CTHa_MDL")
  - defines what mesh this slot uses. So for this it is the Alliance Uniform for both Male Shep and Female Shep
+ - BIOG_HMM_ARM_CTH_R is the location
+ - .CTHa. is the subfolder in the PCC
+ - HMM_ARM_CTHa_MDL is the model/mesh
 
 GameEffects=("SFXGameContent.SFXGameEffect_PartBasedArmor_AmmoCapacityBonus","SFXGameContent.SFXGameEffect_PartBasedArmor_AmmoCapacityBonus","SFXGameContent.SFXGameEffect_PartBasedArmor_WeaponDamageBonus","SFXGameContent.SFXGameEffect_PartBasedArmor_ShieldBonus","SFXGameContent.SFXGameEffect_PartBasedArmor_HealthBonus")
  - This bit defines what bonuses the armour has, which I just copied from another full body armour
