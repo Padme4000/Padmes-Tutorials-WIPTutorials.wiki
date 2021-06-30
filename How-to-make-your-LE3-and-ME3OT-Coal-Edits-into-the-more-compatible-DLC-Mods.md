@@ -1,6 +1,6 @@
 Whether you're updating your coalesced edits into the DLC mod format or someone just wanting to make their own DLC coal edits. I hope this tutorial will help you. This page is for LE3 though will work for ME3 OT too.
 
-First we have to make our DLC mod using [ME3 Tweaks Mod Manager](https://www.nexusmods.com/masseffectlegendaryedition/mods/2)
+# First we have to make our DLC mod using [ME3 Tweaks Mod Manager](https://www.nexusmods.com/masseffectlegendaryedition/mods/2)
 
 1. Go to tools > Generate new DLC Mod Starter Kit > Pick the game you're making it for. (See Figure 01)
 ![](https://i.imgur.com/OZd7oox.png)
@@ -20,7 +20,7 @@ _Figure 02_
 
 _Figure 03_
 
-*LE3 DLC Coal Mods*
+# *LE3 DLC Coal Mods*
 
 1. First you want to unpack the games Coalesced.bin so you have a base to go off of. 
    - For me it is in C:\Program Files (x86)\Origin Games\Mass Effect Legendary Edition\Game\ME3\BioGame\CookedPCConsole
@@ -90,7 +90,8 @@ _Figure 12_
  - Add Value type="4">1000.0 (Here we are adding the vanilla value type but changing it from 2 to 4 to remove it so we can add our new edits)
  - Add Value type="3">100000.0 (Here we are adding the value we want to add so the value type is 3 and changed 1000 to 100000)
  - Add /Property
- - Add /Sections 
+ - Add /Sections
+
 ![](https://i.imgur.com/0LjmdP3.png)
 
 _Figure 13_
@@ -152,7 +153,7 @@ True
 False
  - whether an action is inactive
 
-**If you are adding Armours/Casuals these values will come in handy:**
+# **If you are adding Armours/Casuals these values will come in handy:**
 
 bHideHead=True or bHideHead=False
  - If false the head is not hidden, if true the head is hidden.
@@ -166,7 +167,7 @@ bHasBreather=True or bHasBreather=False
 PlotFlag=-1 
  - when the PlotFlag is -1 it dictates to the game that the item/outfit should be in the locker as soon as you can access the locker
 
-**You thought this was finished didn't you? xD**
+# Little Bit extra information for adding/editing armour/casuals
 
 So I decided to add a little example picture of what adding an outfit to LE3 Fullarmour would look like if you wanted to have no radio on, so it won't hide the head or hair as well. And then explain some of the extra information needed. Hopefully this will come in handy in the future for adding outfits rather than replacing them.
 
