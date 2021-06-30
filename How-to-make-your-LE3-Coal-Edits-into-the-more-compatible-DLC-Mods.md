@@ -41,7 +41,7 @@ _Figure 05_
 
 _Figure 06_
 
-6. The folder should have BioGame.ini etc (see Figure 07)
+6. The folder should have BioGame.xml etc (see Figure 07)
 ![](https://i.imgur.com/KTpNmqp.png)
 
 _Figure 07_
