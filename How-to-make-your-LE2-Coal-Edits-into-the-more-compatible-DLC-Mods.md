@@ -170,6 +170,7 @@ _Figure 16_
 _Figure 17_
 
 22. Click yes on this pop window to take you to the pop up window that will let you upload the Mount Number, Mod name etc to the database (see Figure 18 + 19)
+
 ![](https://i.imgur.com/5rFisIR.png)
 
 _Figure 18_
