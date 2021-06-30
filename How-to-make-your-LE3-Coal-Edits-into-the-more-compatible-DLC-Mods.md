@@ -134,14 +134,15 @@ _Figure 18_
 
 _Figure 19_
 
-23. Click yes on this pop window to take you to the pop up window that will let you upload the Mount Number, Mod name etc to the database (see Figure 19 + 20)
+23. Click yes on this pop window to take you to the pop up window that will let you upload the Mount Number, Mod name etc to the database (see Figure 20 + 21)
+
 ![](https://i.imgur.com/5rFisIR.png)
 
-_Figure 19_
+_Figure 20_
 
 ![](https://i.imgur.com/8GTlNXv.png)
 
-_Figure 20_
+_Figure 21_
 
 24. Congratulations your mod is now ready to be uploaded to Nexusmods. Can't wait to see what you make
 
