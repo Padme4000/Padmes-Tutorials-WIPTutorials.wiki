@@ -31,12 +31,12 @@ _Figure 03_
 _Figure 04_
 
 4. Now drag and drop the Vanilla LE3Coalesced.bin over the ME3 Tweaks Window (see Figure 05)
-![](https://i.imgur.com/uVxzbhl.png)
+![](https://i.imgur.com/E6M5uty.png)
 
 _Figure 05_
 
 5. you should now have a unpacked folder named LE3Coalesced if you named it like mine (see Figure 06)
-![](https://i.imgur.com/dszPlNx.png)
+![](https://i.imgur.com/uVxzbhl.png)
 
 _Figure 06_
 
