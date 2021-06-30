@@ -1,6 +1,6 @@
 Whether you're updating your coalesced edits into the DLC mod format or someone just wanting to make their own DLC coal edits. I hope this tutorial will help you. This page is for LE2 though will work for ME2 OT too.
 
-First we have to make our DLC mod using [ME3 Tweaks Mod Manager](https://www.nexusmods.com/masseffectlegendaryedition/mods/2)
+# First we have to make our DLC mod using [ME3 Tweaks Mod Manager](https://www.nexusmods.com/masseffectlegendaryedition/mods/2)
 
 1. Go to tools > Generate new DLC Mod Starter Kit > Pick the game you're making it for. (See Figure 01 example used is LE2)
 ![](https://i.imgur.com/CY0ppvx.png)
@@ -20,7 +20,7 @@ _Figure 02_
 
 _Figure 03_
 
-*LE2 DLC Coal Mods*
+# *LE2 DLC Coal Mods*
 
 1. First you want to unpack the games Coalesced_INT.bin so you have a base to go off of. 
    - For me it is in C:\Program Files (x86)\Origin Games\Mass Effect Legendary Edition\Game\ME2\BioGame\CookedPCConsole
@@ -87,7 +87,16 @@ _Figure 13_
 
 16. For this tutorial we will add one outfit to Casuals under [SFXGame.SFXPawn_Player]
 
-**Common things you will find in the Coalesced files**
+So copy and paste one from the vanilla BioGame.ini. For example
+> [SFXGame.SFXPawn_Player]
+CasualAppearances=(Mesh=(Male="BIOG_HMM_ARM_CTH_R.CTHb.HMM_ARM_CTHb_MDL",MaleMaterialOverride="BIOG_HMM_ARM_CTH_R.CTHb.HMM_ARM_CTHb_MAT_7a",Female="BIOG_HMF_ARM_CTH_R.CTHb.HMF_ARM_CTHb_MDL",FemaleMaterialOverride="BIOG_HMF_ARM_CTH_R.CTHb.HMF_ARM_CTHb_MAT_6a"),Id=0,PlotFlag=-1,Type=CustomizableType_Torso)
+
+Now first before we go editing it, I want to explain each section we have here. 
+> (Mesh=(Male="BIOG_HMM_ARM_CTH_R.CTHb.HMM_ARM_CTHb_MDL",MaleMaterialOverride="BIOG_HMM_ARM_CTH_R.CTHb.HMM_ARM_CTHb_MAT_7a",Female="BIOG_HMF_ARM_CTH_R.CTHb.HMF_ARM_CTHb_MDL",FemaleMaterialOverride="BIOG_HMF_ARM_CTH_R.CTHb.HMF_ARM_CTHb_MAT_6a")
+ - This section shows what mesh it is and what material the mesh uses. Casual appearances are the only ones material override works on
+ - So for other things such as fullbodyappearances a material override will not override the base material the mesh uses
+
+# Common things you will find in the Coalesced files
 
 True
  - whether an action is active
