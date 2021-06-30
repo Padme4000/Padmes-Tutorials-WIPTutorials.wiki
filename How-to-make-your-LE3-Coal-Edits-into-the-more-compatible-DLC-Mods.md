@@ -179,7 +179,7 @@ So the (Mesh=(Male="BIOG_HMM_ARM_CTH_R.CTHa.HMM_ARM_CTHa_MDL",Female="biog_hmf_a
  - .CTHa. is the subfolder in the PCC
  - HMM_ARM_CTHa_MDL is the model/mesh
 
-GameEffects=("SFXGameContent.SFXGameEffect_PartBasedArmor_AmmoCapacityBonus","SFXGameContent.SFXGameEffect_PartBasedArmor_AmmoCapacityBonus","SFXGameContent.SFXGameEffect_PartBasedArmor_WeaponDamageBonus","SFXGameContent.SFXGameEffect_PartBasedArmor_ShieldBonus","SFXGameContent.SFXGameEffect_PartBasedArmor_HealthBonus")
+> GameEffects=("SFXGameContent.SFXGameEffect_PartBasedArmor_AmmoCapacityBonus","SFXGameContent.SFXGameEffect_PartBasedArmor_AmmoCapacityBonus","SFXGameContent.SFXGameEffect_PartBasedArmor_WeaponDamageBonus","SFXGameContent.SFXGameEffect_PartBasedArmor_ShieldBonus","SFXGameContent.SFXGameEffect_PartBasedArmor_HealthBonus")
  - This bit defines what bonuses the armour has, which I just copied from another full body armour
 
 Id=140012,Name=711024,Description=711025,PlotFlag=-1,Type=CustomizableType_Torso
