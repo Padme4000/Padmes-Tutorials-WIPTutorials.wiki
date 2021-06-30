@@ -1,4 +1,4 @@
-Whether you're updating your coalesced edits into the DLC mod format or someone just wanting to make their own DLC coal edits. I hope this tutorial will help you.
+Whether you're updating your coalesced edits into the DLC mod format or someone just wanting to make their own DLC coal edits. I hope this tutorial will help you. This page is for LE2 though will work for ME2 OT too.
 
 First we have to make our DLC mod using [ME3 Tweaks Mod Manager](https://www.nexusmods.com/masseffectlegendaryedition/mods/2)
 
@@ -19,8 +19,6 @@ _Figure 02_
 ![](https://i.imgur.com/N6utNEk.png)
 
 _Figure 03_
-
-So now it depends on the game you're playing how you will make your coal edits. Let's start with LE2
 
 *LE2 DLC Coal Mods*
 
@@ -62,14 +60,71 @@ _Figure 08_
 11. Now go back to your folder and double click your LE2Unpack.bat, you should now get a folder called LE2Unpacked (see Figure 09)
 ![](https://i.imgur.com/NO08KtZ.png)
 
+_Figure 09_
+
+12. Look through the unpacked data to find what you want to edit, remove or add to (see Figure 10)
+ - I will be showing editing/adding to the BioGame.ini
+
+![](https://i.imgur.com/gaiqSQS.png)
+
 _Figure 10_
 
-*LE3 DLC Coal Mods*
+13. Create a new text file in your DLC folder and rename it BioGame.ini (see Figure 11)
+![](https://i.imgur.com/GpupN2q.png)
 
-1. First you want to unpack the games Coalesced.bin so you have a base to go off of. 
-   - For me it is in C:\Program Files (x86)\Origin Games\Mass Effect Legendary Edition\Game\ME3\BioGame\CookedPCConsole
-2. Copy it into a folder preferably not your DLC folder
-   - For example I put it in D:\MELE\Coalesced Edits
-3. Rename the Coalesced.bin just so you know which one it is. So I renamed mine LE3Coalesced.bin
-4. Now drag the LE3Coalesced.bin over the ME3 Tweaks Window (see Figure 0)
-![](https://i.imgur.com/A5FrxBE.png)
+_Figure 11_
+
+14. Copy the header of the info you are editing or adding to, to your DLC BioGame.ini (see Figure 12)
+
+
+_Figure 12_
+
+15. For this example I am using [SFXGame.SFXPawn_Player] (see Figure 13)
+    - This is an area you will find clothing, armour, tints, scars for example 
+![](https://i.imgur.com/GpupN2q.png)
+
+_Figure 13_
+
+16. For this tutorial we will add one outfit to Casuals under [SFXGame.SFXPawn_Player]
+
+**Common things you will find in the Coalesced files**
+
+True
+ - whether an action is active
+
+False
+ - whether an action is inactive
+
+**Common Things you will find in [SFXGame.SFXPawn_Player] section**
+
+CasualAppearances
+ - This is where Casual Appearances get referenced
+
+TorsoAppearances
+ - This is where Torso armour Appearances get referenced
+
+ShoulderAppearances
+ - This is where Shoulder armour Appearances get referenced
+
+ArmAppearances
+ - This is where arm parts of armour Appearances get referenced
+
+LegAppearances
+ - This is where leg parts of armour Appearances get referenced
+
+HelmetAppearances
+ - this is where helmets get referenced
+
+FullBodyAppearances
+ - this is where full body armours get referenced
+
+**If you are adding to Armours these values will come in handy:**
+
+bHideHead=True or bHideHead=False
+ - If false the head is not hidden, if true the head is hidden.
+
+bHideHair=True or bHideHair=False
+ - If false the hair is not hidden, if true the hair is hidden.
+
+bHasBreather=True or bHasBreather=False
+ - If false the breather or better known as the radio is not on. If true the breather/radio is on.
