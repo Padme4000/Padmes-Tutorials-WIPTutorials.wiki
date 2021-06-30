@@ -21,17 +21,17 @@ _Figure 03_
 
 # *LE3 DLC Coal Mods*
 
-1. First you want to unpack the games Coalesced.bin so you have a base to go off of. 
+1. First you want to unpack the games vanilla Coalesced.bin so you have a base to go off of. 
    - For me it is in C:\Program Files (x86)\Origin Games\Mass Effect Legendary Edition\Game\ME3\BioGame\CookedPCConsole
 2. Copy it into a folder preferably not your DLC folder
-   - For example I put it in D:\MELE\Coalesced Edits
+   - For example I put it in D:\MELE\LE3 Coalesced Edits LE3
 3. Rename the Coalesced.bin just so you know which one it is. So I renamed mine LE3Coalesced.bin (see Figure 04)
-![](blob:https://imgur.com/29216c1b-9da5-4dac-9a79-aa10f9ee34f1)
+![](https://i.imgur.com/Hpo6mwm.png)
 
 _Figure 04_
 
-4. Now drag and drop the LE3Coalesced.bin over the ME3 Tweaks Window (see Figure 05)
-![](https://i.imgur.com/ZveDaEq.png)
+4. Now drag and drop the Vanilla LE3Coalesced.bin over the ME3 Tweaks Window (see Figure 05)
+![](https://i.imgur.com/uVxzbhl.png)
 
 _Figure 05_
 
@@ -45,43 +45,43 @@ _Figure 06_
 
 _Figure 07_
 
-7. Now in your DLC folder CookedPCConsole copy your .bin 
+7. Now in your Default_DLC_MOD_YOURMODNAMEHERE folder CookedPCConsole copy your Default_DLC_MOD_YOURMODNAMEHERE.bin this is your DLC's coalesced file 
    - mine is in D:\MELE\ME3TweaksModManager\mods\LE3\LE3 Increased Distance for Photo Mode\DLC_MOD_LE3PhotoEdits\CookedPCConsole
 ![](https://i.imgur.com/ORVgjyy.png)
 
 _Figure 08_
 
-8. Now drag and drop your Default_DLC_MOD_YOURMODNAMEHERE.bin over the ME3 Tweaks Window like we did for the LE3Coalesced.bin (see Figure 05)
-9. Your unpacked DLC bin should look like this (see Figure 09)
+8. Now drag and drop your Default_DLC_MOD_YOURMODNAMEHERE.bin over the ME3 Tweaks Window like we did for the vanilla LE3Coalesced.bin (see Figure 05)
+9. Your unpacked Default_DLC_MOD_YOURMODNAMEHERE.bin should look like this (see Figure 09)
 ![](https://i.imgur.com/QDR2eJS.png)
 
 _Figure 09_
 
 10. Now we can pick what we want to edit, look through the files till you find what you want to find. For the sake of this tutorial I will be showing photomodetetherdistance like I did in my [Increased Distance for Photo Mode](https://www.nexusmods.com/masseffectlegendaryedition/mods/332) so lets open the BioGame.xml
- - When editing Coal files or anything that has long lines in Notepad++ I find it useful to turn on Word Wrap.
+ - When editing vanilla or edited Coal files or anything that has long lines in Notepad++ I find it useful to turn on Word Wrap.
  - Go to View then click on Word Wrap (see Figure 10)
 ![](https://i.imgur.com/UgI1VUD.png)
 
 _Figure 10_
 
-11. This is what it looks like when we first open our LE3 BioGame.xml (see Figure 11)
+11. This is what it looks like when we first open our Vanilla unedited LE3 BioGame.xml (see Figure 11)
 ![](https://i.imgur.com/ggjec61.png)
 
 _Figure 11_
 
-12. Now let's open the LE3Coalesced unpacked BioGame.xml and locate what you want to edit (see Figure 12)
+12. Now let's open the vanilla uniedted LE3Coalesced unpacked BioGame.xml and locate what you want to edit (see Figure 12)
     - So we'll find that the property photomodetetherdistance (2) falls under is the section sfxgame.bioplayercontroller (1)
 ![](https://i.imgur.com/FO8WQza.png)
 
 _Figure 12_
 
-13. So first we need to understand some the type/value type:
+13. So first we need to understand some stuff the type/value type:
  - Value type="2"
    - this is found in LE3/ME3 Coalesced files and is usually the default value. As you will see with the photomodetetherdistance type
 
- - Values we will use in LE3/ME3 Coalesced edits
+ - Values we will use in our edited LE3/ME3 Coalesced edits so to our Default_DLC_MOD_YOURMODNAMEHERE.bin 
    - 4 = Removes the line you are referencing. Must be vanilla in order to be removed
-   - 3 = Adds the line you have written
+   - 3 = Adds the line you have written/edited
 
 14. So in our DLC BioGame.xml (see Figure 13)
  - We want to add the sfxgame.bioplayercontroller section under Sections
@@ -95,9 +95,9 @@ _Figure 12_
 
 _Figure 13_
 
-15. Now if we have finished our edits save the BioGame.xml 
+15. Now if we have finished our edits save the edited BioGame.xml from our unpacked Default_DLC_MOD_YOURMODNAMEHERE.bin folder
 16. Drag and drop the Default_DLC_MOD_YOURMODNAME.xml over ME3Tweaks Mod Manager (see Figure 05)
-17. You should now have Default_DLC_MOD_YOURMODNAME.bin in your unpacked folder (see Figure 14)
+17. You should now have Default_DLC_MOD_YOURMODNAME.bin in your unpacked DLC coalesced folder (see Figure 14)
 ![](https://i.imgur.com/MOEJG0O.png)
 
 _Figure 14_
