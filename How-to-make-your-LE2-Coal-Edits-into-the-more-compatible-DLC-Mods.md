@@ -96,6 +96,49 @@ Now first before we go editing it, I want to explain each section we have here.
  - This section shows what mesh it is and what material the mesh uses. Casual appearances are the only ones material override works on
  - So for other things such as fullbodyappearances a material override will not override the base material the mesh uses
 
+> Id=0,PlotFlag=-1,Type=CustomizableType_Torso
+ - ID= should be a unique number so it won't clash with another outfit
+ - PlotFlag=-1 should remain -1 unless you plan on users having to buy your outfit from the store
+ - Type=CustomizableType_Torso this just defines it is a torso/fullbody piece
+
+17. So now we have copied the chunk above under [SFXGame.SFXPawn_Player] if we were to edit, save and try our mod it would work, however if we were to add more outfits only one would work. So in order to add more we need to add a + sign in front of our lines.
+
+If removing a line from the coal files then we would use - before our lines 
+
+For outfits I don't think we'd really have use for the minus but we definitely have use for the + which even when having one line is better to use just in case.
+
+So this as my BioGame.ini would add these two outfits as armour. These are examples from my from my [Casuals as armour mod](https://www.nexusmods.com/masseffectlegendaryedition/mods/335)
+
+> [SFXGame.SFXPawn_Player]
++FullBodyAppearances=(Id=140001,Mesh=(Male="BIOG_HMM_ARM_CTH_R.CTHa.HMM_ARM_CTHa_MDL",Female="BIOG_HMF_ARM_CTH_R.CTHa.HMF_ARM_CTHa_MDL",bHasBreather=False,bHideHead=False,bHideHair=False),GameEffects=("SFXGame.SFXGameEffect_Gear_N7Torso"),PlotFlag=-1,Type=CustomizableType_Torso)
++FullBodyAppearances=(Id=140002,Mesh=(Male="BIOG_HMM_ARM_CTH_R.CTHb.HMM_ARM_CTHb_MDL",Female="BIOG_HMF_ARM_CTH_R.CTHb.HMF_ARM_CTHb_MDL",bHasBreather=False,bHideHead=False,bHideHair=False),GameEffects=("SFXGame.SFXGameEffect_Gear_N7Torso"),PlotFlag=-1,Type=CustomizableType_Torso)
+
+ - As you might notice there are a few additions here bHasBreather=False,bHideHead=False,bHideHair=False
+ - bHasBreather=False means my outfit won't act like it has a helmet/breather/radio
+ - bHideHead=False,bHideHair=False means the outfit won't hide the head or hair.
+ - and again Id= has to be a Unique number
+
+another example editing other lines is the ones for my [Increased Distance for Photo Mode](https://www.nexusmods.com/masseffectlegendaryedition/mods/332)
+
+> [SFXGame.BioPlayerController]
+
+> -PhotoModeTetherDistance=1000.0
+
+> -VehiclePhotoModeTetherDistance=2500.0
+
+> +PhotoModeTetherDistance=100000.0
+
+> +VehiclePhotoModeTetherDistance=100000.0
+
+ - The first line is the location
+ - The second and third are removing the vanilla lines from the game
+ - The fourth and fifth are adding them back in with my edits
+
+So
++ = add a new entry
+- = delete an existing entry
+Using both together allows you to first remove a value and then replace it with your edited value
+
 # Common things you will find in the Coalesced files
 
 True
@@ -104,7 +147,19 @@ True
 False
  - whether an action is inactive
 
-**Common Things you will find in [SFXGame.SFXPawn_Player] section**
+# **If you are adding Armours/Casuals these values will come in handy:**
+
+bHideHead=True or bHideHead=False
+ - If false the head is not hidden, if true the head is hidden.
+
+bHideHair=True or bHideHair=False
+ - If false the hair is not hidden, if true the hair is hidden.
+
+bHasBreather=True or bHasBreather=False
+ - If false the breather or better known as the radio is not on. If true the breather/radio is on.
+
+PlotFlag=-1 
+ - when the PlotFlag is -1 it dictates to the game that the item/outfit should be in the locker as soon as you can access the locker
 
 CasualAppearances
  - This is where Casual Appearances get referenced
@@ -126,14 +181,3 @@ HelmetAppearances
 
 FullBodyAppearances
  - this is where full body armours get referenced
-
-**If you are adding to Armours these values will come in handy:**
-
-bHideHead=True or bHideHead=False
- - If false the head is not hidden, if true the head is hidden.
-
-bHideHair=True or bHideHair=False
- - If false the hair is not hidden, if true the hair is hidden.
-
-bHasBreather=True or bHasBreather=False
- - If false the breather or better known as the radio is not on. If true the breather/radio is on.
