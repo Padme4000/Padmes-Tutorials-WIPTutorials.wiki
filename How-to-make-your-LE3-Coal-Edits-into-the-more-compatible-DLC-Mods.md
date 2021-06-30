@@ -31,7 +31,7 @@ _Figure 03_
 _Figure 04_
 
 4. Now drag and drop the Vanilla LE3Coalesced.bin over the ME3 Tweaks Window (see Figure 05)
-![](https://i.imgur.com/E6M5uty.png)
+![](https://i.imgur.com/ZveDaEq.png)
 
 _Figure 05_
 
