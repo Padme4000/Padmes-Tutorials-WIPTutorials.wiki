@@ -84,7 +84,7 @@ _Figure 12_
    - 4 = Removes the line you are referencing. Must be vanilla in order to be removed
    - 3 = Adds the line you have written
 
-14. So in our DLC BioGame.ini (see Figure 13)
+14. So in our DLC BioGame.xml (see Figure 13)
  - We want to add the sfxgame.bioplayercontroller section under Sections
  - Property Name photomodetetherdistance
  - Add Value type="4">1000.0 (Here we are adding the vanilla value type but changing it from 2 to 4 to remove it so we can add our new edits)
