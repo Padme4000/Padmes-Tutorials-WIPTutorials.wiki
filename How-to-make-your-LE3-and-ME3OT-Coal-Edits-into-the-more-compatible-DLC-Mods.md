@@ -152,7 +152,7 @@ True
 False
  - whether an action is inactive
 
-**If you are adding to Armours these values will come in handy:**
+**If you are adding Armours/Casuals these values will come in handy:**
 
 bHideHead=True or bHideHead=False
  - If false the head is not hidden, if true the head is hidden.
@@ -162,3 +162,27 @@ bHideHair=True or bHideHair=False
 
 bHasBreather=True or bHasBreather=False
  - If false the breather or better known as the radio is not on. If true the breather/radio is on.
+
+PlotFlag=-1 
+ - when the PlotFlag is -1 it dictates to the game that the item/outfit should be in the locker as soon as you can access the locker
+
+You thought this was finished didn't you? xD So I decided to add a little example picture of what adding an outfit to LE3 Fullarmour would look like if you wanted to have no radio on, so it won't hide the head or hair as well. And then explain some of the extra information needed. Hopefully this will come in handy in the future for adding outfits rather than replacing them.
+
+![](https://i.imgur.com/L8RdorU.png)
+
+So the (Mesh=(Male="BIOG_HMM_ARM_CTH_R.CTHa.HMM_ARM_CTHa_MDL",Female="biog_hmf_arm_cth_r.CTHa.HMF_ARM_CTHa_MDL")
+ - defines what mesh this slot uses. So for this it is the Alliance Uniform for both Male Shep and Female Shep
+
+GameEffects=("SFXGameContent.SFXGameEffect_PartBasedArmor_AmmoCapacityBonus","SFXGameContent.SFXGameEffect_PartBasedArmor_AmmoCapacityBonus","SFXGameContent.SFXGameEffect_PartBasedArmor_WeaponDamageBonus","SFXGameContent.SFXGameEffect_PartBasedArmor_ShieldBonus","SFXGameContent.SFXGameEffect_PartBasedArmor_HealthBonus")
+ - This bit defines what bonuses the armour has, which I just copied from another full body armour
+
+Id=140012,Name=711024,Description=711025,PlotFlag=-1,Type=CustomizableType_Torso
+ - ID= must be a unique number so for example you wouldn't use 140012 for your mod because it is used in my mod which this example is from. But if you pick a random number it should be hard to end up with the same as someone else's
+ - Name, Description I copied from another armour as well, as I noticed when null the game sometimes acted weird
+ - PlotFlag=-1 so from out little key above we know this allows Casuals and Armours to auto be in the locker without having to buy them from anywhere
+
+Value type="3"
+ - as from our key above we know this means this armour is a new addition to the armours available for Shepard
+
+(bHasBreather=False,bHideHair=False,bHideHead=False),Id=140012,Type=CustomizableType_Helmet)
+ - Again from our key above this data tells us that this particular armour doesn't have radio/breather, doesn't hide the head or hair and due to the ID being identical to the fullbodyappearances it means this data is applied to that full armour.
