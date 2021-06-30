@@ -76,24 +76,24 @@ _Figure 11_
 
 _Figure 12_
 
-13. So in our DLC BioGame.ini under <CoalesceAsset id="BioGame" name="biogame.ini" source="..\..\biogame\config\biogame.ini"> we copy 
-		<Section name="sfxgame.bioplayercontroller">
- - and edit the <Sections/> to </Sections>
- - So we get
-> <?xml version="1.0" encoding="utf-8"?>
-> <CoalesceAsset id="BioGame" name="biogame.ini" source="..\..\biogame\config\biogame.ini">
-> 		<Section name="sfxgame.bioplayercontroller">
-> 	</Sections>
-> </CoalesceAsset>
+13. So first we need to understand some the type/value type:
+ - Value type="2"
+   - this is found in LE3/ME3 Coalesced files and is usually the default value. As you will see with the photomodetetherdistance type
 
-**Common Terminology used in LE3 Coalesced Files**
+ - Values we will use in LE3/ME3 Coalesced edits
+   - 4 = Removes the line you are referencing. Must be vanilla in order to be removed
+   - 3 = Adds the line you have written
 
-<Value type="2">
- - this is found in LE3/ME3 Coalesced files and is usually the default value.
+14. So in our DLC BioGame.ini (see Figure 13)
+ - We want to add the sfxgame.bioplayercontroller section under Sections
+ - Property Name photomodetetherdistance
+ - Add Value type="4">1000.0 (Here we are adding the vanilla value type but changing it from 2 to 4 to remove it so we can add our new edits)
+ - Add Value type="3">100000.0 (Here we are adding the value we want to add so the value type is 3 and changed 1000 to 100000)
+ - Add /Property
+ - Add /Sections 
+![](https://i.imgur.com/0LjmdP3.png)
 
-Values we will use in LE3/ME3 Coalesced edits
- - 4 = Removes the line you are referencing. Must be vanilla in order to be removed
- - 3 = Adds the line you have written
+_Figure 13_
 
 True
  - whether an action is active
