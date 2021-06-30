@@ -169,7 +169,7 @@ PlotFlag=-1
 
 # Little Bit extra information for adding/editing armour/casuals
 
-So I decided to add a little example picture of what adding an outfit to LE3 Fullarmour would look like if you wanted to have no radio on, so it won't hide the head or hair as well. And then explain some of the extra information needed. Hopefully this will come in handy in the future for adding outfits rather than replacing them.
+So I decided to add a little example of what adding an outfit to LE3 Fullarmour would look like if you wanted to have no radio on, so it won't hide the head or hair as well. And then explain some of the extra information needed. Hopefully this will come in handy in the future for adding outfits rather than replacing them.
 
 ![](https://i.imgur.com/L8RdorU.png)
 
@@ -192,3 +192,11 @@ Value type="3"
 
 (bHasBreather=False,bHideHair=False,bHideHead=False),Id=140012,Type=CustomizableType_Helmet)
  - Again from our key above this data tells us that this particular armour doesn't have radio/breather, doesn't hide the head or hair and due to the ID being identical to the fullbodyappearances it means this data is applied to that full armour.
+
+This is an example of a Casual outfit
+> (Mesh=(Male="BIOG_HMM_ARM_CTH_R.CTHb.HMM_ARM_CTHb_MDL",MaleMaterialOverride="BIOG_HMM_ARM_CTH_R.CTHb.HMM_ARM_CTHb_MAT_1a",Female="biog_hmf_arm_cth_r.CTHb.HMF_ARM_CTHb_MDL",FemaleMaterialOverride="biog_hmf_arm_cth_r.CTHb.HMF_ARM_CTHb_MAT_1a"),Id=0,PlotFlag=-1,Type=CustomizableType_Torso)
+
+As you can see in the mesh section we have something different, this is because for Casuals we can define what material it uses. Where in armours we can't. 
+
+So this FemaleMaterialOverride="biog_hmf_arm_cth_r.CTHb.HMF_ARM_CTHb_MAT_1a" 
+ - is telling the game to override the base material for that mesh with HMF_ARM_CTHb_MAT_1a
