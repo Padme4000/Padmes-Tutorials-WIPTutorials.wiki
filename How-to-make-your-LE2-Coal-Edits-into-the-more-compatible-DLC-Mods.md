@@ -11,11 +11,13 @@ _Figure 01_
    - Right side shows used Mount Numbers from the games as well as Mount Numbers used by mods. 
    - Remember the list needs updating for mods, so may be a good idea downloading others mods to make sure that you know what mount number they use
    - So you can use a unique number
+
 ![](https://i.imgur.com/xMGsinF.png)
 
 _Figure 02_
 
 3. Now to quickly go to your DLC mod folder Right click on your mod in the left panel and click open Mod Folder (see Figure 03)
+
 ![](https://i.imgur.com/N6utNEk.png)
 
 _Figure 03_
@@ -31,33 +33,40 @@ _Figure 03_
 5. Extract LECoalLatest-Built.zip in your Coalesced Edits folder (See Figure 04)
 6. Now we are going to make two batch files just to speed up the process a little. (See Figure 04)
    - Right click on the folder > go to new > Text Document
+
 ![](https://i.imgur.com/ra6HVqQ.png)
 
 _Figure 04_
 
 7. Now we want to rename the Text document to something like LE2PackCoal.bat (See Figure 05)
+
 ![](https://i.imgur.com/ehCe1yy.png)
 
 _Figure 05_
 
 8. Can't see the extension of .txt? Go to View > Tick File name Extensions (see Figure 06)
+
 ![](https://i.imgur.com/Z4BltS9.png)
 
 _Figure 06_
 
 9. Now we want to edit our Batch file so we can use it to unpack our LE2 Coal file (see Figure 07)
-   - Right click it and click edit or edit with Notepad++ I personally recommend Notepad++ which you can download [here](https://notepad-plus-plus.org/downloads/)![](https://i.imgur.com/uKtAOzj.png)
+   - Right click it and click edit or edit with Notepad++ I personally recommend Notepad++ which you can download [here](https://notepad-plus-plus.org/downloads/)
+
+![](https://i.imgur.com/uKtAOzj.png)
 
 _Figure 07_
 
 10. In this step I am showing Notepad++
     - once your bat is open type "LeCoal.exe Unpack LE2Coalesced_INT.bin LE2Unpacked" (see Figure 08)
     - Save once you have edited either via File > Save or using Ctrl + S (see Figure 08)
+
 ![](https://i.imgur.com/J9W1Uhz.png)
 
 _Figure 08_
 
 11. Now go back to your folder and double click your LE2Unpack.bat, you should now get a folder called LE2Unpacked (see Figure 09)
+
 ![](https://i.imgur.com/NO08KtZ.png)
 
 _Figure 09_
@@ -70,6 +79,7 @@ _Figure 09_
 _Figure 10_
 
 13. Create a new text file in your DLC folder and rename it BioGame.ini (see Figure 11)
+
 ![](https://i.imgur.com/GpupN2q.png)
 
 _Figure 11_
@@ -81,6 +91,7 @@ _Figure 12_
 
 15. For this example I am using [SFXGame.SFXPawn_Player] (see Figure 13)
     - This is an area you will find clothing, armour, tints, scars for example 
+
 ![](https://i.imgur.com/nGtuswG.png)
 
 _Figure 13_
@@ -148,23 +159,27 @@ As long as you use minus first with vanilla entry and then plus to add in your e
     - Highlight your mod in the left panel
     - Click on Apply Mod
     - Click on start game and test your changes
-![](https://i.imgur.com/hSL63t0.png
+
+![](https://i.imgur.com/hSL63t0.png)
 
 _Figure 14_
 
 19. If all is working, you are now ready to deploy your mod into a .7z so you can release it (see Figure 15)
     - Right click your mod in the left panel
     - Click Deploy mod to 7z file for distribution
+
 ![](https://i.imgur.com/ZKMsB6U.png)
 
 _Figure 15_
 
 20. If everything is green and ticked on the window that pops up you are good to go and hit Deploy to .7z (see figure 16)
+
 ![](https://i.imgur.com/LSOvlad.png)
 
 _Figure 16_
 
 21. Save the zip to your desired location and click save (see Figure 17)
+
 ![](https://i.imgur.com/nH3xmwd.png)
 
 _Figure 17_
