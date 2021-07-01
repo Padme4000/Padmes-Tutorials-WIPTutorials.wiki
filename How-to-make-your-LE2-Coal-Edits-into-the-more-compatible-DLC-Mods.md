@@ -160,22 +160,22 @@ _Figure 14_
 _Figure 15_
 
 20. If everything is ticked on the window that pops up you are good to go and hit Deploy to .7z (see figure 16)
-![](https://i.imgur.com/RxsReFy.png)
+![](https://i.imgur.com/cjJWe4x.png)
 
 _Figure 16_
 
 21. Save the zip to your desired location and click save (see Figure 17)
-![](https://i.imgur.com/WLpOOdL.png)
+![](https://i.imgur.com/nH3xmwd.png)
 
 _Figure 17_
 
 22. Click yes on this pop window to take you to the pop up window that will let you upload the Mount Number, Mod name etc to the database (see Figure 18 + 19)
 
-![](https://i.imgur.com/5rFisIR.png)
+![](https://i.imgur.com/sCHAoKH.png)
 
 _Figure 18_
 
-![](https://i.imgur.com/8GTlNXv.png)
+![](https://i.imgur.com/5wiBs7N.png)
 
 _Figure 19_
 
