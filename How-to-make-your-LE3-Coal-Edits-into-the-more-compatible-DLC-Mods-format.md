@@ -86,7 +86,7 @@ _Figure 13_
 
  - Values we will use in our edited LE3/ME3 Coalesced edits so to our Default_DLC_MOD_YOURMODNAMEHERE.bin 
    - 0 = this will override a line
-   - 3 = Adds the line you have written/edited
+   - 3 = Adds the line you have written
    - 4 = Removes the line you are referencing. Must be vanilla in order to be removed
 
 14. So in our DLC BioGame.xml (see Figure 14)
