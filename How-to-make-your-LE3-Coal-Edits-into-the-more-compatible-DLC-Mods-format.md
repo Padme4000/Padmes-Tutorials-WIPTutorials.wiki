@@ -52,6 +52,7 @@ _Figure 07_
 _Figure 08_
 
 8. Now drag and drop your Default_DLC_MOD_YOURMODNAMEHERE.bin over the ME3 Tweaks Window like we did for the vanilla LE3Coalesced.bin (see Figure 09)
+
 ![](https://i.imgur.com/x7g3U8g.png)
 
 _Figure 09_
