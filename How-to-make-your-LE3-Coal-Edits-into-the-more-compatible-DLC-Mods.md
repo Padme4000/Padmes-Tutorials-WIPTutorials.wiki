@@ -51,29 +51,33 @@ _Figure 07_
 
 _Figure 08_
 
-8. Now drag and drop your Default_DLC_MOD_YOURMODNAMEHERE.bin over the ME3 Tweaks Window like we did for the vanilla LE3Coalesced.bin (see Figure 05)
-9. Your unpacked Default_DLC_MOD_YOURMODNAMEHERE.bin should look like this (see Figure 09)
-![](https://i.imgur.com/QDR2eJS.png)
+8. Now drag and drop your Default_DLC_MOD_YOURMODNAMEHERE.bin over the ME3 Tweaks Window like we did for the vanilla LE3Coalesced.bin (see Figure 09)
+![](https://i.imgur.com/x7g3U8g.png)
 
 _Figure 09_
 
-10. Now we can pick what we want to edit, look through the files till you find what you want to find. For the sake of this tutorial I will be showing photomodetetherdistance like I did in my [Increased Distance for Photo Mode](https://www.nexusmods.com/masseffectlegendaryedition/mods/332) so lets open the BioGame.xml
- - When editing vanilla or edited Coal files or anything that has long lines in Notepad++ I find it useful to turn on Word Wrap.
- - Go to View then click on Word Wrap (see Figure 10)
-![](https://i.imgur.com/UgI1VUD.png)
+9. Your unpacked Default_DLC_MOD_YOURMODNAMEHERE.bin should look like this (see Figure 10)
+![](https://i.imgur.com/QDR2eJS.png)
 
 _Figure 10_
 
-11. This is what it looks like when we first open our Vanilla unedited LE3 BioGame.xml (see Figure 11)
-![](https://i.imgur.com/ggjec61.png)
+10. Now we can pick what we want to edit, look through the files till you find what you want to find. For the sake of this tutorial I will be showing photomodetetherdistance like I did in my [Increased Distance for Photo Mode](https://www.nexusmods.com/masseffectlegendaryedition/mods/332) so lets open the BioGame.xml
+ - When editing vanilla or edited Coal files or anything that has long lines in Notepad++ I find it useful to turn on Word Wrap.
+ - Go to View then click on Word Wrap (see Figure 11)
+![](https://i.imgur.com/UgI1VUD.png)
 
 _Figure 11_
 
-12. Now let's open the vanilla uniedted LE3Coalesced unpacked BioGame.xml and locate what you want to edit (see Figure 12)
+11. This is what it looks like when we first open our Vanilla unedited LE3 BioGame.xml (see Figure 12)
+![](https://i.imgur.com/ggjec61.png)
+
+_Figure 12_
+
+12. Now let's open the vanilla uniedted LE3Coalesced unpacked BioGame.xml and locate what you want to edit (see Figure 13)
     - So we'll find that the property photomodetetherdistance (2) falls under is the section sfxgame.bioplayercontroller (1)
 ![](https://i.imgur.com/FO8WQza.png)
 
-_Figure 12_
+_Figure 13_
 
 13. So first we need to understand some stuff the type/value type:
  - Value type="2"
@@ -83,7 +87,7 @@ _Figure 12_
    - 4 = Removes the line you are referencing. Must be vanilla in order to be removed
    - 3 = Adds the line you have written/edited
 
-14. So in our DLC BioGame.xml (see Figure 13)
+14. So in our DLC BioGame.xml (see Figure 14)
  - We want to add the sfxgame.bioplayercontroller section under Sections
  - Property Name photomodetetherdistance
  - Add Value type="4">1000.0 (Here we are adding the vanilla value type but changing it from 2 to 4 to remove it so we can add our new edits)
@@ -93,55 +97,60 @@ _Figure 12_
 
 ![](https://i.imgur.com/0LjmdP3.png)
 
-_Figure 13_
-
-15. Now if we have finished our edits save the edited BioGame.xml from our unpacked Default_DLC_MOD_YOURMODNAMEHERE.bin folder
-16. Drag and drop the Default_DLC_MOD_YOURMODNAME.xml over ME3Tweaks Mod Manager (see Figure 05)
-17. You should now have Default_DLC_MOD_YOURMODNAME.bin in your unpacked DLC coalesced folder (see Figure 14)
-![](https://i.imgur.com/MOEJG0O.png)
-
 _Figure 14_
 
-18. Copy and paste your new Default_DLC_MOD_YOURMODNAME.bin into your DLC folder (see Figure 15)
-![](https://i.imgur.com/y5bmzue.png)
+15. Now if we have finished our edits save the edited BioGame.xml from our unpacked Default_DLC_MOD_YOURMODNAMEHERE.bin folder
+16. Drag and drop the Default_DLC_MOD_YOURMODNAME.xml over ME3Tweaks Mod Manager (see Figure 15)
+
+![](https://i.imgur.com/9zQWBDj.png)
 
 _Figure 15_
 
-19. Now we are ready to test our mod in game before we think of releasing it (see Figure 16)
+17. You should now have Default_DLC_MOD_YOURMODNAME.bin in your unpacked DLC coalesced folder (see Figure 16)
+![](https://i.imgur.com/MOEJG0O.png)
+
+_Figure 16_
+
+18. Copy and paste your new Default_DLC_MOD_YOURMODNAME.bin into your DLC folder (see Figure 17)
+![](https://i.imgur.com/y5bmzue.png)
+
+_Figure 17_
+
+19. Now we are ready to test our mod in game before we think of releasing it (see Figure 18)
     - Refresh the list in ME3 Tweaks Mod Manager
     - Highlight your mod in the left panel
     - Click on Apply Mod
     - Click on start game and test your changes
 ![](https://i.imgur.com/Y0Et2F0.png)
 
-_Figure 16_
+_Figure 18_
 
-20. If all is working, you are now ready to deploy your mod into a .7z so you can release it (see Figure 17)
+20. If all is working, you are now ready to deploy your mod into a .7z so you can release it (see Figure 19)
     - Right click your mod in the left panel
     - Click Deploy mod to 7z file for distribution
 ![](https://i.imgur.com/rudu9dM.png)
 
-_Figure 17_
-
-21. If everything is ticked on the window that pops up you are good to go and hit Deploy to .7z (see figure 18)
-![](https://i.imgur.com/RxsReFy.png)
-
-_Figure 18_
-
-22. Save the zip to your desired location and click save (see Figure 19)
-![](https://i.imgur.com/WLpOOdL.png)
-
 _Figure 19_
 
-23. Click yes on this pop window to take you to the pop up window that will let you upload the Mount Number, Mod name etc to the database (see Figure 20 + 21)
-
-![](https://i.imgur.com/5rFisIR.png)
+21. If everything is ticked on the window that pops up you are good to go and hit Deploy to .7z (see figure 20)
+![](https://i.imgur.com/RxsReFy.png)
 
 _Figure 20_
 
-![](https://i.imgur.com/8GTlNXv.png)
+22. Save the zip to your desired location and click save (see Figure 21)
+![](https://i.imgur.com/WLpOOdL.png)
 
 _Figure 21_
+
+23. Click yes on this pop window to take you to the pop up window that will let you upload the Mount Number, Mod name etc to the database (see Figure 22 + 23)
+
+![](https://i.imgur.com/5rFisIR.png)
+
+_Figure 22_
+
+![](https://i.imgur.com/8GTlNXv.png)
+
+_Figure 23_
 
 24. Congratulations your mod is now ready to be uploaded to Nexusmods. Can't wait to see what you make
 
