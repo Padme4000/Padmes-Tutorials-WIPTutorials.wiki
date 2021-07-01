@@ -81,10 +81,10 @@ _Figure 12_
 _Figure 13_
 
 13. So first we need to understand some stuff the type/value type:
- - Value type="2"
+ - type="2"
    - this is found in LE3/ME3 Coalesced files and is usually the default value. As you will see with the photomodetetherdistance type
 
- - Values we will use in our edited LE3/ME3 Coalesced edits so to our Default_DLC_MOD_YOURMODNAMEHERE.bin 
+ - types we will use in our edited LE3/ME3 Coalesced edits so to our Default_DLC_MOD_YOURMODNAMEHERE.bin 
    - 0 = this will override a line
    - 3 = Adds the line you have written
    - 4 = Removes the line you are referencing. Must be vanilla in order to be removed
@@ -98,6 +98,7 @@ _Figure 13_
  - We change it to 0 as we are changing a vanilla line, not adding or removing
  - Add /Section
  - Add /Sections
+
 ![](https://i.imgur.com/q50BcYN.png)
 
 _Figure 14_
