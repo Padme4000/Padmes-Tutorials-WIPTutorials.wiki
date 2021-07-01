@@ -159,8 +159,8 @@ _Figure 14_
 
 _Figure 15_
 
-20. If everything is ticked on the window that pops up you are good to go and hit Deploy to .7z (see figure 16)
-![](https://i.imgur.com/cjJWe4x.png)
+20. If everything is green and ticked on the window that pops up you are good to go and hit Deploy to .7z (see figure 16)
+![](https://i.imgur.com/LSOvlad.png)
 
 _Figure 16_
 
