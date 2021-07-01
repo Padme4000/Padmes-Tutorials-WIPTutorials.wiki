@@ -3,6 +3,7 @@ Whether you're updating your coalesced edits into the DLC mod format or someone 
 # First we have to make our DLC mod using [ME3 Tweaks Mod Manager](https://www.nexusmods.com/masseffectlegendaryedition/mods/2)
 
 1. Go to tools > Generate new DLC Mod Starter Kit > Pick the game you're making it for. (See Figure 01)
+
 ![](https://i.imgur.com/OZd7oox.png)
 
 _Figure 01_
@@ -10,6 +11,7 @@ _Figure 01_
 2. Fill in the DLC mod form (See Figure 02) further explanations can be found by hovering over the red exclamation points
    - Right side shows used Mount Numbers from the games as well as Mount Numbers used by mods. 
    - Remember Mount number, TKL number have to be a unique number
+
 ![](https://i.imgur.com/1raWWJG.png)
 
 _Figure 02_
@@ -26,27 +28,32 @@ _Figure 03_
 2. Copy it into a folder preferably not your DLC folder
    - For example I put it in D:\MELE\LE3 Coalesced Edits LE3
 3. Rename the Coalesced.bin just so you know which one it is. So I renamed mine LE3Coalesced.bin (see Figure 04)
+
 ![](https://i.imgur.com/Hpo6mwm.png)
 
 _Figure 04_
 
 4. Now drag and drop the Vanilla LE3Coalesced.bin over the ME3 Tweaks Window (see Figure 05)
+
 ![](https://i.imgur.com/ZveDaEq.png)
 
 _Figure 05_
 
 5. you should now have a unpacked folder named LE3Coalesced if you named it like mine (see Figure 06)
+
 ![](https://i.imgur.com/uVxzbhl.png)
 
 _Figure 06_
 
 6. The folder should have BioGame.xml etc (see Figure 07)
+
 ![](https://i.imgur.com/KTpNmqp.png)
 
 _Figure 07_
 
 7. Now in your Default_DLC_MOD_YOURMODNAMEHERE folder CookedPCConsole copy your Default_DLC_MOD_YOURMODNAMEHERE.bin this is your DLC's coalesced file 
    - mine is in D:\MELE\ME3TweaksModManager\mods\LE3\LE3 Increased Distance for Photo Mode\DLC_MOD_LE3PhotoEdits\CookedPCConsole
+
 ![](https://i.imgur.com/ORVgjyy.png)
 
 _Figure 08_
@@ -58,6 +65,7 @@ _Figure 08_
 _Figure 09_
 
 9. Your unpacked Default_DLC_MOD_YOURMODNAMEHERE.bin should look like this (see Figure 10)
+
 ![](https://i.imgur.com/QDR2eJS.png)
 
 _Figure 10_
@@ -65,17 +73,20 @@ _Figure 10_
 10. Now we can pick what we want to edit, look through the files till you find what you want to find. For the sake of this tutorial I will be showing photomodetetherdistance like I did in my [Increased Distance for Photo Mode](https://www.nexusmods.com/masseffectlegendaryedition/mods/332) so lets open the BioGame.xml
  - When editing vanilla or edited Coal files or anything that has long lines in Notepad++ I find it useful to turn on Word Wrap.
  - Go to View then click on Word Wrap (see Figure 11)
+
 ![](https://i.imgur.com/UgI1VUD.png)
 
 _Figure 11_
 
 11. This is what it looks like when we first open our Vanilla unedited LE3 BioGame.xml (see Figure 12)
+
 ![](https://i.imgur.com/ggjec61.png)
 
 _Figure 12_
 
 12. Now let's open the vanilla uniedted LE3Coalesced unpacked BioGame.xml and locate what you want to edit (see Figure 13)
     - So we'll find that the property photomodetetherdistance (2) falls under is the section sfxgame.bioplayercontroller (1)
+
 ![](https://i.imgur.com/FO8WQza.png)
 
 _Figure 13_
@@ -111,11 +122,13 @@ _Figure 14_
 _Figure 15_
 
 17. You should now have Default_DLC_MOD_YOURMODNAME.bin in your unpacked DLC coalesced folder (see Figure 16)
+
 ![](https://i.imgur.com/MOEJG0O.png)
 
 _Figure 16_
 
 18. Copy and paste your new Default_DLC_MOD_YOURMODNAME.bin into your DLC folder (see Figure 17)
+
 ![](https://i.imgur.com/y5bmzue.png)
 
 _Figure 17_
@@ -125,6 +138,7 @@ _Figure 17_
     - Highlight your mod in the left panel
     - Click on Apply Mod
     - Click on start game and test your changes
+
 ![](https://i.imgur.com/Y0Et2F0.png)
 
 _Figure 18_
@@ -132,16 +146,19 @@ _Figure 18_
 20. If all is working, you are now ready to deploy your mod into a .7z so you can release it (see Figure 19)
     - Right click your mod in the left panel
     - Click Deploy mod to 7z file for distribution
+
 ![](https://i.imgur.com/rudu9dM.png)
 
 _Figure 19_
 
 21. If everything is ticked on the window that pops up you are good to go and hit Deploy to .7z (see figure 20)
+
 ![](https://i.imgur.com/RxsReFy.png)
 
 _Figure 20_
 
 22. Save the zip to your desired location and click save (see Figure 21)
+
 ![](https://i.imgur.com/WLpOOdL.png)
 
 _Figure 21_
