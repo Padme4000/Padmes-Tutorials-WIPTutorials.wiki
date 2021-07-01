@@ -85,18 +85,20 @@ _Figure 13_
    - this is found in LE3/ME3 Coalesced files and is usually the default value. As you will see with the photomodetetherdistance type
 
  - Values we will use in our edited LE3/ME3 Coalesced edits so to our Default_DLC_MOD_YOURMODNAMEHERE.bin 
-   - 4 = Removes the line you are referencing. Must be vanilla in order to be removed
+   - 0 = this will override a line
    - 3 = Adds the line you have written/edited
+   - 4 = Removes the line you are referencing. Must be vanilla in order to be removed
 
 14. So in our DLC BioGame.xml (see Figure 14)
  - We want to add the sfxgame.bioplayercontroller section under Sections
  - Property Name photomodetetherdistance
- - Add Value type="4">1000.0 (Here we are adding the vanilla value type but changing it from 2 to 4 to remove it so we can add our new edits)
- - Add Value type="3">100000.0 (Here we are adding the value we want to add so the value type is 3 and changed 1000 to 100000)
- - Add /Property
+ - Copy the vanilla line Property name="photomodetetherdistance" type="2">1000.0</Property 
+ - Make the edit you want to make and change type to 0 so it will override the original line
+ - so for me it becomes Property name="photomodetetherdistance" type="0">100000.0</Property
+ - We change it to 0 as we are changing a vanilla line, not adding or removing
+ - Add /Section
  - Add /Sections
-
-![](https://i.imgur.com/0LjmdP3.png)
+![](https://i.imgur.com/q50BcYN.png)
 
 _Figure 14_
 
