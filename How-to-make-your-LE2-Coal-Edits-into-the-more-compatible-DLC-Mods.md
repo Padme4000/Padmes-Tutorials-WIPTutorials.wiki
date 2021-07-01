@@ -81,7 +81,7 @@ _Figure 12_
 
 15. For this example I am using [SFXGame.SFXPawn_Player] (see Figure 13)
     - This is an area you will find clothing, armour, tints, scars for example 
-![](https://i.imgur.com/GpupN2q.png)
+![](https://i.imgur.com/nGtuswG.png)
 
 _Figure 13_
 
