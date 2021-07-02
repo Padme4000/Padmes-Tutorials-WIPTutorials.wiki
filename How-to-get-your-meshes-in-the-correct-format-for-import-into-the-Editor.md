@@ -30,11 +30,29 @@ _Comparison 02_
 
 As you can see there is a major difference. I learnt this the hard way, my edits to Garrus' head ended up with his head being micro in game. Funny but it confused me for awhile as I couldn't see it, so assumed the mesh wasn't working. Then I spotted a little line going from the neck. Looked closer with flycam and there it was micro Garrus head.
 
+# Setting up the mesh UVs/Materials in Blender
+
+So if you have a mesh that only requires one material you can skip these steps and move onto Blender Export
+ - Each mesh part that requires a material must have the material assigned in blender
+1. Before joining mesh parts make sure their UV's are all named UV0 (see Figure 02)
+   - its also good to assign each part to their material while they are separate too
+
+![](https://i.imgur.com/6N2rMj9.png)
+
+_Figure 02_
+
+2. So if you have 3 parts before joining and want 3 materials make sure to assign the parts to their material
+3. So when you join you will have 1 mesh but still have 3 materials (see Figure 03)
+
+![](https://i.imgur.com/vfriPpL.png)
+
+_Figure 03_
+
+4.  Now you are ready to move onto export
+
 # **Blender Export**
 
 # Export as PSK for meshes with one UV
-
-If you only have one UV this will speed up the process. However if you have more than one UV I advise to use the original method of exporting as fbx and then converting it from 2014 to 2013. See export as fbx for more information.
 
 [this](https://github.com/DarklightGames/io_export_psk_psa) is the tool I use to export as a psk from blender.
 1. To install this tool in latest blender unzip the download
@@ -43,27 +61,16 @@ If you only have one UV this will speed up the process. However if you have more
 4. In blender go to Edit > Preferences > Addons
 5. Type PSK in the search and Import/Export PSA/PSK Exporter should be there
 6. Click on the little box to the left of it to turn it on. Should get a little tick
-7. now in export you should have a export option
+7. now in export you should have an export option
 8. when exporting make sure to only have the mesh selected nothing else
-
-# Export as FBX for meshes with more than one UV
-1. First you need this [autodesk exe](https://images.autodesk.com/adsk/files/fbx20133_converter_win_x64.exe) to convert blenders fbx from 2014 FBX to 2013 FBX
-2. you also need a [fbx plugin](https://drive.google.com/file/d/1t6K2_M7vizbX6OhwaaUrLXfyw5_miQgN/view) that fixes the fbx export from blender that adds 1 extra bone 
- - The fbx export script needs to be copied over the one found in your addons folder 
- - for example Blender\2.93\scripts\addons\io_scene_fbx
-3. For FBX export settings have Selected Objects ticked if you have more than one outfit in your scene, and under Geometry have Smoothing as Face, and under Armature Add Leaf Bones unticked (see Figure 02)
-
-![](https://i.imgur.com/cxxCOl6.png)
-
-_Figure 02_
 
 # Then convert to UDK using [2015 Unreal Development Kit Direct Download Link](https://www.indiedb.com/downloads/mirror/127947/123/b8a5f41f794b8ae4071306bc5bd3eafa/?referer=https%3A%2F%2Fgithub.com%2FPadme4000%2FPadmes-snippets%2Fwiki%2FHow-to-get-your-meshes-in-the-correct-format-for-import) and where it is [from](https://www.indiedb.com/engines/unreal-development-kit/downloads/february-2015-unreal-development-kit-udk)
 
-1. Drag your fbx or psk into the content browser. If it isn't already open press CTRL + SHIFT + F (See Figure 03)
+1. Drag your fbx or psk into the content browser. If it isn't already open press CTRL + SHIFT + F (See Figure 04)
 
 ![Step 1](https://i.imgur.com/7eNTcLl.png)
 
-_Figure 03_
+_Figure 04_
 
 2. An import window will show (See Figure 05)
 
