@@ -42,7 +42,7 @@ _Figure 02_
 
 3. Its also good to assign each part to their material while they are separate too (see Figure 03)
 
-![](https://i.imgur.com/6ZoKWCP.png)
+![](https://i.imgur.com/LlLB885.png)
 
 _Figure 03_
 
