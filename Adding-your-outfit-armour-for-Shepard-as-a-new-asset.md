@@ -1,7 +1,7 @@
 This tutorial is for creating your outfit/armour as a new asset for Shepard rather than a replacement.
 This is more compatible than replacements, currently so is a good way of making new outfits/armours for Shepard.
 
-This shows using the ME3Explorer but I have been told it will work with Lexplorer too.
+This shows using the ME3Explorer but this method will work for Lexplorer as well.
 
 Will be updated for Lexplorer images in a few days.
 
@@ -19,6 +19,7 @@ Will be updated for Lexplorer images in a few days.
 
 1. Open ME3Explorer/Lexplorer (once Lexplorer is released you will be able to use that for LE and OT)
 2. Click on Create Mods and then Package Editor (see Figure 01)
+   - For Lexplorer you can find it under Core Editors
 
 ![](https://i.imgur.com/o40eAr7.png)
 
