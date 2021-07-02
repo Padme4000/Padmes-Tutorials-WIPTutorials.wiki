@@ -35,18 +35,23 @@ As you can see there is a major difference. I learnt this the hard way, my edits
 So if you have a mesh that only requires one material you can skip these steps and move onto Blender Export
  - Each mesh part that requires a material must have the material assigned in blender
 1. Before joining mesh parts make sure their UV's are all named UV0 (see Figure 02)
-   - its also good to assign each part to their material while they are separate too
 
 ![](https://i.imgur.com/6N2rMj9.png)
 
 _Figure 02_
 
+3. Its also good to assign each part to their material while they are separate too (see Figure 03)
+
+![](https://i.imgur.com/6ZoKWCP.png)
+
+_Figure 03_
+
 2. So if you have 3 parts before joining and want 3 materials make sure to assign the parts to their material
-3. So when you join you will have 1 mesh but still have 3 materials (see Figure 03)
+3. So when you join you will have 1 mesh but still have 3 materials (see Figure 04)
 
 ![](https://i.imgur.com/vfriPpL.png)
 
-_Figure 03_
+_Figure 04_
 
 4.  Now you are ready to move onto export
 
@@ -66,32 +71,32 @@ _Figure 03_
 
 # Then convert to UDK using [2015 Unreal Development Kit Direct Download Link](https://www.indiedb.com/downloads/mirror/127947/123/b8a5f41f794b8ae4071306bc5bd3eafa/?referer=https%3A%2F%2Fgithub.com%2FPadme4000%2FPadmes-snippets%2Fwiki%2FHow-to-get-your-meshes-in-the-correct-format-for-import) and where it is [from](https://www.indiedb.com/engines/unreal-development-kit/downloads/february-2015-unreal-development-kit-udk)
 
-1. Drag your fbx or psk into the content browser. If it isn't already open press CTRL + SHIFT + F (See Figure 04)
+1. Drag your fbx or psk into the content browser. If it isn't already open press CTRL + SHIFT + F (See Figure 05)
 
 ![Step 1](https://i.imgur.com/7eNTcLl.png)
 
-_Figure 04_
+_Figure 05_
 
-2. An import window will show (See Figure 05)
+2. An import window will show (See Figure 06)
 
-3. Change Mypackage if you want (See Figure 05)
+3. Change Mypackage if you want (See Figure 06)
 
 ![Step 2 + 3](https://i.imgur.com/Jj8Yf1Y.png)
 
-_Figure 05_
+_Figure 06_
 
-4. Click on the package name so in this case Mypackage (See Figure 06)
+4. Click on the package name so in this case Mypackage (See Figure 07)
 
-5. Right click on your mesh and go to save (See Figure 06)
+5. Right click on your mesh and go to save (See Figure 07)
 
 ![Step 4 + 5](https://i.imgur.com/laeWsS0.png)
 
-_Figure 06_
+_Figure 07_
 
-6. save your mesh (See Figure 07)
+6. save your mesh (See Figure 08)
 
 ![Step 6](https://i.imgur.com/ETM5rMC.png)
 
-_Figure 07_
+_Figure 08_
 
 Now you have your mesh in the correct format for importing into a PCC
