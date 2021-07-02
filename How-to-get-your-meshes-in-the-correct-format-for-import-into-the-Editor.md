@@ -2,7 +2,7 @@ In this tutorial I won't be showing you how to create your mesh itself, but here
 
 For creating your mesh though it is best to import an existing game mesh to know the proper size proportions you need. As well as having a skeleton to assign your mesh to, as well as for making your weights.
 
-**Blender Import**
+# **Blender Import**
 
 this is the [tool](https://github.com/Befzz/blender3d_import_psk_psa) I use for importing the games PSK's
 1. extract the tool
@@ -11,6 +11,7 @@ this is the [tool](https://github.com/Befzz/blender3d_import_psk_psa) I use for 
 4. Click on the little box to the left of import/export Import Unreal Skeleton Mesh to turn it on. Should get a little tick
 5. now in import you should have an import option
 6. when importing do not have scale down ticked like the below image (See Figure 01). Otherwise you end up with some very tiny meshes once in game. 
+
 ![Step 6](https://i.imgur.com/mD7l6fM.png)
 _Figure 01_
 
@@ -18,16 +19,22 @@ Quick Note on the scale of the meshes. So you'll know if you accidentally forgot
 Look at the blue circle on both images that is the Incorrect Size for making/editing models for Mass Effect.
 
 Zoomed in on the incorrect size
+
 ![](https://i.imgur.com/CLNTsEY.png)
 _Comparison 01_
 
 Now zoomed out so you can see the correct size, with the small blue circle showing the incorrect size to show a comparison
+
 ![](https://i.imgur.com/V8Tkt9a.png)
 _Comparison 02_
 
 As you can see there is a major difference. I learnt this the hard way, my edits to Garrus' head ended up with his head being micro in game. Funny but it confused me for awhile as I couldn't see it, so assumed the mesh wasn't working. Then I spotted a little line going from the neck. Looked closer with flycam and there it was micro Garrus head.
 
-**Blender Export**
+# **Blender Export**
+
+# Export as PSK for meshes with one UV
+
+If you only have one UV this will speed up the process. However if you have more than one UV I advise to use the original method of exporting as fbx and then converting it from 2014 to 2013. See export as fbx for more information.
 
 [this](https://github.com/DarklightGames/io_export_psk_psa) is the tool I use to export as a psk from blender.
 1. To install this tool in latest blender unzip the download
@@ -39,34 +46,47 @@ As you can see there is a major difference. I learnt this the hard way, my edits
 7. now in export you should have a export option
 8. when exporting make sure to only have the mesh selected nothing else
 
-Then convert to UDK using [2015 Unreal Development Kit Direct Download Link](https://www.indiedb.com/downloads/mirror/127947/123/b8a5f41f794b8ae4071306bc5bd3eafa/?referer=https%3A%2F%2Fgithub.com%2FPadme4000%2FPadmes-snippets%2Fwiki%2FHow-to-get-your-meshes-in-the-correct-format-for-import) and where it is [from](https://www.indiedb.com/engines/unreal-development-kit/downloads/february-2015-unreal-development-kit-udk)
+# Export as FBX for meshes with more than one UV
+1. First you need this [autodesk exe](https://images.autodesk.com/adsk/files/fbx20133_converter_win_x64.exe) to convert blenders fbx from 2014 FBX to 2013 FBX
+2. For FBX export settings have Selected Objects ticked if you have more than one outfit in your scene, and under Geometry have Smoothing as Face, and under Armature Add Leaf Bones unticked (see Figure 02)
 
-1. Drag your psk into the content browser. If it isn't already open press CTRL + SHIFT + F (See Figure 02)
-
-![Step 1](https://i.imgur.com/7eNTcLl.png)
+![](https://i.imgur.com/cxxCOl6.png)
 
 _Figure 02_
 
-2. An import window will show (See Figure 03)
+If using an older version of blender than 2.81 you also need a [fbx plugin](https://drive.google.com/file/d/1t6K2_M7vizbX6OhwaaUrLXfyw5_miQgN/view) that fixes the fbx export from blender that adds 1 extra bone 
+1.. The fbx export script needs to be copied over the one found in your addons folder 
+   - for example Blender\2.79\scripts\addons\io_scene_fbx
 
-3. Change Mypackage if you want (See Figure 03)
 
-![Step 2 + 3](https://i.imgur.com/Jj8Yf1Y.png)
+Then convert to UDK using [2015 Unreal Development Kit Direct Download Link](https://www.indiedb.com/downloads/mirror/127947/123/b8a5f41f794b8ae4071306bc5bd3eafa/?referer=https%3A%2F%2Fgithub.com%2FPadme4000%2FPadmes-snippets%2Fwiki%2FHow-to-get-your-meshes-in-the-correct-format-for-import) and where it is [from](https://www.indiedb.com/engines/unreal-development-kit/downloads/february-2015-unreal-development-kit-udk)
+
+1. Drag your fbx or psk into the content browser. If it isn't already open press CTRL + SHIFT + F (See Figure 03)
+
+![Step 1](https://i.imgur.com/7eNTcLl.png)
 
 _Figure 03_
 
-4. Click on the package name so in this case Mypackage (See Figure 04)
+2. An import window will show (See Figure 05)
 
-5. Right click on your mesh and go to save (See Figure 04)
+3. Change Mypackage if you want (See Figure 05)
+
+![Step 2 + 3](https://i.imgur.com/Jj8Yf1Y.png)
+
+_Figure 05_
+
+4. Click on the package name so in this case Mypackage (See Figure 06)
+
+5. Right click on your mesh and go to save (See Figure 06)
 
 ![Step 4 + 5](https://i.imgur.com/laeWsS0.png)
 
-_Figure 04_
+_Figure 06_
 
-6. save your mesh (See Figure 05)
+6. save your mesh (See Figure 07)
 
 ![Step 6](https://i.imgur.com/ETM5rMC.png)
 
-_Figure 05_
+_Figure 07_
 
 Now you have your mesh in the correct format for importing into a PCC
