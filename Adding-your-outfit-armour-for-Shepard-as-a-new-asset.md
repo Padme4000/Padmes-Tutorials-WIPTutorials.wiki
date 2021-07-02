@@ -78,6 +78,7 @@ _Figure 08_
 _Figure 09_
 
 11. Find the mesh in the vanilla PCC then click and drag it over to the first line in your new DLC PCC (see Figure 10)
+    - Repeat dragging over materials, textures until you have the amount your mesh needs
 
 ![](https://i.imgur.com/widvuNx.png)
 
@@ -88,3 +89,201 @@ _Figure 10_
 ![](https://i.imgur.com/5W6J7s5.png)
 
 _Figure 11_
+
+13. Now let's focus on your DLC PCC we are making. Let's add a few new names for our textures, materials and mesh via Tools > Add Name *see Figure 12)
+
+![](https://i.imgur.com/cwq7oV5.png)
+
+_Figure 12_
+
+14. Type in your desired name then click OK (see Figure 13)
+    - Repeat until you have the amount of names you need. For me it is 1 for the model, 3 for Materials and 9 for textures
+      - HMF_SHP_SLYa_MDL
+      - HMF_SHP_SLYa_MAT1a, HMF_SHP_SLYa_MAT1b, HMF_SHP_SLYa_HGR_MAT
+      - HMF_SHP_SLYa_1a_Diff, HMF_SHP_SLYa_1a_Norm, HMF_SHP_SLYa_1a_Spec
+      - HMF_SHP_SLYa_1b_Diff, HMF_SHP_SLYa_1b_Norm, HMF_SHP_SLYa_1b_Spec
+      - HMF_SHP_SLYa_HGR_Diff, HMF_SHP_SLYa_HGR_Norm, HMF_SHP_SLYa_HGR_Spec
+      - SHPa
+
+![](https://i.imgur.com/8VcP8h4.png)
+
+_Figure 13_
+
+15. Now to update the names on our assets (see Figure 14)
+    - First click on what you want to change the name on
+    - Second go to Object Name and either type the name in or find it in the drop down menu
+    - Third click Save all Changes
+
+![](https://i.imgur.com/NqAbUPd.png)
+
+_Figure 14_
+
+16. Now right click on the mesh and click Open Meshplorer (see Figure 15)
+
+![](https://i.imgur.com/hGky91N.png)
+
+_Figure 15_
+
+17. Right click on the mesh in Meshplorer and then one of the replaces (see Figure 16)
+>     **- For ME2OT/LE2 use Replace single LOD from UDK**
+
+>     **- For ME3OT/LE3 use Replace Mesh from UDK**
+
+![](https://i.imgur.com/WytYV23.png)
+
+_Figure 16_
+
+18. Locate the UPK you made (see Figure 17)
+
+![](https://i.imgur.com/YMlaoAH.png)
+
+_Figure 17_
+
+19. This happens when the mesh you imported over doesn't have enough Materials applied as you need (see Figure 18)
+
+![](https://i.imgur.com/lgYEqGb.png)
+
+_Figure 18_
+
+20. To fix this lets click on the Material (1) then click on Add Array Element (2) (see Figure 19)
+
+![](https://i.imgur.com/UL76N3M.png)
+
+_Figure 19
+
+21. Now a button will appear called Set click that to apply the additional Material slots (see Figure 20)
+
+![](https://i.imgur.com/nxf4tZ8.png)
+
+_Figure 20_
+
+22. Now to assign our Materials we need to look at our new PCC in Package Editor at the same time as Meshplorer (see Figure 21)
+    - Look at the number next to our other materials. In the example it is 856
+    - Click on one of the blank (null) material slots in Meshplorer
+    - Type in the number from the material in the PCC so 856
+    - Click Set
+    - Repeat for other needed materials
+
+![](https://i.imgur.com/bJ8PkFF.png)
+
+_Figure 21_
+
+23. Now as you can see all the mesh parts are now showing. Press CTRL + Shift + S to save what you've done (see Figure 22)
+
+![](https://i.imgur.com/VHz3ujv.png)
+
+_Figure 22_
+
+24. Now lets go back to our DLC PCC we are making, and start importing our textures. If you leave the Meshplorer open it will update with the textures as you go (see Figure 23)
+    - (1) Click on your texture in the package editor
+    - (2) Click on the Texture tab
+
+![](https://i.imgur.com/rmpl8vc.png)
+
+_Figure 23_
+
+25. Now click on CharTextures (1) under Texture Cache and select Create new TFC (2) (see Figure 24)
+
+![](https://i.imgur.com/eJmqsyL.png)
+
+_Figure 24_
+
+26. Now click on Replace from File (see Figure 25)
+
+![](https://i.imgur.com/20JP2EY.png)
+
+_Figure 25_
+
+27. Locate your texture, click it then click open (see Figure 26)
+
+![](https://i.imgur.com/wsHTc3T.png)
+
+_Figure 26_
+
+28. Leave what it auto puts into the name (1) as in order to work it needs to match your DLC name and then click OK (2) (see Figure 27)
+
+![](https://i.imgur.com/4PfQy0G.png)
+
+_Figure 27_
+
+29. Now on our next texture instead of select Create new TFC under CharTextures (1) we select our new tfc so for me it is Textures_DLC_MOD_PadmesAdditions.tfc (see Figure 28)
+
+![](https://i.imgur.com/khgVop6.png)
+
+_Figure 28_
+
+30. Repeat step 26 + 27 of clicking Replace from File and locating your texture and clicking open until you have them all done
+31. Now select your model (1) and in the first tab Interpreter (2) and open up the (3) LODInfo as so (see Figure 29)
+    - Open up bEnableShadowCasting: Bool array (4) and TriangleSorting: Enum array (5)
+    - for ME2/LE2 you should only see bEnableShadowCasting: Bool array
+    - Click on (A) Item 0: True then (B) Add Array Element (there needs to be same amount as Materials)
+    - For ME3OT/LE3 Click on (C) Item 0: TRISORT_None then (B) Add Array Element (there needs to be same amount as Materials)
+
+![](https://i.imgur.com/ytFQXkc.png)
+
+_Figure 29_
+
+32. For the Item 0: False click on them (1) then switch it to (2) True and click (3) Set (see Figure 30)
+
+![](https://i.imgur.com/D0fyPJb.png)
+
+_Figure 30_
+
+33. For the (1) Item 0: None (ME3OT/LE3) click on the drop down menu that says (2) None click (3) Item 0: TRISORT_None then click (4) Set (see Figure 31)
+
+![](https://i.imgur.com/Hfd3gK7.png)
+
+_Figure 31_
+
+34. Press Ctrl + Shift + S to save then close your package if you mesh isn't refreshed and reopen the package to see them applied (see Figure 32)
+
+![](https://i.imgur.com/mXHRlxA.png)
+
+_Figure 32_
+
+35. Congratulations your PCC is now finished
+
+# Editing your BioGame.ini for ME2OT/LE2
+This part of the tutorial will be repeating a few things from the linked tutorials at the beginning of this one.
+So this presumes you know what I am talking about and already have set up a BioGame.ini in your DLC folder that we will now edit:
+
+> [SFXGame.SFXPawn_Player]
+> +FullBodyAppearances=(Id=140001,Mesh=(Male="BIOG_HMM_ARM_CTH_R.CTHa.HMM_ARM_CTHa_MDL",Female="BioG_HMF_N7Slayer_R.SLYa.HMF_SHP_SLYa_MDL",bHasBreather=False,bHideHead=False,bHideHair=False),GameEffects=("SFXGame.SFXGameEffect_Gear_N7Torso"),ID=9000,PlotFlag=-1,Type=CustomizableType_Torso)
+   - Female="BioG_HMF_N7Slayer_R.SLYa.HMF_SHP_SLYa_MDL"
+   - This bit is broken down to the name of your (1) PCC then the name of their (2) link then the name of the (3) model (see Figure 33)
+   - bHasBreather=True,bHideHead=True,bHideHair=True = This means it hides the head and hair and also applies the radio like effect to Sheps voice
+   - PlotFlag=-1 means it is automatically in the locker
+
+![](https://i.imgur.com/GjKCe9V.png)
+
+_Figure 33_
+
+2. This would then be for adding it to casual
+> [SFXGame.SFXPawn_Player]
+> +CasualAppearances=(Mesh=(Male="BIOG_HMM_ARM_CTH_R.CTHa.HMM_ARM_CTHa_MDL",Female="BioG_HMF_N7Slayer_R.SLYa.HMF_SHP_SLYa_MDL",bHasBreather=False,bHideHead=False,bHideHair=False),ID=9000,PlotFlag=-1,Type=CustomizableType_Torso)
+
+3. And then for adding it to both:
+> [SFXGame.SFXPawn_Player]
+> +FullBodyAppearances=(Id=140001,Mesh=(Male="BIOG_HMM_ARM_CTH_R.CTHa.HMM_ARM_CTHa_MDL",Female="BioG_HMF_N7Slayer_R.SLYa.HMF_SHP_SLYa_MDL",bHasBreather=False,bHideHead=False,bHideHair=False),GameEffects=("SFXGame.SFXGameEffect_Gear_N7Torso"),ID=9000,PlotFlag=-1,Type=CustomizableType_Torso)
+> +CasualAppearances=(Mesh=(Male="BIOG_HMM_ARM_CTH_R.CTHa.HMM_ARM_CTHa_MDL",Female="BioG_HMF_N7Slayer_R.SLYa.HMF_SHP_SLYa_MDL",bHasBreather=False,bHideHead=False,bHideHair=False),ID=9001,PlotFlag=-1,Type=CustomizableType_Torso)
+
+# Editing your BioGame.ini for ME3OT/LE3
+This part of the tutorial will be repeating a few things from the linked tutorials at the beginning of this one.
+So this presumes you know what I am talking about and already have set up a BioGame.xml in your unpacked Default_DLC_MOD_YOURMODNAME.bin
+
+1. This is an example for ME3OT/LE3 (see Figure 34)
+   - Female="BioG_HMF_N7Slayer_R.SLYa.HMF_SHP_SLYa_MDL"
+   - This bit is broken down to the name of your (1) PCC then the name of their (2) link then the name of the (3) model (see Figure 33)
+   - bHasBreather=True,bHideHead=True,bHideHair=True = This means it hides the head and hair and also applies the radio like effect to Sheps voice
+   - PlotFlag=-1 means it is automatically in the locker
+
+
+![](https://i.imgur.com/yePH3rP.png)
+
+_Figure 34_
+
+# Finishing your Mod
+
+You can now follow the end of this tutorial for [ME2OT/LE2](https://github.com/ME3Tweaks/LegendaryExplorer/wiki/How-to-make-your-LE2-Coal-Edits-into-the-more-compatible-DLC-Mods) and this one for [ME3OT/LE3](https://github.com/ME3Tweaks/LegendaryExplorer/wiki/How-to-make-your-LE3-Coal-Edits-into-the-more-compatible-DLC-Mods-format) on how to test your mod and pack it ready for upload to nexusmods.
+
+I hope the tutorial was helpful
