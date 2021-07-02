@@ -2,6 +2,7 @@ This tutorial is for creating your outfit/armour as a new asset for Shepard rath
 This is more compatible than replacements, currently so is a good way of making new outfits/armours for Shepard.
 
 This shows using the ME3Explorer but I have been told it will work with Lexplorer too.
+
 Will be updated for Lexplorer images in a few days.
 
 # Preparation for creating your new asset for Shepard
