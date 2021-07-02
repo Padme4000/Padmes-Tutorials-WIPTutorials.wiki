@@ -2,6 +2,7 @@ This tutorial is for creating your outfit/armour as a new asset for Shepard rath
 This is more compatible than replacements, currently so is a good way of making new outfits/armours for Shepard.
 
 This shows using the ME3Explorer but I have been told it will work with Lexplorer too.
+Will be updated for Lexplorer images in a few days.
 
 # Preparation for creating your new asset for Shepard
 
@@ -251,7 +252,9 @@ So this presumes you know what I am talking about and already have set up a BioG
 
 ```
 [SFXGame.SFXPawn_Player]
- +FullBodyAppearances=(Id=140001,Mesh=(Male="BIOG_HMM_ARM_CTH_R.CTHa.HMM_ARM_CTHa_MDL",Female="BioG_HMF_N7Slayer_R.SLYa.HMF_SHP_SLYa_MDL",bHasBreather=False,bHideHead=False,bHideHair=False)
+ +FullBodyAppearances=(Id=140001,Mesh=(Male="BIOG_HMM_ARM_CTH_R.CTHa.HMM_ARM_CTHa_MDL",
+Female="BioG_HMF_N7Slayer_R.SLYa.HMF_SHP_SLYa_MDL"
+,bHasBreather=False,bHideHead=False,bHideHair=False)
 ,GameEffects=("SFXGame.SFXGameEffect_Gear_N7Torso"),ID=9000,PlotFlag=-1,Type=CustomizableType_Torso)
 ```
    - Female="BioG_HMF_N7Slayer_R.SLYa.HMF_SHP_SLYa_MDL"
