@@ -1,11 +1,13 @@
 This tutorial is for creating your outfit/armour as a new asset for Shepard rather than a replacement.
 This is more compatible than replacements, currently so is a good way of making new outfits/armours for Shepard.
 
+This shows using the ME3Explorer but I have been told it will work with Lexplorer too.
+
 # Preparation for creating your new asset for Shepard
 
 1. You first want to create your DLC with the starter kit in ME3 Tweaks
-   - For LE2 you want to create a BioGame.ini in your DLC folder
-   - For LE3 you want to unpack your DLC's coalesced file which will be named something like Default_DLC_MOD_YOURMODNAME.bin
+   - For ME2OT/LE2 you want to create a BioGame.ini in your DLC folder
+   - For ME3OT/LE3 you want to unpack your DLC's coalesced file which will be named something like Default_DLC_MOD_YOURMODNAME.bin
 2. You can follow this tutorial for [ME2OT/LE2](https://github.com/ME3Tweaks/LegendaryExplorer/wiki/How-to-make-your-LE2-Coal-Edits-into-the-more-compatible-DLC-Mods) and this one for [ME3OT/LE3](https://github.com/ME3Tweaks/LegendaryExplorer/wiki/How-to-make-your-LE3-Coal-Edits-into-the-more-compatible-DLC-Mods-format) on how to create your DLC folder as well as unpack Coalesced files.
    - Don't worry I will go into what our BioGame.ini/Default_DLC_MOD_YOURMODNAME.bin need to look like in this page as well
 3. Have your mesh ready for import into a PCC. You can follow [this tutorial](https://github.com/ME3Tweaks/LegendaryExplorer/wiki/How-to-get-your-meshes-setup-for-import-into-a-PCC) for getting your mesh setup for import
@@ -247,8 +249,11 @@ _Figure 32_
 This part of the tutorial will be repeating a few things from the linked tutorials at the beginning of this one.
 So this presumes you know what I am talking about and already have set up a BioGame.ini in your DLC folder that we will now edit:
 
-> [SFXGame.SFXPawn_Player]
-> +FullBodyAppearances=(Id=140001,Mesh=(Male="BIOG_HMM_ARM_CTH_R.CTHa.HMM_ARM_CTHa_MDL",Female="BioG_HMF_N7Slayer_R.SLYa.HMF_SHP_SLYa_MDL",bHasBreather=False,bHideHead=False,bHideHair=False),GameEffects=("SFXGame.SFXGameEffect_Gear_N7Torso"),ID=9000,PlotFlag=-1,Type=CustomizableType_Torso)
+```
+[SFXGame.SFXPawn_Player]
+ +FullBodyAppearances=(Id=140001,Mesh=(Male="BIOG_HMM_ARM_CTH_R.CTHa.HMM_ARM_CTHa_MDL",Female="BioG_HMF_N7Slayer_R.SLYa.HMF_SHP_SLYa_MDL",bHasBreather=False,bHideHead=False,bHideHair=False)
+,GameEffects=("SFXGame.SFXGameEffect_Gear_N7Torso"),ID=9000,PlotFlag=-1,Type=CustomizableType_Torso)
+```
    - Female="BioG_HMF_N7Slayer_R.SLYa.HMF_SHP_SLYa_MDL"
    - This bit is broken down to the name of your (1) PCC then the name of their (2) link then the name of the (3) model (see Figure 33)
    - bHasBreather=True,bHideHead=True,bHideHair=True = This means it hides the head and hair and also applies the radio like effect to Sheps voice
