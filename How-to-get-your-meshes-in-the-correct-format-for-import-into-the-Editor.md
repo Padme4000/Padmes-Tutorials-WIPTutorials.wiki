@@ -48,16 +48,14 @@ If you only have one UV this will speed up the process. However if you have more
 
 # Export as FBX for meshes with more than one UV
 1. First you need this [autodesk exe](https://images.autodesk.com/adsk/files/fbx20133_converter_win_x64.exe) to convert blenders fbx from 2014 FBX to 2013 FBX
-2. For FBX export settings have Selected Objects ticked if you have more than one outfit in your scene, and under Geometry have Smoothing as Face, and under Armature Add Leaf Bones unticked (see Figure 02)
+2. you also need a [fbx plugin](https://drive.google.com/file/d/1t6K2_M7vizbX6OhwaaUrLXfyw5_miQgN/view) that fixes the fbx export from blender that adds 1 extra bone 
+ - The fbx export script needs to be copied over the one found in your addons folder 
+ - for example Blender\2.93\scripts\addons\io_scene_fbx
+3. For FBX export settings have Selected Objects ticked if you have more than one outfit in your scene, and under Geometry have Smoothing as Face, and under Armature Add Leaf Bones unticked (see Figure 02)
 
 ![](https://i.imgur.com/cxxCOl6.png)
 
 _Figure 02_
-
-If using an older version of blender than 2.81 you also need a [fbx plugin](https://drive.google.com/file/d/1t6K2_M7vizbX6OhwaaUrLXfyw5_miQgN/view) that fixes the fbx export from blender that adds 1 extra bone 
-1.. The fbx export script needs to be copied over the one found in your addons folder 
-   - for example Blender\2.79\scripts\addons\io_scene_fbx
-
 
 Then convert to UDK using [2015 Unreal Development Kit Direct Download Link](https://www.indiedb.com/downloads/mirror/127947/123/b8a5f41f794b8ae4071306bc5bd3eafa/?referer=https%3A%2F%2Fgithub.com%2FPadme4000%2FPadmes-snippets%2Fwiki%2FHow-to-get-your-meshes-in-the-correct-format-for-import) and where it is [from](https://www.indiedb.com/engines/unreal-development-kit/downloads/february-2015-unreal-development-kit-udk)
 
