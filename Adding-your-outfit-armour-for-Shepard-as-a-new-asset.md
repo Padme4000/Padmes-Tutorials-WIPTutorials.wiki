@@ -356,8 +356,7 @@ In your BioGame.xml add the vanilla lines for the prologue outfit (CHTi)
 <Value type="4">(Mesh=(Male="BIOG_HMM_ARM_CTH_R.CTHi.HMM_ARM_CTHi_MDL",MaleMaterialOverride="BIOG_HMM_ARM_CTH_R.CTHi.HMM_ARM_CTHi_DMG_MAT_2a",Female="biog_hmf_arm_cth_r.CTHi.HMF_ARM_CTHi_MDL",FemaleMaterialOverride="biog_hmf_arm_cth_r.CTHi.HMF_ARM_CTHi_MAT_2a"),Id=5,PlotFlag=21752,Type=CustomizableType_Torso)</Value>
  - Changing the Type 2 to Type 4 to remove these lines, sadly Type 0 doesn't work so we first have to remove the lines then add our new lines
 
->
-<Value type="3">(Mesh=(Male="BIOG_HMM_ARM_CTH_R.CTHi.HMM_ARM_CTHi_MDL",Female="biog_hmf_arm_cth_r.CTHi.HMF_ARM_CTHi_MDL"),Id=4,PlotFlag=-1,Type=CustomizableType_Torso)</Value>
+> <Value type="3">(Mesh=(Male="BIOG_HMM_ARM_CTH_R.CTHi.HMM_ARM_CTHi_MDL",Female="biog_hmf_arm_cth_r.CTHi.HMF_ARM_CTHi_MDL"),Id=4,PlotFlag=-1,Type=CustomizableType_Torso)</Value>
 <Value type="3">(Mesh=(Male="BIOG_HMM_ARM_CTH_R.CTHi.HMM_ARM_CTHi_MDL",Female="biog_hmf_arm_cth_r.CTHi.HMF_ARM_CTHi_MDL"),Id=5,PlotFlag=21752,Type=CustomizableType_Torso)</Value>
  - This example is still showing the vanilla mesh, so you just need to copy the section from your casual/armour
  - So for my Jacob armour it would be adding these to each Type 3 line over the vanilla mesh Male="BioG_HMM_JACb_R.JACb.HMM_ARM_JACb_MDL",Female="BioG_HMF_JACb_R.JACb.HMF_ARM_JACb_MDL" 
