@@ -14,7 +14,7 @@ Before I get into the tutorial I want to mention keeping a record of what ID/con
 
 # Start of the Tutorial
 
-So this tutorial will be using Clothing/Armour as an example but it is pretty much the same for the other items too. Just compare against a similar item in the store.
+So this tutorial will be using Clothing/Armour as an example but it is pretty much the same for the other items too. Just compare against a similar item in the store. 
 
 1. We want to make some conditionals for our store items.
 2. So we first open ME3 Tweaks Mod Manager and then go to Tools > Legendary Explorer
@@ -57,5 +57,19 @@ _[Figure 05](https://i.imgur.com/ZG5PbQj.png)
     - We use Bool false so it is not auto unlocked
     - plot.bools 26000 anything above this and unique should work
   - For each item you need a new conditional + plot.bools
-  - ((plot.bools[17662] == Bool true) && (plot.bools[26000] == Bool false))
     - so if we add the first part to the conditional we are making the item only unlock for Broshep (bool false) or Femshep (Bool true)
+so to recap just unlocking for Broshep we'd use
+
+> ((plot.bools[17662] == Bool false) && (plot.bools[26000] == Bool false))
+
+just unlocking for femshep would be
+
+> ((plot.bools[17662] == Bool true) && (plot.bools[26000] == Bool false))
+
+for both Femshep and Broshep
+
+> (plot.bools[26000] == Bool false)
+
+For my mod personally that I am using in this example requires it for both so I will be using the (plot.bools[26000] == Bool false) conditional
+
+9. Once you've made your edits to your bool
