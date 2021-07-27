@@ -91,7 +91,8 @@ The Highest TLK in base game LE3 is 817979 the very high end is 134217731 so in 
 
 1. Drag and drop each TLK one by one (batch conversion does not work) 
    - you need to do them all otherwise your mod won't run for these languages. DEU, ESN, FRA, INT, ITA, JPN, POL, RUS
-   - you can use an online translator if you wish or just paste your English versions from INT into the others
+   - you can use an online translator if you wish or just paste your English versions from INT into the others if you prefer not using an online translator
+   - Or if you know someone willing to translate in one of the other languages that's great too
 
 # Editing the BioUI.xml
 
