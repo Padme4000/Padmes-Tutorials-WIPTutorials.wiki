@@ -12,6 +12,11 @@ Before I get into the tutorial I want to mention keeping a record of what ID/con
  - as a side note please don't use these as it will clash with my mods then
  - but this is a good example of keeping track of everything so you know you won't accidentally clash with your own mods too
 
+# What you need for this tutorial
+
+- [ME3 Tweaks Mod Manager](https://www.nexusmods.com/masseffectlegendaryedition/mods/2)
+- [NotePad ++](https://notepad-plus-plus.org/downloads/) for any line editing this helps so much
+
 # Start of the Tutorial
 
 So this tutorial will be using Clothing/Armour as an example but it is pretty much the same for the other items too. Just compare against a similar item in the store. 
@@ -50,7 +55,7 @@ _[Figure 04](https://i.imgur.com/qzT05lo.png)_
 
 ![](https://i.imgur.com/ZG5PbQj.png)
 
-_[Figure 05](https://i.imgur.com/ZG5PbQj.png)
+_[Figure 05](https://i.imgur.com/ZG5PbQj.png)_
 
 8. Now we want to edit our conditional
   - If wanting the item unlocking for both Femshep and Broshep we will use (plot.bools[26000] == Bool false)
@@ -72,4 +77,106 @@ for both Femshep and Broshep
 
 For my mod personally that I am using in this example requires it for both so I will be using the (plot.bools[26000] == Bool false) conditional
 
-9. Once you've made your edits to your bool
+9. Once you've made your edits to your bool press Compile and Replace then save via File > Save or Ctrl + S (see Figure 06)
+
+![](https://i.imgur.com/nsV7cHH.png)
+
+_[Figure 06](https://i.imgur.com/nsV7cHH.png)_
+
+10. Continue adding conditionals until you have enough for your items. Making sure you have one for each item. If a pair like with my mod that is for both femshep and broshep you only need one for the two of them.
+
+# Editing the BioUI.xml
+
+1. Now we are going to make the edits needed to our BioUI.xml
+
+If you haven't already unpack your Default_DLC_Mod_YOURMODNAMEHERE.bin by dragging and dropping it over the ME3 Tweaks Mod Manager (see Figure 07)
+
+![](https://i.imgur.com/x7g3U8g.png)
+
+_[Figure 07](https://i.imgur.com/x7g3U8g.png)_
+
+So in the BioUI this line is what determines what store your item goes into:
+
+> 		<Section name="sfxgamecontent.sfxguidata_store_human">
+ - This in paricular is the Kassa Fabrication Store
+
+So before I continue first choose which store you want to add your item to. Here are a list of what each one is.
+
+SFXGUIData_Store_Asari = Nos Astra Sporting Goods
+
+SFXGUIData_Store_Batarian = Batarian State Arms
+
+SFXGUIData_Store_Hanar = Kanala Exports
+
+SFXGUIData_Store_Hospital = Sirta Supplies
+
+SFXGUIData_Store_Human= Kassa Fabrication
+
+SFXGUIData_Store_Salarian = Aegohr Munitions
+
+SFXGUIData_Store_Spectre = Spectre Requisitions
+
+SFXGUIData_Store_Turian = Cipritine Armory
+
+SFXGUIData_Store_Volus = Elkoss Combine Arsenal Supplies
+
+2. So first I advise to turn on Word Wrap to NotePad ++ go to View > Word Wrap and click Word Wrap this means any lines that go beyond your screen will be compact so you don't have to side scroll
+
+3. This is what we will start with in our BioUI.xml (see Figure 08)
+
+![](https://i.imgur.com/p8AZypB.png)
+
+_[Figure 08](https://i.imgur.com/p8AZypB.png)_
+
+4. We want to change make some edits/additions (see Figure 09)
+Changing
+
+> 	`<Sections />`
+
+to
+
+> 	`<Sections>`
+
+  - Adding the line
+
+> 		<Section name="sfxgamecontent.sfxguidata_store_human">
+
+  - making sure to reference the store we want to add our item to
+  - and then under this line add
+
+> 			<Property name="storeitemarray">
+
+![](https://i.imgur.com/dpUc6eb.png)
+
+_[Figure 09](https://i.imgur.com/dpUc6eb.png)_
+
+5. Now we add the line that is for our item in the store (see Figure 10)
+
+
+>				<Value type="3">(ItemType=TYPE_QUEST,ArmorID=110007,BaseCost=0,PlotUnlockConditionalID=516849,PlotPurchaseID[0]=29399,ChoiceEntry=(srChoiceName=400002,srChoiceDescription=400003),LargeImage="gui_codex_images.Store.STO_JacobArmour_512x256",SmallImage="GUI_Icons.Notifications.NT_Store_256x1286")</Value>
+			</Property>
+			<Property name="storename" type="0">Human</Property>
+		</Section>
+	</Sections>
+
+
+Now breaking down each part of the above which is using my mod edits as an example
+ - Value type="3" so it is added as a new item
+ - ItemType=TYPE_QUEST I found works best for Casuals
+> ItemType=TYPE_WEAPON
+ItemType=TYPE_SHOULDERS
+ItemType=TYPE_ARMS
+ItemType=TYPE_LEGS
+ItemType=TYPE_TORSO
+ItemType=TYPE_Helmet
+
+ - ArmorID=110007 
+   - must be the same as your ID for your item in the BioGame.xml
+ - BaseCost=0 
+   - what you want your item to cost in the store, if you want to use the store to sort between Broshep and femshep only clothing by being in the store then I usually put the cost at 0
+ - PlotUnlockConditionalID=516849 
+   - this should match the ID you gave your conditional at the beginning of this tutorial (see Figure 10)
+ - PlotPurchaseID[0]=29399
+   - this should match the plot.bool ID you gave in your conditional at the beginning of this tutorial (see Figure 10)
+ - srChoiceName=400002
+   - this should match the tlk ID you gave your item
