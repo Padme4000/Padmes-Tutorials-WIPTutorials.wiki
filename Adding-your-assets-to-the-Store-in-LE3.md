@@ -85,6 +85,14 @@ _[Figure 06](https://i.imgur.com/nsV7cHH.png)_
 
 10. Continue adding conditionals until you have enough for your items. Making sure you have one for each item. If a pair like with my mod that is for both femshep and broshep you only need one for the two of them.
 
+# Editing your DLC TLKs
+
+The Highest TLK in base game LE3 is 817979 the very high end is 134217731 so in between this numbers means you should be safe. 
+
+1. Drag and drop each TLK one by one (batch conversion does not work) 
+   - you need to do them all otherwise your mod won't run for these languages. DEU, ESN, FRA, INT, ITA, JPN, POL, RUS
+   - you can use an online translator if you wish or just paste your English versions from INT into the others
+
 # Editing the BioUI.xml
 
 1. Now we are going to make the edits needed to our BioUI.xml
@@ -179,4 +187,26 @@ ItemType=TYPE_Helmet
  - PlotPurchaseID[0]=29399
    - this should match the plot.bool ID you gave in your conditional at the beginning of this tutorial (see Figure 10)
  - srChoiceName=400002
-   - this should match the tlk ID you gave your item
+   - this should match the tlk ID you gave your item in your TLKs in your DLC's CookedPCConsole
+ - srChoiceDescription=400003
+   - this should match the tlk ID you gave your item in your TLKs in your DLC's CookedPCConsole
+ - LargeImage="gui_codex_images.Store.STO_JacobArmour_512x256"
+   - this dictates the image shown in the store for your item, if you don't want one you can simply remove this. If you want to add an image to the store follow this section
+ - SmallImage="GUI_Icons.Notifications.NT_Store_256x1286"
+   - this you can just leave like the vanilla line in the vanilla BioUI.xml
+
+![](https://i.imgur.com/nuh7MfU.png)
+
+_[Figure 10](https://i.imgur.com/nuh7MfU.png)_
+
+So now our BioUI.xml is ready
+
+# Editing your BioGame.xml
+
+So if you followed the tutorial Adding your outfit armour for Shepard as a new asset you will already have a base BioGame.xml setup for your outfit/armour 
+
+All you need to edit is the PlotflagID= to match the plot.bool in your conditionals and the PlotPurchaseID[0]= in your BioUI.xml (see Figure 11)
+
+![](https://i.imgur.com/1QvX3pI.png)
+
+_[Figure 11](https://i.imgur.com/1QvX3pI.png)_
