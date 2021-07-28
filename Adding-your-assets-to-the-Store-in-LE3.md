@@ -54,7 +54,7 @@ _[Figure 04](https://i.imgur.com/qzT05lo.png)_
 
 7. Enter your Conditional ID (see Figure 05)
    - A high number is best not to clash with the games own conditionals
-   - 4232 is the highest in the base game so anything above 5000 should be safe
+   - 4232 is the highest in the base game so anything above 5000 should be safe as long as its also unique to other mods
 
 ![](https://i.imgur.com/ZG5PbQj.png)
 
