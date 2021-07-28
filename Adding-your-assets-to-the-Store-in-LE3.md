@@ -60,10 +60,11 @@ _[Figure 04](https://i.imgur.com/qzT05lo.png)_
 
 _[Figure 05](https://i.imgur.com/ZG5PbQj.png)_
 
-8. Now we want to edit our conditional
+8. Now we want to edit our conditional plot bools 
   - If wanting the item unlocking for both Femshep and Broshep we will use (plot.bools[26000] == Bool false)
     - We use Bool false so it is not auto unlocked
-    - plot.bools 26000 anything above this and unique should work
+    - plot.bools 26000 anything above this but below 30000 and unique should work
+     - I say unique as if it isn't it will clash with another mod
   - For each item you need a new conditional + plot.bools
     - so if we add the first part to the conditional we are making the item only unlock for Broshep (bool false) or Femshep (Bool true)
 so to recap just unlocking for Broshep we'd use
