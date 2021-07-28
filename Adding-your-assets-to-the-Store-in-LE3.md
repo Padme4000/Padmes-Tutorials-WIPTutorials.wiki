@@ -92,6 +92,8 @@ _[Figure 06](https://i.imgur.com/nsV7cHH.png)_
 # Editing your DLC TLKs
 
 The Highest TLK in base game LE3 is 817979 the very high end is 134217731 so in between these numbers means you should be safe. 
+ -  you may notice mine fall under that number, I was lucky I ended up using ones that the game doesn't use for whatever reason. So if you're not checking the vanilla TLK's yourself it is best to stick between or higher than the numbers above.
+ - if you wish to look at the games TLK's to find whether one you want to use is used or not use the TLK editor in Lexplorer and locate BioGame_INT.tlk in the CookedPCConsole of LE3
 
 1. Drag and drop each TLK one by one over the me3 tweaks mod manager (batch conversion does not work) 
    - you need to do them all otherwise your mod won't run for these languages. DEU, ESN, FRA, INT, ITA, JPN, POL, RUS
@@ -110,7 +112,7 @@ _[Figure 07](https://i.imgur.com/nVOwu3U.png)_
    - one you will use for the name of your outfit and the second for its description
    - do not edit any of the other string IDs
    - again anything in between 817979 and 134217731 should be safe, anything above will be safe too.
-   - some mod pages will list the TLK's they use so you won't clash (mine are at the top in my example spreadsheet)
+   - some mod pages will list the TLK's they use so you won't clash (mine are at the top in my example spreadsheet and again I was very lucky mine didn't clash with vanilla TLK's)
 >     <String id="TLK Number goes here">writing goes here</String>
 
 ![](https://i.imgur.com/ZI70njQ.png)
@@ -123,6 +125,69 @@ _[Figure 08](https://i.imgur.com/ZI70njQ.png)_
 
 7. Once you have finished adding all the ids you need, repack them. So Drag and drop each xml over me3 tweaks mod manager to repack them into .tlk
 8. Congrats your TLKs are now done, if you plan on not adding anymore lines right now you can delete the xml versions or move them somewhere else
+
+# Adding the Store as an alternative option to your mod
+
+If the store mod is going to be the base mod you can ignore this section
+
+1. So first what we want to do is make a new folder in the very first folder of your DLC mod (see Image 01)
+  - so where the DLC_MOD_YOURMODNAME folder is and the moddesc.ini
+
+![](https://i.imgur.com/Q2tGi6t.png)
+
+_[Image 01](https://i.imgur.com/Q2tGi6t.png)_
+
+2. Now Open ME3 Tweaks Mod Manager, right click on your mods name and go to Moddesc.ini editor (see Image 02)
+
+![](https://i.imgur.com/v6HSTHW.png)
+
+_[Image 02](https://i.imgur.com/v6HSTHW.png)_
+
+3. In the moddesc.ini editor go to Alternate Files (Custom DLC) Tab and click Add New Alternate File twice (see Image 03)
+  - mine already has alternate for it as a Chest piece and the default installation so you can ignore the chest piece as we are adding an alternate for the store + our default installation
+
+![](https://i.imgur.com/5C6LAl1.png)
+
+_[Image 03](https://i.imgur.com/5C6LAl1.png)_
+
+4. First we'll make our default installation show up (see Image 04)
+
+Condition = COND_ALWAYS 
+ - means it will always show up
+MoDOperation = OP_NOTHING
+ - this is due to being our default file
+FriendlyName = Jacobs Armour Casual Only - Auto Unlock
+ - what you want it show up as
+Description = Installs the armour as a Casual and automatically unlocked to the locker
+ - description of the mod if like mine your default installs Casual to locker
+ImageAssetName = JacobsArmour.jpg 
+ - this shows the image JacobsArmour.jpg that is located in the M3Images folder in the first folder of our DLC folder
+ImageHeight = 1000
+ - what the height of the image will be
+
+![](https://i.imgur.com/GmjtRS8.png)
+
+_[Image 04](https://i.imgur.com/GmjtRS8.png)_
+
+5. Now we want to add information to the second form for the store (see Image 05)
+
+Conditional = COND_MANUAL 
+ - meaning the user manually ticks it if they want to use it
+ModOperation = OP_SUBSTITUTE 
+ - meaning the bin will replace a specific file
+Altfile = Store\Default_DLC_MOD_Jacobs_Armour.bin 
+ - Store being the folder we made and the .bin being the replacement we want to use
+Modfile = DLC_MOD_Jacobs_Armour\CookedPCConsole\Default_DLC_MOD_Jacobs_Armour.bin
+ - This directs the new version to override the base version in our DLC mod
+Friendlyname = In the Kassa Fabrication Store
+ - as this both explains that the this optional adds it to the store but also which store I added it to
+Description = _Installs the outfits as store bought only so you can pick and choose what you want in the locker. Found in the Kassa Fabrication Store both on the Normandy and Citadel_
+
+![](https://i.imgur.com/ogMGydc.png)
+
+_[Image 05](https://i.imgur.com/ogMGydc.png)_
+
+6. Now when installing your mod it will give the user two options the default of your mod and the Store version
 
 # Setting up your Images for the Store
 
