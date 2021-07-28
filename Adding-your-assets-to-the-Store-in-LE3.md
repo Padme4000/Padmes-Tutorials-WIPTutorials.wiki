@@ -197,7 +197,19 @@ Description = _Installs the outfits as store bought only so you can pick and cho
 
 _[Image 05](https://i.imgur.com/ogMGydc.png)_
 
-6. Now when installing your mod it will give the user two options the default of your mod and the Store version
+6. Press Serialize at the bottom right (see Image 06)
+
+![](https://i.imgur.com/cOQiHCf.png)
+
+_[Image 06](https://i.imgur.com/cOQiHCf.png)_
+
+7. Now click Save moddesc.ini to mod (see Image 07)
+
+![](https://i.imgur.com/dZLYnKG.png)
+
+_[Image 07](https://i.imgur.com/dZLYnKG.png)_
+
+8. Now when installing your mod it will give the user two options the default of your mod and the Store version
 
 # Setting up your Images for the Store
 
