@@ -154,14 +154,19 @@ _[Image 03](https://i.imgur.com/5C6LAl1.png)_
 
 Condition = COND_ALWAYS 
  - means it will always show up
+
 MoDOperation = OP_NOTHING
  - this is due to being our default file
+
 FriendlyName = Jacobs Armour Casual Only - Auto Unlock
  - what you want it show up as
+
 Description = Installs the armour as a Casual and automatically unlocked to the locker
  - description of the mod if like mine your default installs Casual to locker
+
 ImageAssetName = JacobsArmour.jpg 
  - this shows the image JacobsArmour.jpg that is located in the M3Images folder in the first folder of our DLC folder
+
 ImageHeight = 1000
  - what the height of the image will be
 
@@ -173,14 +178,19 @@ _[Image 04](https://i.imgur.com/GmjtRS8.png)_
 
 Conditional = COND_MANUAL 
  - meaning the user manually ticks it if they want to use it
+
 ModOperation = OP_SUBSTITUTE 
  - meaning the bin will replace a specific file
+
 Altfile = Store\Default_DLC_MOD_Jacobs_Armour.bin 
  - Store being the folder we made and the .bin being the replacement we want to use
+
 Modfile = DLC_MOD_Jacobs_Armour\CookedPCConsole\Default_DLC_MOD_Jacobs_Armour.bin
  - This directs the new version to override the base version in our DLC mod
+
 Friendlyname = In the Kassa Fabrication Store
  - as this both explains that the this optional adds it to the store but also which store I added it to
+
 Description = _Installs the outfits as store bought only so you can pick and choose what you want in the locker. Found in the Kassa Fabrication Store both on the Normandy and Citadel_
 
 ![](https://i.imgur.com/ogMGydc.png)
