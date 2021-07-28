@@ -1,3 +1,5 @@
+First thank you to mrjack900 for helping with installing images into the store and teaching me how to lock something to Broshep or Femshep in the store. Without him some of this tutorial wouldn't have been possible.
+
 So this tutorial presumes you have your new assets ready to be added to the store. For example if you followed this tutorial [Adding your outfit armour for Shepard as a new asset](https://github.com/ME3Tweaks/LegendaryExplorer/wiki/Adding-your-outfit-armour-for-Shepard-as-a-new-asset) to set up your PCC and now all you are planning on doing is adding an option for your stuff to be in the store or just want them in the store.
 
 # Why is this only for LE3? 
@@ -36,12 +38,13 @@ _[Figure 01](https://i.imgur.com/l3eWYnQ.png)_
 _[Figure 02](https://i.imgur.com/yTGw1Ih.png)_
 
 5. Locate your DLC folder and name your conditional then click save (see Figure 03)
-   - So it doesn't clash with any other mods best to name it Conditional then your DLC name
-   - For example mine is Conditionals_DLC_MOD_Jacobs_Armour
+   - For naming, name it Conditionals and then your mod name directly after it this is so it works but also so it doesn't clash with other mods
+   - For example mine is ConditionalsDLC_MOD_Jacobs_Armour
+   - do not add a space or any value after the Conditionals except for your mods name otherwise it will not work
 
-![](https://i.imgur.com/lDEqbYI.png)
+![](https://i.imgur.com/qmihXTT.png)
 
-_[Figure 03](https://i.imgur.com/lDEqbYI.png)_
+_[Figure 03](https://i.imgur.com/qmihXTT.png)_
 
 6. Now lets add a new conditional. File > Add New Conditional or Ctrl + Shift + N (see Figure 04)
 
@@ -87,12 +90,137 @@ _[Figure 06](https://i.imgur.com/nsV7cHH.png)_
 
 # Editing your DLC TLKs
 
-The Highest TLK in base game LE3 is 817979 the very high end is 134217731 so in between this numbers means you should be safe. 
+The Highest TLK in base game LE3 is 817979 the very high end is 134217731 so in between these numbers means you should be safe. 
 
-1. Drag and drop each TLK one by one (batch conversion does not work) 
+1. Drag and drop each TLK one by one over the me3 tweaks mod manager (batch conversion does not work) 
    - you need to do them all otherwise your mod won't run for these languages. DEU, ESN, FRA, INT, ITA, JPN, POL, RUS
    - you can use an online translator if you wish or just paste your English versions from INT into the others if you prefer not using an online translator
    - Or if you know someone willing to translate in one of the other languages that's great too
+
+2. Once done you will have 8 xml's (see Figure 07)
+
+![](https://i.imgur.com/nVOwu3U.png)
+
+_[Figure 07](https://i.imgur.com/nVOwu3U.png)_
+
+3. Open them all in NotePad ++ or program of your choice. Though I advise NotePad ++ as it helps find errors that may pop up
+4. Go to the one called DLC_MOD_YOURMODNAME_INT.xml this is the international one, though if not translating the others you are safe
+5. Under the String with the word Male add two new strings (see Figure 08)
+   - one you will use for the name of your outfit and the second for its description
+   - do not edit any of the other string IDs
+   - again anything in between 817979 and 134217731 should be safe, anything above will be safe too.
+   - some mod pages will list the TLK's they use so you won't clash (mine are at the top in my example spreadsheet)
+>     <String id="TLK Number goes here">writing goes here</String>
+
+![](https://i.imgur.com/ZI70njQ.png)
+
+_[Figure 08](https://i.imgur.com/ZI70njQ.png)_
+
+6. Copy the lines to each xml under Male in order for your mod to work in those languages.
+   - again choose whether you translate them with an online translator or leave them in English
+   - or find someone who may be willing to translate your TLKs into another language
+
+7. Once you have finished adding all the ids you need, repack them. So Drag and drop each xml over me3 tweaks mod manager to repack them into .tlk
+8. Congrats your TLKs are now done, if you plan on not adding anymore lines right now you can delete the xml versions or move them somewhere else
+
+# Setting up your Images for the Store
+
+If you don't want to add images skip onto the next section.
+
+1. So first we need to make our new PCC for our images so we need package editor in Legendary Explorer (see Figure 09)
+   - naming your new PCC SFXImages_Store_somethingunique
+     - for example mine is SFXImages_Store_PALS_JacobArmour
+
+![](https://i.imgur.com/jhwoXv7.png)
+
+_[Figure 09](https://i.imgur.com/jhwoXv7.png)_
+
+2. Now open a new window of Package Editor and locate SFXImages_Store.pcc in the games directory
+   - for example mine is in C:\Program Files (x86)\Origin Games\Mass Effect Legendary Edition\Game\ME3\BioGame\CookedPCConsole
+
+3. Now with both windows open drag and drop the folder gui_codex_images from the games SFXImages_Store.pcc to the top line of your new pcc and on the window that pops up click Add only gui_codex_images (see Figure 10)
+
+![](https://i.imgur.com/FMaL44T.png)
+
+_[Figure 10](https://i.imgur.com/FMaL44T.png)_
+
+4. Now from the games SFXImages_Store.pcc drag and drop the store folder on top of the gui_codex_images folder in our DLC pcc (see Figure 11)
+
+![](https://i.imgur.com/19hEr3m.png)
+
+_[Figure 11](https://i.imgur.com/19hEr3m.png)_
+
+5. Now we drag and drop the amount of images we need into the Store folder and click on Clone All References (Experimental) (see Figure 12)
+
+![](https://i.imgur.com/OsJshQG.png)
+
+_[Figure 12](https://i.imgur.com/OsJshQG.png)_
+
+6. Once you have finished copying over the amount of images you need now we can rename them using Tools > Add Name or Ctrl + Shift + A (see Figure 13)
+
+![](https://i.imgur.com/gwaFqVR.png)
+
+_[Figure 13](https://i.imgur.com/gwaFqVR.png)_
+
+or go to the MetaData tab type in the new name in 0x0C Object Name and press Enter then OK on the message that pops up saying the name for your file does not exist (see Figure 14)
+
+![](https://i.imgur.com/kKaGKQM.png)
+
+_[Figure 14](https://i.imgur.com/kKaGKQM.png)_
+
+7. Once you've entered the name click Save all changes
+8. Repeat for all the images you added and then save your PCC if you haven't already
+9. Now go to the texture Tab Change Texture Cache to Create new TFC and then Import from File importing the image you created for the store to show off your item (see Figure 15)
+
+![](https://i.imgur.com/JV7Z5yx.png)
+
+_[Figure 15](https://i.imgur.com/kKaGKQM.png)_
+
+10. Make sure to name your TFC the same as your mod (see Figure 16)
+
+![](https://i.imgur.com/1mwQOIC.png)
+
+_[Figure 16](https://i.imgur.com/1mwQOIC.png)_
+
+11. Repeat for all your store images
+12. Now we need to edit our dlc BioEngine.xml so the game will use our images
+13. under the section 	
+
+>			<Property name="seekfreepcpaths">
+				<Value type="2">..\..\BIOGame\DLC\DLC_Shared\CookedPCConsole</Value>
+				<Value type="2">..\..\BIOGame\DLC\DLC_MOD_Jacobs_Armour\CookedPCConsole</Value>
+			</Property>
+		</Section>
+
+Add
+
+>		<Section name="sfxgame.sfxengine">
+			<Property name="dynamicloadmapping">
+				<Value type="3">(ObjectName="gui_codex_images.Store.STO_JacobsArmour_512x256",SeekFreePackageName="SFXImages_Store_PALS_JacobArmour")</Value>
+			</Property>
+		</Section>
+
+So lets break this line down
+
+> <Value type="3">(ObjectName="gui_codex_images.Store.STO_JacobsArmour_512x256",SeekFreePackageName="SFXImages_Store_PALS_JacobArmour")</Value>
+
+> ObjectName="gui_codex_images.Store.STO_JacobsArmour_512x256"
+
+  - This section is both the first and second folder we copied over + the name of our image
+
+> SeekFreePackageName="SFXImages_Store_PALS_JacobArmour"
+
+  - This section is the name of your PCC we made for our images
+
+Replace the sections for your own and if you have multiple additions to the store remember to make a new line like above for each image
+
+So for my BioEngine.xml it looks like this (see Figure 17)
+
+![](https://i.imgur.com/rX3eKIu.png)
+
+_[Figure 17](https://i.imgur.com/rX3eKIu.png)_
+
+Now are images are set to work with our BioUI
 
 # Editing the BioUI.xml
 
@@ -188,11 +316,11 @@ ItemType=TYPE_Helmet
  - PlotPurchaseID[0]=29399
    - this should match the plot.bool ID you gave in your conditional at the beginning of this tutorial (see Figure 10)
  - srChoiceName=400002
-   - this should match the tlk ID you gave your item in your TLKs in your DLC's CookedPCConsole
+   - this should match the tlk ID you gave your item name in your TLKs in your DLC's CookedPCConsole
  - srChoiceDescription=400003
-   - this should match the tlk ID you gave your item in your TLKs in your DLC's CookedPCConsole
- - LargeImage="gui_codex_images.Store.STO_JacobArmour_512x256"
-   - this dictates the image shown in the store for your item, if you don't want one you can simply remove this. If you want to add an image to the store follow this section
+   - this should match the tlk ID you gave your item description in your TLKs in your DLC's CookedPCConsole
+ - LargeImage="gui_codex_images.Store.STO_JacobsArmour_512x256"
+   - this dictates the image you added earlier in 'Setting up your Images for the Store' if you opted out of adding images just remove this line or leave between the "" blank
  - SmallImage="GUI_Icons.Notifications.NT_Store_256x1286"
    - this you can just leave like the vanilla line in the vanilla BioUI.xml
 
@@ -205,6 +333,8 @@ So now our BioUI.xml is ready
 # Editing your BioGame.xml
 
 So if you followed the tutorial Adding your outfit armour for Shepard as a new asset you will already have a base BioGame.xml setup for your outfit/armour 
+
+1. If wanting to make this is an optional choice for your users do not edit your CookedPCConsole bin. Instead make a new folder called Store and copy/paste your DLC.bin there and edit those.
 
 All you need to edit is the PlotflagID= to match the plot.bool in your conditionals and the PlotPurchaseID[0]= in your BioUI.xml (see Figure 11)
 
