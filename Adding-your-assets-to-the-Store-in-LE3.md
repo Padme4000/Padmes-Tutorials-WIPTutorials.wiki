@@ -429,3 +429,5 @@ All you need to edit is the PlotflagID= to match the plot.bool in your condition
 ![](https://i.imgur.com/1QvX3pI.png)
 
 _[Figure 11](https://i.imgur.com/1QvX3pI.png)_
+
+Remember as always to remove loose files before publishing your mod.
