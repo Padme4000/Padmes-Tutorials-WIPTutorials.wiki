@@ -261,6 +261,7 @@ _[Figure 14](https://i.imgur.com/kKaGKQM.png)_
 7. Once you've entered the name click Save all changes
 8. Repeat for all the images you added and then save your PCC if you haven't already
 9. Now go to the texture Tab Change Texture Cache to Create new TFC and then Import from File importing the image you created for the store to show off your item (see Figure 15)
+ - I do this as a precaution but it seems the textures get added directly to the PCC rather than any tfc so don't worry if the cache name changes
 
 ![](https://i.imgur.com/JV7Z5yx.png)
 
