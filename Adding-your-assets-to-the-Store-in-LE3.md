@@ -4,7 +4,9 @@ So this tutorial presumes you have your new assets ready to be added to the stor
 
 # Why is this only for LE3? 
 
-Well simply put because LE3 is a lot easier to do this per modder. For LE2 if you want it added to the store all you need to do is get in contact with the maker of this mod [Expanded Shepard Armory (ME2LE)](https://www.nexusmods.com/masseffectlegendaryedition/mods/5) and have an image ready for the store. As LE2 is much more complicated and is much easier to run into conflicts with other mods. Your mod will still be on its own page but the code that activates it in the store would then be in ESA. Big thank you to Khaar for making LE2 store additions possible.
+Well simply put because LE3 is a lot easier to do this per modder. For LE2 if you want it added to the store it is more complicated as unlike LE3 it doesn't use conditionals instead it uses sequences. Which are much easier to clash with each other. Doesn't mean you can't try, just means be aware your store edits may clash with others. As I was told you have to work some magic as two items with the same store ID can cause conflicts even within your own mod.
+
+If you want a more accessible option the creator of this mod [Expanded Shepard Armory (ME2LE)](https://www.nexusmods.com/masseffectlegendaryedition/mods/5) has made it so you can add things to the store all you will need to do is to contact the creator and have an image ready for the store. Remember be polite. As LE2 is much more complicated and is much easier to run into conflicts with other mods. Your mod will still be on its own page but the code that activates it in the store would then be in ESA. Big thank you to Khaar for making things easier for LE2 store additions.
 
 # Extra Tip
 
