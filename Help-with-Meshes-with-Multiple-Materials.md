@@ -87,7 +87,7 @@ So assuming you have followed the above and assigned all your materials in both 
 _[Figure 9](https://i.imgur.com/y2Bwjkd.png)_
 
 2. Now in order for multiple materials for hair to work we have to remove the references to textures within save editor (see Figure 10)
- - under texture parameters remove all texture references
+ - under texture parameters remove all texture references so they become 'empty'
  - this way the game reads the DLC for the information instead of the save file
 
 ![](https://i.imgur.com/X8wElLA.png)
