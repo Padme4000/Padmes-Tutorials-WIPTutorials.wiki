@@ -55,6 +55,7 @@ _[Figure 5](https://i.imgur.com/UL76N3M.png)_
 _[Figure 6](https://i.imgur.com/nxf4tZ8.png)_
 
 4. Now to assign our Materials we need to look at our new PCC in Package Editor at the same time as Meshplorer (see Figure 7)
+    - this is where our order of materials from Blender come into play, the order of your materials must match the same order as blender
     - Look at the number next to our other materials. In the example it is 856
     - Click on one of the blank (null) material slots in Meshplorer
     - Type in the number from the material in the PCC so 856
@@ -70,3 +71,27 @@ _[Figure 7](https://i.imgur.com/bJ8PkFF.png)_
 ![](https://i.imgur.com/VHz3ujv.png)
 
 _[Figure 8](https://i.imgur.com/VHz3ujv.png)_
+
+# Hair
+
+So assuming you have followed the above and assigned all your materials in both blender and your package (PCC) the next step is using save editor to make it show in game.
+
+1. So like normal you will point to your mesh name in save editor (see Figure 9)
+ - for my example I use biog_hmf_hir_padme.Hair_Pad01.HMF_HIR_Pad01_MDL
+ - biog_hmf_hir_padme is the name of the package (pcc)
+ - Hair_Pad01 is the folder within the pcc that your mesh is in
+ - HMF_HIR_Pad01_MDL the name of your mesh
+
+![](https://i.imgur.com/y2Bwjkd.png)
+
+_[Figure 9](https://i.imgur.com/y2Bwjkd.png)_
+
+2. Now in order for multiple materials for hair to work we have to remove the references to textures within save editor (see Figure 10)
+ - under texture parameters remove all texture references
+ - this way the game reads the DLC for the information instead of the save file
+
+![](https://i.imgur.com/X8wElLA.png)
+
+_[Figure 10](https://i.imgur.com/X8wElLA.png)_
+
+Now when you or your mod user loads their save, the game should show your hair with all its materials
