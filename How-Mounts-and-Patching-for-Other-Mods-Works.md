@@ -40,7 +40,7 @@ So first how do you know if your mod needs a patch for another? Personally I kee
 
 Now if a user comments on your mod asking for a patch you know your mod mount number but then want to check the other mods mount number.
 
-##Checking the Mount of the Other Mod
+## Checking the Mount of the Other Mod
 
 First if it has already been added to the database you can go here
 [Known DLC Mods](https://me3tweaks.com/mods/known_dlc_mods)
@@ -50,7 +50,7 @@ If it is higher than yours, then that mod is the one that would require to make 
 
 If the mod is not yet in the database, open up Legendary Explorer and go to the Utilities tab and open Mount Editor (See image 02)
 
-##Patching Tips
+## Patching Tips
 
 Do not make a patch without finding out if the other modder is okay with a patch, in some cases a mod page may already say somewhere its okay with patching, in which case you're good to go. 
 
@@ -60,7 +60,7 @@ Everyone has the right to say no, and really they don't need to explain why they
 
 In other cases a mod may have files they cannot give permission for you to patch because they have assets made by a third party. Such as say you got permission from a simmer, you can't give permission to someone else to have that asset in their mods. That person would require getting permission from the same simmer unless they have open permissions. So unless the other person has permissions from the same person they can not include that file that includes their assets.
 
-###Mod with lots of Edits/Files
+### Mod with lots of Edits/Files
 
 If your mod has many files it may just be too much work for them to implement the patch. Remember modding is a hobby and if both your mods have many files that are the same, it would be a lot of work to patch for. 
 
