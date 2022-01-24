@@ -22,9 +22,9 @@ You can also see them here. Any marked in red are mounting at the same mount num
 
 # Why?
 
-Now we come onto the why we make patches, so in my example above if a user wanted to use both Mod A and Mod B's version of BioP_Nor a patch would be required by the highest Mounted mod. In this case Mod B would be the mod that would need to make the patch as being the higher mounted mod it overrides any edits done by the lower mounted mod.
+Now we come onto the why we make patches, so in my example above if a user wanted to use both Mod A1 and Mod B1's version of BioP_Nor a patch would be required by the highest Mounted mod. In this case Mod B1 would be the mod that would need to make the patch as being the higher mounted mod it overrides any edits done by the lower mounted mod.
 
-So if Mod A has open patch permissions, Mod B could create a patch for it with the DLCRequirement of needing the other mod installed in order to use that install option.
+So if Mod A1 has open patch permissions, Mod B1 could create a patch for it with the DLCRequirement of needing the other mod installed in order to use that install option.
 
 So why do we make patches? So users can use mods together that edit the same files.
 
