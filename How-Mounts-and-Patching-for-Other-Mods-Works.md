@@ -52,11 +52,11 @@ If the mod is not yet in the database, open up Legendary Explorer and go to the 
 
 ## Patching Tips
 
-Do not make a patch without finding out if the other modder is okay with a patch, in some cases a mod page may already say somewhere its okay with patching, in which case you're good to go. 
+Do not make a patch without finding out if the other modder is okay with a patch, in some cases a mod page may already say somewhere its okay with patching, in which case you're good to go. Some also include articles with more information about the mod such as the mount number, whether patching is okay and such.
 
-Everyone has the right to say no, and really they don't need to explain why they are saying no. Some however will explain why. Just remember be polite and try to be understanding. 
+Remeber, everyone has the right to say no, it's rare these days that someone will say no. But they do have a right to say no, just as you have the right to ask about patches. Sometimes it can be how we talk to someone about patches, how much work is required or even they may not have time to make a patch and keep their own mods up to date while making sure the patch is up to date. So please remember be polite and try to be understanding. 
 
-###The Mod Includes Assets I don't have Permission for
+### The Mod Includes Assets I don't have Permission for
 
 In other cases a mod may have files they cannot give permission for you to patch because they have assets made by a third party. Such as say you got permission from a simmer, you can't give permission to someone else to have that asset in their mods. That person would require getting permission from the same simmer unless they have open permissions. So unless the other person has permissions from the same person they can not include that file that includes their assets.
 
@@ -68,7 +68,7 @@ However you could offer to make your edits to their files and send them the patc
 
 This also goes for singular packages, if one person makes many edits and you only make a few, it may be a better idea to offer to implement your edits to their files.  
 
-##Example of when I had to make a Patch
+## Example of when I had to make a Patch
 
 A recent example for me is for my Garrus No Visor LE2 mod which mounts at 4445, I was asked by user if I could make a patch for LE2 Alternative Bodies that mounts at 2600. As both our mods edit BioD_EndGm1_110ROMGarrus.pcc in order for their mods edits to work with mine I had to create the edits from my mod to their BioD_EndGm1_110ROMGarrus.pcc so my patch install option would include both our edits.
 
