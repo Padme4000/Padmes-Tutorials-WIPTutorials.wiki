@@ -17,7 +17,9 @@ When creating a mod in ME3 Tweaks Mod Manager's DLC Mod Starter Kit on the right
 ![](https://i.imgur.com/rYgTRAI.png)
 [Image 01](https://i.imgur.com/rYgTRAI.png)
 
-If making mods that, add, edits or replaces meshes (objects, outfits, NPC edits) it is best to mount on the lower end of the mount list unless your mod includes much more than just meshes. This is because if your mod gets overridden its much easier to notice something has gone wrong as the mesh won't show, where a mod that edits or creates new plotbools, conditionals and such are much less easier to notice. In fact you may end up four hours later in the game and notice something has gone wrong then.
+If making mods that, add, edits or replaces meshes (objects, outfits, NPC edits) it is best to mount on the lower end of the mount list unless your mod includes much more than just meshes.
+
+This is because if your mod gets overridden its much easier to notice something has gone wrong as the mesh won't show, it also won't break the game. It just visually won't show up. Where a mod that edits or creates new plotbools, conditionals and such are much less easier to notice. In fact you may end up four hours later in the game and notice something has gone wrong then. And then require to load up an earlier save.
 
 [Known DLC Mods](https://me3tweaks.com/mods/known_dlc_mods)
 You can also see them here. Any marked in red are mounting at the same mount number so in this case the last one installed would have the priority. And one would need updating to a new mount number in order for both to work.
@@ -54,6 +56,10 @@ If the mod is not yet in the database, open up Legendary Explorer and go to the 
 
 Do not make a patch without finding out if the other modder is okay with a patch, in some cases a mod page may already say somewhere its okay with patching, in which case you're good to go. Some also include articles with more information about the mod such as the mount number, whether patching is okay and such.
 
+For example my Garrus No Visor LE2 has this on the description page (See Image 0)
+
+![](https://i.imgur.com/rUIuX70.png)
+
 Remeber, everyone has the right to say no, it's rare these days that someone will say no. But they do have a right to say no, just as you have the right to ask about patches. Sometimes it can be how we talk to someone about patches, how much work is required or even they may not have time to make a patch and keep their own mods up to date while making sure the patch is up to date. So please remember be polite and try to be understanding. 
 
 ### The Mod Includes Assets I don't have Permission for
@@ -76,7 +82,43 @@ The LE2 Alternative Bodies page had written on it that it was okay for me to cre
 
 But what about if you're making a mod and want to see what mods edit the same files? So you can preemptively ask or check if a modder is okay with patches so your first version will have patches for those mods.
 
-Well we can use under tools in ME3 Tweaks Mod Manager the Nexusmods File Search as show in Image 01
+## Me3 TWeaks Mod Manager NexusMods File Search
+
+Well we can use under tools in ME3 Tweaks Mod Manager the Nexusmods File Search as show in Image 01 to search for mods already added to the database on what files they edit.
 
 ![](https://i.imgur.com/9NQgxtD.png)
 [Image 01](https://i.imgur.com/9NQgxtD.png)
+
+First click on the game, in this case I click on Mass Effect LE as seen in Image 0
+
+![](https://i.imgur.com/ORUTn81.png)
+[Image 0](https://i.imgur.com/ORUTn81.png)
+
+Now open up the drop down menu that says Main, Update, Optional etc and change it to Main, Update, Optional and Miscellaneous (see Image 0) As we really don't need to be checking old mod files or archived files.
+
+![](https://i.imgur.com/XTCJuIN.png)
+[Image 0](https://i.imgur.com/XTCJuIN.png)
+
+Now in the search bar we want to type in the full name of each PCC we edit including the .pcc or even the other file types if you edit them just include the name and the extension. For example in this case I have to search for BioD_EndGm1_110ROMGarrus.pcc (see image 0)
+
+![](https://i.imgur.com/qCvoe0J.png)
+[Image 0](https://i.imgur.com/qCvoe0J.png)
+
+In this you can see my mod edits that file, LE2 Alternative Bodies, Brooks Hair and Some More Default Femshep Replacers also edit that file. However in this case we are focusing on LE2 Alternative Bodies as that is my most recent example of where I made a patch, as it mounts lower than my mod.
+
+So what do we do now? First create a folder in your mod folder for the patch of the other mod such as the example below in Image 0
+
+![](https://i.imgur.com/88sD2Ob.png)
+[Image 0](https://i.imgur.com/88sD2Ob.png)
+
+If you haven't already now download the other mod. Open its mod folder in ME3Tweaks Mod Manager and locate the file you need to create a patch for. Copy and paste it into your new folder in your mod folder such as my example in Image 0
+
+![](https://i.imgur.com/ulMR0bc.png)
+[Image 0](https://i.imgur.com/ulMR0bc.png)
+
+Now make the same edits you did to your mod to that file. In my case I imported my mesh of Garrus with no visor as well as the fixes to stop his face from melting.
+
+Now you've finished your edits to the file from the other mod, you need to make an addition to the moddesc so it can be installed. Right click on your mod name in Me3Tweaks Mod Manager and click Moddesc.ini (see Image 0)
+
+![](https://i.imgur.com/x8QHBs6.png)
+[Image 0](https://i.imgur.com/x8QHBs6.png)
