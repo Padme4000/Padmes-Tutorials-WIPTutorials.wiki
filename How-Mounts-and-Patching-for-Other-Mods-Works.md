@@ -224,7 +224,7 @@ DLCRequirements = here you write the DLC_MOD_Name of the dlc you're patching for
 
 ### Creating a No Install Option
 
-This may only be wanted if you have multiple install options not just multiple groups, you may want to give your users the option to choose non of the options in the group you created, in this case you create another + Add new Alternate DLC.
+This may only be wanted if you have multiple install options that are groups, you may want to give your users the option to choose non of the options in the group you created, in this case you create another + Add new Alternate DLC.
 
 Condition = COND_MANUAL 
 Just like our previous versions we want this to be manual so the user can choose it (see image 22 pink border)
