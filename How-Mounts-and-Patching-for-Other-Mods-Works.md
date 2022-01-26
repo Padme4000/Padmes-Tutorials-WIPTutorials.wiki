@@ -82,7 +82,7 @@ The LE2 Alternative Bodies page had written on it that it was okay for me to cre
 
 But what about if you're making a mod and want to see what mods edit the same files? So you can preemptively ask or check if a modder is okay with patches so your first version will have patches for those mods.
 
-## Me3 TWeaks Mod Manager NexusMods File Search
+### Me3 TWeaks Mod Manager NexusMods File Search
 
 Well we can use under tools in ME3 Tweaks Mod Manager the Nexusmods File Search as show in Image 01 to search for mods already added to the database on what files they edit.
 
@@ -104,7 +104,9 @@ Now in the search bar we want to type in the full name of each PCC we edit inclu
 ![](https://i.imgur.com/qCvoe0J.png)
 [Image 0](https://i.imgur.com/qCvoe0J.png)
 
-In this you can see my mod edits that file, LE2 Alternative Bodies, Brooks Hair and Some More Default Femshep Replacers also edit that file. However in this case we are focusing on LE2 Alternative Bodies as that is my most recent example of where I made a patch, as it mounts lower than my mod.
+In this you can see my mod edits that file, LE2 Alternative Bodies, Brooks Hair and Some More Default Femshep Replacers also edit that file. However in this case we are focusing on LE2 Alternative Bodies as that is my most recent example of where I made a patch, as it mounts lower than my mod.1
+
+### Creating the Patch
 
 So what do we do now? First create a folder in your mod folder for the patch of the other mod such as the example below in Image 0
 
@@ -122,3 +124,52 @@ Now you've finished your edits to the file from the other mod, you need to make 
 
 ![](https://i.imgur.com/x8QHBs6.png)
 [Image 0](https://i.imgur.com/x8QHBs6.png)
+
+In the window that pops up go to the Alternate DLC (Custom DLC) tab and then click + Add new Alternate DLC, then lets fill out the form once you open up your new install option (see image 0) If you haven't previously had an option click + Add new Alternate DLC twice. We will go as if you had to make two options.
+
+![](https://i.imgur.com/uzKxIP0.png)
+[Image 0](https://i.imgur.com/uzKxIP0.png)
+
+For both install options add as follows
+
+Condition = COND_MANUAL
+This means the user has to pick an option, however one of the options has to have 
+CheckedByDefault =  True
+This is required for what we are doing.
+(see Image 0)
+
+![](https://i.imgur.com/HVuzGTW.png)
+[Image 0](https://i.imgur.com/HVuzGTW.png)
+
+Because we are making options where only one has to be picked we also need to make our options part of a group. 
+OptionGroup = Casuals
+I named it casuals as the patch was for the casual outfit.
+(see Image 0)
+
+We make it part of a group so only one gets installed, otherwise whatever option installs last would get priority. This way we make it so the users choose either the non patched version or the patched version.
+
+![](https://i.imgur.com/zzzJSG8.png)
+[Image 0](https://i.imgur.com/zzzJSG8.png)
+
+ModOperation = OP_ADD_FOLDERFILES_TO_CUSTOMDLC
+We do this so when the option is installed it adds those files
+
+ModDestDLC = DLC_MOD_LE2_Garrus_No_Visor\CookedPCConsole
+We do this as this tells the install option where to add the files. The files need to be directed to your DLC's CookedPCConsole folder starting with the folder that starts with DLC_MOD_
+(see Image 0)
+
+![](https://i.imgur.com/W1qfpjI.png)
+[Image 0](https://i.imgur.com/W1qfpjI.png)
+
+Now ModAltDLC this has to be named after the folder that includes your optional files. Such as earlier when I made the Casuals_Only_AlternativeBodyPatch for my second install option it would be that such as below;
+
+First Install Option
+ModAltDLC = Casuals_Only
+(see Image 0)
+
+Second Install Option
+ModAltDLC = Casuals_Only_AlternativeBodyPatch
+(see Image 0)
+
+![](https://i.imgur.com/AGfkNJk.png)/![](https://i.imgur.com/TbGFWtS.png)
+[Image 0](https://i.imgur.com/AGfkNJk.png)/[Image 0](https://i.imgur.com/TbGFWtS.png)
