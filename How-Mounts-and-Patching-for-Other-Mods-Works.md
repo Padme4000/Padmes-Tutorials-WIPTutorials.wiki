@@ -10,7 +10,7 @@ This is where Mounts come in. A mount is sort of similar to load order except yo
 
 So if you have two mods. Mod A1 mounts at 4500 and Mod B1 mounts at 6000. Mod B1 will get priority. So if Mod A1 has BioP_Nor and Mod B1 has BioP_Nor, Mod B1's will override Mod A's BioP_Nor. So any edits done in A1 will not appear in game, instead only Mod B1's will only show.
 
-So unless a mod specifically says to install it first before others then generally the Mount will sort what has priority.
+So unless a mod specifically says to install it first such as when a mod option requires another mod installing first in order to be able to install that option. Then generally the Mount will sort what has priority. 
 
 When creating a mod in ME3 Tweaks Mod Manager's DLC Mod Starter Kit on the right hand side is Existing Known DLC, the numbers to the left of their name are the Mount Priority. The example image below (Image 01) points from the section where you put your mount number to already existing ones on the right. That have currently been added in the database.
 
