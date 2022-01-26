@@ -15,7 +15,7 @@ So unless a mod specifically says to install it first before others then general
 When creating a mod in ME3 Tweaks Mod Manager's DLC Mod Starter Kit on the right hand side is Existing Known DLC, the numbers to the left of their name are the Mount Priority. The example image below (Image 01) points from the section where you put your mount number to already existing ones on the right. That have currently been added in the database.
 
 ![](https://i.imgur.com/rYgTRAI.png)
-[Image 01](https://i.imgur.com/rYgTRAI.png)
+<br>[Image 01](https://i.imgur.com/rYgTRAI.png)
 
 If making mods that, add, edits or replaces meshes (objects, outfits, NPC edits) it is best to mount on the lower end of the mount list unless your mod includes much more than just meshes.
 
@@ -52,13 +52,36 @@ If it is higher than yours, then that mod is the one that would require to make 
 
 If the mod is not yet in the database, open up Legendary Explorer and go to the Utilities tab and open Mount Editor (See image 02)
 
+![](https://i.imgur.com/eJXCPZQ.png)
+<br>[Image 02](https://i.imgur.com/eJXCPZQ.png)
+
+When the window pops up it will look like Image 03
+
+![](https://i.imgur.com/ylgPfa9.png)
+<br>[Image 03](https://i.imgur.com/ylgPfa9.png)
+
+Click on Load Mount File and locate the Mount.dlc in the DLCs CookedPCConsole folder (see Image 04)
+
+![](https://i.imgur.com/lkd7wf3.png)
+<br>[Image 04](https://i.imgur.com/lkd7wf3.png)
+
+This example uses my Body Diversity mod folder as you can see in the top bar the Mount.dlc is located in DLC_MOD_Body_Diversity_for_Mshep/CookedPCConsole. Click on it then open.
+
+Where it says Mount Priority is the Mount number, so this mod is 4447 (see Image 05)
+
+![](https://i.imgur.com/oqF38Rd.png)
+<br>[Image 05](https://i.imgur.com/oqF38Rd.png)
+
+Now you've learnt how to manually check the Mount Priority, this is also how you can edit your own Mount if you ever need to update it.
+
 ## Patching Tips
 
 Do not make a patch without finding out if the other modder is okay with a patch, in some cases a mod page may already say somewhere its okay with patching, in which case you're good to go. Some also include articles with more information about the mod such as the mount number, whether patching is okay and such.
 
-For example my Garrus No Visor LE2 has this on the description page (See Image 0)
+For example my Garrus No Visor LE2 has this on the description page (See Image 06)
 
 ![](https://i.imgur.com/rUIuX70.png)
+<br>[Image 06](https://i.imgur.com/rUIuX70.png)
 
 Remeber, everyone has the right to say no, it's rare these days that someone will say no. But they do have a right to say no, just as you have the right to ask about patches. Sometimes it can be how we talk to someone about patches, how much work is required or even they may not have time to make a patch and keep their own mods up to date while making sure the patch is up to date. So please remember be polite and try to be understanding. 
 
@@ -84,51 +107,51 @@ But what about if you're making a mod and want to see what mods edit the same fi
 
 ### Me3 TWeaks Mod Manager NexusMods File Search
 
-Well we can use under tools in ME3 Tweaks Mod Manager the Nexusmods File Search as show in Image 01 to search for mods already added to the database on what files they edit.
+Well we can use under tools in ME3 Tweaks Mod Manager the Nexusmods File Search as show in Image 07 to search for mods already added to the database on what files they edit.
 
 ![](https://i.imgur.com/9NQgxtD.png)
-[Image 01](https://i.imgur.com/9NQgxtD.png)
+<br>[Image 07](https://i.imgur.com/9NQgxtD.png)
 
-First click on the game, in this case I click on Mass Effect LE as seen in Image 0
+First click on the game, in this case I click on Mass Effect LE as seen in Image 08
 
 ![](https://i.imgur.com/ORUTn81.png)
-[Image 0](https://i.imgur.com/ORUTn81.png)
+<br>[Image 08](https://i.imgur.com/ORUTn81.png)
 
-Now open up the drop down menu that says Main, Update, Optional etc and change it to Main, Update, Optional and Miscellaneous (see Image 0) As we really don't need to be checking old mod files or archived files.
+Now open up the drop down menu that says Main, Update, Optional etc and change it to Main, Update, Optional and Miscellaneous (see Image 09) As we really don't need to be checking old mod files or archived files.
 
 ![](https://i.imgur.com/XTCJuIN.png)
-[Image 0](https://i.imgur.com/XTCJuIN.png)
+<br>[Image 09](https://i.imgur.com/XTCJuIN.png)
 
-Now in the search bar we want to type in the full name of each PCC we edit including the .pcc or even the other file types if you edit them just include the name and the extension. For example in this case I have to search for BioD_EndGm1_110ROMGarrus.pcc (see image 0)
+Now in the search bar we want to type in the full name of each PCC we edit including the .pcc or even the other file types if you edit them just include the name and the extension. For example in this case I have to search for BioD_EndGm1_110ROMGarrus.pcc (see image 10)
 
 ![](https://i.imgur.com/qCvoe0J.png)
-[Image 0](https://i.imgur.com/qCvoe0J.png)
+<br>[Image 10](https://i.imgur.com/qCvoe0J.png)
 
 In this you can see my mod edits that file, LE2 Alternative Bodies, Brooks Hair and Some More Default Femshep Replacers also edit that file. However in this case we are focusing on LE2 Alternative Bodies as that is my most recent example of where I made a patch, as it mounts lower than my mod.1
 
 ### Creating the Patch
 
-So what do we do now? First create a folder in your mod folder for the patch of the other mod such as the example below in Image 0
+So what do we do now? First create a folder in your mod folder for the patch of the other mod such as the example below in Image 11
 
 ![](https://i.imgur.com/88sD2Ob.png)
-[Image 0](https://i.imgur.com/88sD2Ob.png)
+<br>[Image 11](https://i.imgur.com/88sD2Ob.png)
 
-If you haven't already now download the other mod. Open its mod folder in ME3Tweaks Mod Manager and locate the file you need to create a patch for. Copy and paste it into your new folder in your mod folder such as my example in Image 0
+If you haven't already now download the other mod. Open its mod folder in ME3Tweaks Mod Manager and locate the file you need to create a patch for. Copy and paste it into your new folder in your mod folder such as my example in Image 12
 
 ![](https://i.imgur.com/ulMR0bc.png)
-[Image 0](https://i.imgur.com/ulMR0bc.png)
+<br>[Image 12](https://i.imgur.com/ulMR0bc.png)
 
 Now make the same edits you did to your mod to that file. In my case I imported my mesh of Garrus with no visor as well as the fixes to stop his face from melting.
 
-Now you've finished your edits to the file from the other mod, you need to make an addition to the moddesc so it can be installed. Right click on your mod name in Me3Tweaks Mod Manager and click Moddesc.ini (see Image 0)
+Now you've finished your edits to the file from the other mod, you need to make an addition to the moddesc so it can be installed. Right click on your mod name in Me3Tweaks Mod Manager and click Moddesc.ini (see Image 13)
 
 ![](https://i.imgur.com/x8QHBs6.png)
-[Image 0](https://i.imgur.com/x8QHBs6.png)
+<br>[Image 13](https://i.imgur.com/x8QHBs6.png)
 
-In the window that pops up go to the Alternate DLC (Custom DLC) tab and then click + Add new Alternate DLC, then lets fill out the form once you open up your new install option (see image 0) If you haven't previously had an option click + Add new Alternate DLC twice. We will go as if you had to make two options.
+In the window that pops up go to the Alternate DLC (Custom DLC) tab and then click + Add new Alternate DLC, then lets fill out the form once you open up your new install option (see image 14) If you haven't previously had an option click + Add new Alternate DLC twice. We will go as if you had to make two options.
 
 ![](https://i.imgur.com/uzKxIP0.png)
-[Image 0](https://i.imgur.com/uzKxIP0.png)
+<br>[Image 14](https://i.imgur.com/uzKxIP0.png)
 
 For both install options add as follows
 
@@ -136,46 +159,45 @@ Condition = COND_MANUAL
 This means the user has to pick an option, however one of the options has to have 
 CheckedByDefault =  True
 This is required for what we are doing.
-(see Image 0)
+(see Image 15)
 
-![](https://i.imgur.com/HVuzGTW.png)
-[Image 0](https://i.imgur.com/HVuzGTW.png)
+![](https://i.imgur.com/ahlmqwd.png)
+<br>[Image 15](https://i.imgur.com/ahlmqwd.png)
 
 Because we are making options where only one has to be picked we also need to make our options part of a group. 
 OptionGroup = Casuals
 I named it casuals as the patch was for the casual outfit.
-(see Image 0)
+(see Image 16)
 
 We make it part of a group so only one gets installed, otherwise whatever option installs last would get priority. This way we make it so the users choose either the non patched version or the patched version.
 
-![](https://i.imgur.com/zzzJSG8.png)
-[Image 0](https://i.imgur.com/zzzJSG8.png)
+![](https://i.imgur.com/lmQKU8P.png)
+<br>[Image 16](https://i.imgur.com/lmQKU8P.png)
 
 ModOperation = OP_ADD_FOLDERFILES_TO_CUSTOMDLC
 We do this so when the option is installed it adds those files
 
 ModDestDLC = DLC_MOD_LE2_Garrus_No_Visor\CookedPCConsole
 We do this as this tells the install option where to add the files. The files need to be directed to your DLC's CookedPCConsole folder starting with the folder that starts with DLC_MOD_
-(see Image 0)
+(see Image 17)
 
 ![](https://i.imgur.com/rIAnp8f.png)
-
-[Image 0](https://i.imgur.com/rIAnp8f.png)
+<br>[Image 17](https://i.imgur.com/rIAnp8f.png)
 
 Now ModAltDLC this has to be named after the folder that includes your optional files. Such as earlier when I made the Casuals_Only_AlternativeBodyPatch for my second install option it would be that such as below;
 
 First Install Option
 ModAltDLC = Casuals_Only
-(see Image 0)
+(see Image 18)
 
 ![](https://i.imgur.com/tglGQAB.png)
-
-[Image 0](https://i.imgur.com/tglGQAB.png)
+<br>[Image 18](https://i.imgur.com/tglGQAB.png)
 
 Second Install Option
 ModAltDLC = Casuals_Only_AlternativeBodyPatch
-(see Image 0)
+(see Image 19)
 
 ![](https://i.imgur.com/4jUvVmv.png)
+<br>[Image 19](https://i.imgur.com/4jUvVmv.png)
 
-[Image 0](https://i.imgur.com/4jUvVmv.png)
+Now why do we do this? So the ModOperation OP_ADD_FOLDERFILES_TO_CUSTOMDLC adds the files from our ModAltDLC folder to the CookedPCConsole of our DLC folder when installing to our game directory.
