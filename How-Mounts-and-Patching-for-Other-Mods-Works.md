@@ -8,7 +8,7 @@ So by now you probably know in ME we install our mods via Content first and then
 
 This is where Mounts come in. A mount is sort of similar to load order except you don't have to do anything, the mount itself determines what gets priority. The higher the mount number the higher priority it has.
 
-So if you have two mods. Mod A1 mounts at 4500 and Mod B1 mounts at 6000. Mod B will get priority. So if Mod A1 has BioP_Nor and Mod B1 has BioP_Nor, Mod B1's will override Mod A's BioP_Nor. So any edits done in A1 will not appear in game, instead only Mod B1's will only show.
+So if you have two mods. Mod A1 mounts at 4500 and Mod B1 mounts at 6000. Mod B1 will get priority. So if Mod A1 has BioP_Nor and Mod B1 has BioP_Nor, Mod B1's will override Mod A's BioP_Nor. So any edits done in A1 will not appear in game, instead only Mod B1's will only show.
 
 So unless a mod specifically says to install it first before others then generally the Mount will sort what has priority.
 
@@ -26,9 +26,9 @@ You can also see them here. Any marked in red are mounting at the same mount num
 
 # Why?
 
-Now we come onto the why we make patches, so in my example above if a user wanted to use both Mod A1 and Mod B1's version of BioP_Nor a patch would be required by the highest Mounted mod. In this case Mod B1 would be the mod that would need to make the patch as being the higher mounted mod it overrides any edits done by the lower mounted mod.
+Now we come onto the why we make patches, so in my example above if a user wanted to use both Mod A1 and Mod B1's version of BioP_Nor a patch would be required by the highest Mounted mod. In this case Mod B1 would be the mod that would need to host the patch as being the higher mounted mod it overrides any edits done by the lower mounted mod. So the higher monuted mod requires to host the patch, whether the lower mounted mod makes the Patch for the other to host, or the host mod creates the patch after getting the go ahead to create it.
 
-So if Mod A1 has open patch permissions, Mod B1 could create a patch for it with the DLCRequirement of needing the other mod installed in order to use that install option.
+So if Mod A1 has open patch permissions, Mod B1 could create a patch for it.
 
 So why do we make patches? So users can use mods together that edit the same files.
 
@@ -153,12 +153,12 @@ In the window that pops up go to the Alternate DLC (Custom DLC) tab and then cli
 ![](https://i.imgur.com/uzKxIP0.png)
 <br>[Image 14](https://i.imgur.com/uzKxIP0.png)
 
-For both install options add as follows
+For both install options add as follows;
 
 Condition = COND_MANUAL
 This means the user has to pick an option, however one of the options has to have 
 CheckedByDefault =  True
-This is required for what we are doing.
+This is required for what we are doing. As it makes a default option automatically ticked.
 (see Image 15)
 
 ![](https://i.imgur.com/ahlmqwd.png)
@@ -174,11 +174,14 @@ We make it part of a group so only one gets installed, otherwise whatever option
 ![](https://i.imgur.com/lmQKU8P.png)
 <br>[Image 16](https://i.imgur.com/lmQKU8P.png)
 
-ModOperation = OP_ADD_FOLDERFILES_TO_CUSTOMDLC
-We do this so when the option is installed it adds those files
 
+ModOperation is what tells the install option what to do. We do the below version so when the option is installed it adds those files to the customdlc folder you specify in the ModDestDLC I explain next.
+ModOperation = OP_ADD_FOLDERFILES_TO_CUSTOMDLC
+
+ModDestDLC is how we tell the install option where to add the files. The files need to be directed to your DLC's CookedPCConsole folder starting with the folder that starts with DLC_MOD_
+
+Such as;
 ModDestDLC = DLC_MOD_LE2_Garrus_No_Visor\CookedPCConsole
-We do this as this tells the install option where to add the files. The files need to be directed to your DLC's CookedPCConsole folder starting with the folder that starts with DLC_MOD_
 (see Image 17)
 
 ![](https://i.imgur.com/rIAnp8f.png)
@@ -201,3 +204,39 @@ ModAltDLC = Casuals_Only_AlternativeBodyPatch
 <br>[Image 19](https://i.imgur.com/4jUvVmv.png)
 
 Now why do we do this? So the ModOperation OP_ADD_FOLDERFILES_TO_CUSTOMDLC adds the files from our ModAltDLC folder to the CookedPCConsole of our DLC folder when installing to our game directory.
+
+These two are pretty straight forward and can be pretty much whatever you want;
+
+FriendlyName = name you want for the install option
+Description = describe what this option does such as mentioning its the Patch version
+(see image 20)
+
+![](https://i.imgur.com/G9lv5fw.png)
+<br>[Image 20](https://i.imgur.com/G9lv5fw.png)
+
+Now this next option isn't always a requirement, but if your mod option relies on another to work it is then definitely required. An example would be the Patch Framework you would need to add this option and define the LE3 Community Patch Framework. In some cases a lot use this also to ensure the modder they are patching for also gets downloads. 
+
+DLCRequirements = here you write the DLC_MOD_Name of the dlc you're patching for or using as part of a base of your mod.
+(see image 21) in this case I add DLC_MOD_LE2AlternativeBodies as that is the name of the DLC_MOD folder in that mod. This makes it that in order to install this option you first have to install the mod that is required. Otherwise it gives the user a greyed out option with the reason the DLC is not installed
+
+![](https://i.imgur.com/mBI4YoV.png)
+<br>[Image 21](https://i.imgur.com/mBI4YoV.png)
+
+### Creating a No Install Option
+
+This may only be wanted if you have multiple install options not just multiple groups, you may want to give your users the option to choose non of the options in the group you created, in this case you create another + Add new Alternate DLC.
+
+Condition = COND_MANUAL 
+Just like our previous versions we want this to be manual so the user can choose it (see image 22 pink border)
+
+ModOperation = OP_NOTHING
+We choose nothing as we want this option to do nothing, so this option is basically the vanilla option. (see image 22 red border)
+
+OptionGroup = same as the others in the group you want to give this option to in my case Casuals (see image 22 green border)
+
+FriendlyName = Vanilla Version or describing what it does not do is a good option for the friendly name. For mine its Casuals - Do not Remove Visor
+Description = again just describe the option
+(see image 22 blue border)
+
+![](https://i.imgur.com/bifHrkc.png)
+<br>[Image 22](https://i.imgur.com/bifHrkc.png)
