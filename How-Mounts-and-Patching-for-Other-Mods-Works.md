@@ -214,7 +214,7 @@ Description = describe what this option does such as mentioning its the Patch ve
 ![](https://i.imgur.com/G9lv5fw.png)
 <br>[Image 20](https://i.imgur.com/G9lv5fw.png)
 
-Now this next option isn't always a requirement, but if your mod option relies on another to work it is then definitely required. An example would be the Patch Framework you would need to add this option and define the LE3 Community Patch Framework. In some cases a lot use this also to ensure the modder they are patching for also gets downloads. 
+Now this next option isn't always a requirement, but if your mod option relies on another to work it is then definitely required. An example would be the Patch Framework you would need to add this to the option and define the LE3 Community Patch Framework. Otherwise your mod option would not work if the Framework was not installed. In some cases a lot use this also to ensure the modder they are patching for also gets downloads. 
 
 DLCRequirements = here you write the DLC_MOD_Name of the dlc you're patching for or using as part of a base of your mod.
 (see image 21) in this case I add DLC_MOD_LE2AlternativeBodies as that is the name of the DLC_MOD folder in that mod. This makes it that in order to install this option you first have to install the mod that is required. Otherwise it gives the user a greyed out option with the reason the DLC is not installed
