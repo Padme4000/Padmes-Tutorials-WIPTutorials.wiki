@@ -24,6 +24,8 @@ This is because if your mod gets overridden its much easier to notice something 
 [Known DLC Mods](https://me3tweaks.com/mods/known_dlc_mods)
 You can also see them here. Any marked in red are mounting at the same mount number so in this case the last one installed would have the priority. And one would need updating to a new mount number in order for both to work.
 
+If you want to know more about the other tabs on the create a mod section see [here](https://github.com/ME3Tweaks/ME3TweaksModManager/blob/master/documentation/creating_a_mod.md)
+
 # Why?
 
 Now we come onto the why we make patches, so in my example above if a user wanted to use both Mod A1 and Mod B1's version of BioP_Nor a patch would be required by the highest Mounted mod. In this case Mod B1 would be the mod that would need to host the patch as being the higher mounted mod it overrides any edits done by the lower mounted mod. So the higher monuted mod requires to host the patch, whether the lower mounted mod makes the Patch for the other to host, or the host mod creates the patch after getting the go ahead to create it.
