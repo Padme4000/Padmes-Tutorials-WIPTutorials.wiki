@@ -158,8 +158,9 @@ ModDestDLC = DLC_MOD_LE2_Garrus_No_Visor\CookedPCConsole
 We do this as this tells the install option where to add the files. The files need to be directed to your DLC's CookedPCConsole folder starting with the folder that starts with DLC_MOD_
 (see Image 0)
 
-![](https://i.imgur.com/W1qfpjI.png)
-[Image 0](https://i.imgur.com/W1qfpjI.png)
+![](https://i.imgur.com/rIAnp8f.png)
+
+[Image 0](https://i.imgur.com/rIAnp8f.png)
 
 Now ModAltDLC this has to be named after the folder that includes your optional files. Such as earlier when I made the Casuals_Only_AlternativeBodyPatch for my second install option it would be that such as below;
 
@@ -167,9 +168,14 @@ First Install Option
 ModAltDLC = Casuals_Only
 (see Image 0)
 
+![](https://i.imgur.com/tglGQAB.png)
+
+[Image 0](https://i.imgur.com/tglGQAB.png)
+
 Second Install Option
 ModAltDLC = Casuals_Only_AlternativeBodyPatch
 (see Image 0)
 
-![](https://i.imgur.com/AGfkNJk.png)/![](https://i.imgur.com/TbGFWtS.png)
-[Image 0](https://i.imgur.com/AGfkNJk.png)/[Image 0](https://i.imgur.com/TbGFWtS.png)
+![](https://i.imgur.com/4jUvVmv.png)
+
+[Image 0](https://i.imgur.com/4jUvVmv.png)
