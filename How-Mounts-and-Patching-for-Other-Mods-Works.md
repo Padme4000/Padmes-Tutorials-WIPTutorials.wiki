@@ -82,10 +82,10 @@ Do not make a patch without finding out if the other modder is okay with a patch
 
 For example my Garrus No Visor LE2 has this on the description page (See Image 06)
 
-![](https://i.imgur.com/rUIuX70.png)
-<br>[Image 06](https://i.imgur.com/rUIuX70.png)
+![](https://i.imgur.com/DrKoVaZ.png)
+<br>[Image 06](https://i.imgur.com/DrKoVaZ.png)
 
-Remeber, everyone has the right to say no, it's rare these days that someone will say no. But they do have a right to say no, just as you have the right to ask about patches. Sometimes it can be how we talk to someone about patches, how much work is required or even they may not have time to make a patch and keep their own mods up to date while making sure the patch is up to date. So please remember be polite and try to be understanding. 
+Remember, everyone has the right to say no, it's rare these days that someone will say no. But they do have a right to say no, just as you have the right to ask about patches. Sometimes it can be how we talk to someone about patches, how much work is required or even they may not have time to make a patch and keep their own mods up to date while making sure the patch is up to date. So please remember be polite and try to be understanding. 
 
 ### The Mod Includes Assets I don't have Permission for
 
@@ -129,7 +129,7 @@ Now in the search bar we want to type in the full name of each PCC we edit inclu
 ![](https://i.imgur.com/qCvoe0J.png)
 <br>[Image 10](https://i.imgur.com/qCvoe0J.png)
 
-In this you can see my mod edits that file, LE2 Alternative Bodies, Brooks Hair and Some More Default Femshep Replacers also edit that file. However in this case we are focusing on LE2 Alternative Bodies as that is my most recent example of where I made a patch, as it mounts lower than my mod.1
+In this you can see my mod edits that file, LE2 Alternative Bodies, Brooks Hair and Some More Default Femshep Replacers also edit that file. However in this case we are focusing on LE2 Alternative Bodies as that is my most recent example of where I made a patch, as it mounts lower than my mod.
 
 ### Creating the Patch
 
