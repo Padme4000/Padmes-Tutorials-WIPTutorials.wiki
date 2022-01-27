@@ -250,7 +250,7 @@ Description = again just describe the option
 
 As you can see when applying the mod we now see all three options (within red border on Image 23 above) as well as some of the other options including a Patch for No Headgear for Squadmates.
 
-Now below in Image 24 you can see the greyed out option for the LE2 Alternative Bodies Patch, this is because I am using the DLCRequirement option and this is what it looks like to the user when that mod is not installed.
+Now below in Image 24 you can see the greyed out option (I highlighted with the red box) for the LE2 Alternative Bodies Patch, this is because I am using the DLCRequirement option and this is what it looks like to the user when that mod is not installed.
 
 ![](https://i.imgur.com/ZXaeYYK.png)
 <br>[Image 24](https://i.imgur.com/ZXaeYYK.png)
