@@ -8,6 +8,8 @@ I also highly suggest to check any patches for the games for files that have bee
 
 I also suggest the LE3 Community Patch's optional Framework if it has a character you want to edit included.
 
+If you are looking to edit hair colour, eye colour or skin tint then I advise this tutorial instead: [How To Change Hair, Eye, and Skin Color for NPCS](https://i.imgur.com/GUF9xJk.png)
+
 ## Tools We'll Be Using
 
 Legendary Explorer
@@ -25,11 +27,32 @@ From this point onwards I will assume you have your meshes ready for import if n
  - [How to get your meshes setup for import into a PCC](https://github.com/ME3Tweaks/LegendaryExplorer/wiki/How-to-get-your-meshes-setup-for-import-into-a-PCC) 
  - [Help with Meshes with Multiple Materials](https://github.com/ME3Tweaks/LegendaryExplorer/wiki/Help-with-Meshes-with-Multiple-Materials)
 
+## Streaming Levels HUD
+
+The Streaming Levels HUD ASI is super handy to help work out what PCC you want to edit.
+
+You can find it in ME3 Tweaks Mod Manager > Mod Management > ASI Mod Manager (see image 01)
+
+![](https://i.imgur.com/8HVUsON.png)
+[Image 01](https://i.imgur.com/8HVUsON.png)
+
+Once open click on the game you want to install the ASI for, then click on Streaming Levels HUD and then install ASI (see image 02)
+
+![](https://i.imgur.com/a4XR8Su.png)
+<br>[Image 02](https://i.imgur.com/a4XR8Su.png)
+
+Then in game you get to the area you want to edit. On top left you will green and yellow text such as image 03 below. In my case I went to the area Garrus is to see what PCC's are being used there.
+
+![](https://i.imgur.com/GUF9xJk.png)
+<br>[Image 03](https://i.imgur.com/GUF9xJk.png)
+
+So why do we do this? We do this to better work out what PCC we may need to edit in the area we go to. So when we use asset database we can compare what we search for there with what is being used in the scene we take screenshots of to see currently used packages in that area/scene. This is especially helpful when you are looking for one specific location/scene to edit.
+
 ## Asset Database
 
 Now for companions or others such as Joker or Anderson we need to edit all PCC's their meshes show up in, in order for our edits to show up. Unless you are just editing one instance of them, however its still good to use Asset database. As it is a great tool to use to find these PCC's if you know what you're looking for.
 
-In Legendary Explorer go to the utilities tab and the asset database (see image 01)
+In Legendary Explorer go to the utilities tab and the asset database (see image 02)
 
 ![](https://i.imgur.com/ziSnDsn.png)
-[Image 01](https://i.imgur.com/ziSnDsn.png)
+<br>[Image 02](https://i.imgur.com/ziSnDsn.png)
