@@ -16,3 +16,20 @@ Legendary Explorer
  - Mesh Explorer
  - TFC Compactor
 
+ME3 Tweaks Mod Manager
+ - ASI Manager (Streaming Levels HUD)
+
+# Getting Started
+
+From this point onwards I will assume you have your meshes ready for import if not follow these tutorials;
+ - [How to get your meshes setup for import into a PCC](https://github.com/ME3Tweaks/LegendaryExplorer/wiki/How-to-get-your-meshes-setup-for-import-into-a-PCC) 
+ - [Help with Meshes with Multiple Materials](https://github.com/ME3Tweaks/LegendaryExplorer/wiki/Help-with-Meshes-with-Multiple-Materials)
+
+## Asset Database
+
+Now for companions or others such as Joker or Anderson we need to edit all PCC's their meshes show up in, in order for our edits to show up. Unless you are just editing one instance of them, however its still good to use Asset database. As it is a great tool to use to find these PCC's if you know what you're looking for.
+
+In Legendary Explorer go to the utilities tab and the asset database (see image 01)
+
+![](https://i.imgur.com/ziSnDsn.png)
+[Image 01](https://i.imgur.com/ziSnDsn.png)
