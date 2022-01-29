@@ -68,8 +68,10 @@ Some are straight forward but I will still write them, others have unique code n
 
 **LE3** 
 
+Table below is for LE3, scroll along to find the character you want to search for.
+
 | Character     | Ashley        | Aria          | EDI           | Cortez        | Brooks         | Garrus         |
 | ------------- | ------------- | ------------- | ------------- | ------------- | -------------- | -------------- |
 | **Package**   | Ashley        | Aria          | EDI           | Cortez        | Femme          | GAR            |
-| **Texture**   | Ash           | ARA/Aria      | EDI           | N/A           | FTL            | GAR/ProGarrus  |
-| **Meshes**    | Ash/ProAshley | ARA           | EDI           | N/A           | FTL/ProFatale  | GAR/ProGarrus  |
+| **Texture**   | ASH           | ARA/Aria      | EDI           | N/A           | FTL            | GAR/ProGarrus  |
+| **Meshes**    | ASH/ProAshley | ARA           | EDI/ProEDI    | N/A           | FTL/ProFatale  | GAR/ProGarrus  |
