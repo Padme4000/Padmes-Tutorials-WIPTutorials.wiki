@@ -61,3 +61,15 @@ If you have already scanned the game to create the database for the game you're 
 
 ![](https://i.imgur.com/Kl0zvbt.png)
 <br>[Image 05](https://i.imgur.com/Kl0zvbt.png)
+
+### Characters File Names
+
+Some are straight forward but I will still write them, others have unique code names. So this list will show what they are known as usually in packages as well the short hand used in their unique meshes and textures. When not listed it means they don't have a unique mesh/texture and instead use generic outfits that are shared, and/or use morphs to define a unique face.
+
+LE3 
+
+| Character     | Ashley        | Aria          | EDI           | Cortez        | Brooks         |
+| ------------- | ------------- | ------------- | ------------- | ------------- | -------------- |
+| **Package**   | Ashley        | Aria          | Content Cell  | Cortez        | Femme          |
+| **Texture**   | Ash           | ARA/Aria      | Content Cell  | N/A           | FTL            |
+| **Meshes**    | Ash/ProAshley | ARA           | Content Cell  | N/A           | FTL/ProFatale  |
