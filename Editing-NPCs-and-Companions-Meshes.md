@@ -52,7 +52,12 @@ So why do we do this? We do this to better work out what PCC we may need to edit
 
 Now for companions or others such as Joker or Anderson we need to edit all PCC's their meshes show up in, in order for our edits to show up. Unless you are just editing one instance of them, however its still good to use Asset database. As it is a great tool to use to find these PCC's if you know what you're looking for.
 
-In Legendary Explorer go to the utilities tab and the asset database (see image 02)
+In Legendary Explorer go to the utilities tab and the asset database (see image 04)
 
 ![](https://i.imgur.com/ziSnDsn.png)
-<br>[Image 02](https://i.imgur.com/ziSnDsn.png)
+<br>[Image 04](https://i.imgur.com/ziSnDsn.png)
+
+If you have already scanned the game to create the database for the game you're editing it will look something like this (see image 05)
+
+![](https://i.imgur.com/Kl0zvbt.png)
+<br>[Image 05](https://i.imgur.com/Kl0zvbt.png)
