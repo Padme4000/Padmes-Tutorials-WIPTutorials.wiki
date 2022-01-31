@@ -17,4 +17,4 @@
 - [How to get your meshes in the correct format for import into the editor](https://github.com/Padme4000/Padmes-snippets/wiki/How-to-get-your-meshes-in-the-correct-format-for-import-into-the-Editor)
 - [Help with Meshes with Multiple Materials](https://github.com/Padme4000/Padmes-snippets/wiki/Help-with-Meshes-with-Multiple-Materials)
 - [Adding your outfit armour for Shepard as a new asset](https://github.com/Padme4000/Padmes-snippets/wiki/Adding-your-outfit-armour-for-Shepard-as-a-new-asset)
-- [Editing NPCs and Companions Meshes](https://github.com/Padme4000/Padmes-snippets/wiki/Editing-NPCs-and-Companions-Meshes
+- [Editing NPCs and Companions Meshes](https://github.com/Padme4000/Padmes-snippets/wiki/Editing-NPCs-and-Companions-Meshes)
