@@ -1,6 +1,8 @@
 # Introduction
 
-When replacing meshes for NPC's such as Squadmates or well known characters you have to edit what is called a pcc (package) but sometimes the pcc's are shared between multiple characters. So these types of mods do sometimes come with incompatibility problems however that is where [Mounts, Patching, Moddesc oh my](https://github.com/ME3Tweaks/LegendaryExplorer/wiki/Mounts,-Patching-and-Moddesc-oh-my) comes in to save the day.
+When replacing meshes for characters such as Squadmates or well known characters you have to edit what is called a pcc (package) but sometimes the pcc's are shared between multiple characters. 
+
+So these types of mods do sometimes come with incompatibility problems however that is where [Mounts, Patching, Moddesc oh my](https://github.com/ME3Tweaks/LegendaryExplorer/wiki/Mounts,-Patching-and-Moddesc-oh-my) comes in to save the day.
 
 I suggest a read of this tutorial as it gives a good idea of how patching works in Mass Effect modding. However don't be discouraged as modding and seeing your mod in action is a great feeling. 
 
@@ -8,7 +10,7 @@ I also highly suggest to check any patches for the games for files that have bee
 
 I also suggest the LE3 Community Patch's optional Framework if it has a character you want to edit included.
 
-If you are looking to edit hair colour, eye colour or skin tint then I advise this tutorial instead: [How To Change Hair, Eye, and Skin Color for NPCS](https://i.imgur.com/GUF9xJk.png)
+If you are looking to edit hair colour, eye colour or skin tint then I advise this tutorial: [How To Change Hair, Eye, and Skin Color for NPCS](https://i.imgur.com/GUF9xJk.png)
 
 ## Tools We'll Be Using
 
