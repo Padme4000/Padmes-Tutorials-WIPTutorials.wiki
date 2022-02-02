@@ -5,8 +5,8 @@ For creating your mesh though it is best to import an existing game mesh to know
 # PSK or FBX
   - PSK is handy if you are just editing or using vanilla parts from the games.
   - FBX is handy if you are adding anything from outside the game. 
-  - For example if you run into your mesh tearing with PSK try FBX
-  - For either format you still need to PSK import on a vanilla LE mesh in order to get the skeleton for your mesh and compare for size
+  - For example if you run into your mesh tearing or being blocky with PSK try FBX
+  - For either format you still need to use PSK import on a vanilla LE mesh in order to get the skeleton for your mesh and compare for size
 
 # **Blender Import**
 
@@ -68,7 +68,7 @@ _Figure 04_
 
 # FBX Export
 
-So in the above you see that tiny mesh? that is the size of the mesh you want to be working with if you're using the FBX format.
+So in the first images showing comparison on size. You see that tiny mesh? that is the size of the mesh you want to be working with if you're using the FBX format.
 
 So if working with a non vanilla mesh you want to convert for the game sometimes FBX format is best. It does require a few more steps, but if it fixes any issues your mesh may get with PSK then this is the best bet for you.
 
@@ -106,7 +106,7 @@ _FBX Figure 02_
 7. now in export you should have an export option
 8. when exporting make sure to only have the mesh selected nothing else
 
-# Then convert to UDK using [2015 Unreal Development Kit Direct Download Link](https://www.indiedb.com/downloads/mirror/127947/123/b8a5f41f794b8ae4071306bc5bd3eafa/?referer=https%3A%2F%2Fgithub.com%2FPadme4000%2FPadmes-snippets%2Fwiki%2FHow-to-get-your-meshes-in-the-correct-format-for-import) and where it is [from](https://www.indiedb.com/engines/unreal-development-kit/downloads/february-2015-unreal-development-kit-udk)
+# Then convert to UDK using [2015 Unreal Development Kit [from here](https://www.indiedb.com/engines/unreal-development-kit/downloads/february-2015-unreal-development-kit-udk)
 
 1. Drag your fbx or psk into the content browser. If it isn't already open press CTRL + SHIFT + F (See Figure 05)
 
