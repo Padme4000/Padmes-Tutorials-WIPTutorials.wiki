@@ -134,8 +134,8 @@ _FBX Figure 02_
 
 7. To fix this we want to expand the Rot Origin (see Figure 09)
 
-![](https://i.imgur.com/If8JBjY.png)
-<br>[Figure 09](https://i.imgur.com/If8JBjY.png)
+![](https://i.imgur.com/2oSImiw.png)
+<br>[Figure 09](https://i.imgur.com/2oSImiw.png)
 
 8. and now edit the -90 to 0 and press enter, you will see your mesh rotate and face the left (see Figure 10)
 
