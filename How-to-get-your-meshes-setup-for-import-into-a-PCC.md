@@ -39,7 +39,7 @@ _Comparison 02_
 
 As you can see there is a major difference. I learnt this the hard way, my edits to Garrus' head ended up with his head being micro in game. Funny but it confused me for awhile as I couldn't see it, so assumed the mesh wasn't working. Then I spotted a little line going from the neck. Looked closer with flycam and there it was micro Garrus head.
 
-# Setting up the mesh UVs/Materials in Blender
+## Setting up the mesh UVs/Materials in Blender
 
 So if you have a mesh that only requires one material you can skip these steps and move onto Blender Export
  - Each mesh part that requires a material must have the material assigned in blender
@@ -66,7 +66,7 @@ _Figure 04_
 
 # **Blender Export**
 
-# FBX Export
+## FBX Export
 
 So in the first images showing comparison on size. You see that tiny mesh? that is the size of the mesh you want to be working with if you're using the FBX format.
 
@@ -94,7 +94,7 @@ Drag and drop your FBX over the FBX Converter then click convert (see FBX Figure
 
 _FBX Figure 02_
 
-# PSK Export
+## PSK Export
 
 [this](https://github.com/DarklightGames/io_export_psk_psa) is the tool I use to export as a psk from blender.
 1. To install this tool in latest blender unzip the download
