@@ -111,43 +111,40 @@ _FBX Figure 02_
 1. Drag your fbx or psk into the content browser. If it isn't already open press CTRL + SHIFT + F (See Figure 05)
 
 ![Step 1](https://i.imgur.com/diU6gBA.png)
-
-_Figure 05_
+<br>[Figure 05](https://i.imgur.com/diU6gBA.png)
 
 2. An import window will show (See Figure 06)
 
 3. By default it is Mypackage, I name it same as the name section, then when ready press OK (See Figure 06)
 
 ![Step 2 + 3](https://i.imgur.com/Khwq9mY.png)
-
-_Figure 06_
+<br>[Figure 06](https://i.imgur.com/Khwq9mY.png)
 
 4. First expand new packages then click on the name you gave your mesh (See Figure 07)
 
 5. Now double click the mesh icon to see if you need to fix the rotation of the mesh (mostly happens with fbx) (See Figure 07)
 
-![Step 4 + 5](https://i.imgur.com/VzK6g6u.png)
-
-_Figure 07_
+![](https://i.imgur.com/VzK6g6u.png)
+<br>[Figure 07](https://i.imgur.com/VzK6g6u.png)
 
 6. This window opens when you have double clicked the mesh icon, as you can see this mesh has a -90 rotation on the yaw (see Figure 08)
 
 ![](https://i.imgur.com/IFvzQCM.png)
-[Figure 08](https://i.imgur.com/IFvzQCM.png)
+<br>[Figure 08](https://i.imgur.com/IFvzQCM.png)
 
 7. To fix this we want to expand the Rot Origin (see Figure 09)
 
 ![](https://i.imgur.com/If8JBjY.png)
-[Figure 09](https://i.imgur.com/If8JBjY.png)
+<br>[Figure 09](https://i.imgur.com/If8JBjY.png)
 
 8. and now edit the -90 to 0 and press enter, you will see your mesh rotate and face the left (see Figure 10)
 
 ![](https://i.imgur.com/uBl8UjV.png)
-[Figure 10](https://i.imgur.com/uBl8UjV.png)
+<br>[Figure 10](https://i.imgur.com/uBl8UjV.png)
 
 9. save your mesh (See Figure 11)
 
 ![Step 6](https://i.imgur.com/yAz6Am0.png)
-[Figure 11](https://i.imgur.com/yAz6Am0.png)
+<br>[Figure 11](https://i.imgur.com/yAz6Am0.png)
 
 Now you have your mesh in the correct format for importing into a PCC
