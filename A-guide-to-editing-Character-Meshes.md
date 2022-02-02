@@ -27,7 +27,7 @@ ME3 Tweaks Mod Manager
 
 From this point onwards I will assume you have your meshes ready for import if not follow these tutorials;
  - [How to get your meshes setup for import into a PCC](https://github.com/ME3Tweaks/LegendaryExplorer/wiki/How-to-get-your-meshes-setup-for-import-into-a-PCC) 
- - [Help with Meshes with Multiple Materials](https://github.com/ME3Tweaks/LegendaryExplorer/wiki/Help-with-Meshes-with-Multiple-Materials)
+ - [A guide for Multiple Material Meshes](https://github.com/ME3Tweaks/LegendaryExplorer/wiki/A-guide-for-Multiple-Material-Meshes)
 
 ## Streaming Levels HUD
 
