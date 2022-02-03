@@ -72,10 +72,37 @@ Some are straight forward but I will still write them, others have unique code n
 
 **LE3** 
 
-Table below is for LE3, scroll along to find the character you want to search for.
+Table below is for LE3, scroll along to find the character you want to search for. It is not a list for all characters as some use the standard head and morphs and therefore aren't in the mesh format for editing.
 
-| Character     | Ashley        | Aria          | EDI           | Cortez        | Brooks         | Garrus         |
-| ------------- | ------------- | ------------- | ------------- | ------------- | -------------- | -------------- |
-| **Package**   | Ashley        | Aria          | EDI           | Cortez        | Femme          | GAR            |
-| **Texture**   | ASH           | ARA/Aria      | EDI           | N/A           | FTL            | GAR/ProGarrus  |
-| **Meshes**    | ASH/ProAshley | ARA           | EDI/ProEDI    | N/A           | FTL/ProFatale  | GAR/ProGarrus  |
+Squadmates
+
+| Character  | Package  | Assets                  |
+| ---------- | -------- | ----------------------- |
+| Ashley     | Ashley   | Ash/ProAshley           |
+| Kaidan     | EDI      | EDI                     |
+| EDI        | EDI      | EDI                     |
+| Garrus     | Garrus   | Gar/ProGarrus           |
+| Joker      | N/A      | LEG/ProLegion           |
+
+Others
+
+| Character  | Package  | Assets                  |
+| ---------- | -------- | ----------------------- |
+| Aria       | Aria     | ARA/Aria                |
+| Cortez     | N/A      | N/A                     |
+| Brooks     | Femme    | FTL                     |
+| Joker      | N/A      | LEG/ProLegion           |
+
+**LE2**
+
+Please be aware some characters use outfits with generic names rather than part of their character name. Such as Jacob's armour is called HMM_ARM_MEDe. But if you can locate their files, you are halfway there. Another part of this tutorial will be showing how to find what else they use.
+
+| Character  | Package  | Assets                  |
+| ---------- | -------- | ----------------------- |
+| Thane      | Assassin | THN/ProThane            |
+| Jack       | Convict  | JCK/ProJack             |
+| Grunt      | Grunt    | GNT/Grunt/ProGrunt      |
+| Jacob      | Leading  | MEDe/JCB/ProJacob       |
+| Legion     | Geth     | LEG/ProLegion           |
+| Garrus     | Garrus   | GAR/ProGarrus           |
+| Samara     | Mystic   | LGTa/Sam/ProSamara      |
