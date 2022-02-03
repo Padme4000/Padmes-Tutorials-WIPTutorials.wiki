@@ -77,17 +77,18 @@ Table below is for LE3, scroll along to find the character you want to search fo
 | Character  | Package  | Assets      |
 | ---------- | -------- | ----------- |
 | Ashley     | Ashley   | Ash/Ashley  |
-| EDI        | EDI      | EDI         |
 | Garrus     | Garrus   | Gar/Garrus  |
 | Kaidan     | Kaidan   | Kai/Kaiden  |
 | Liara      | Liara    | Lia/Liara   |
 | James      | Marine   | San/James   |
-| Javik      | Prothean | Prn/Pro     |  
-| Joker      | N/A      | LEG/Legion  |
+| Javik      | Prothean | Prn/Pro     |
+| Tali       | Tali     | TLI/Tali    |
+| EDI        | EDI      | EDI         |
+| Jack       | Jack     | JCK/Jack    |
 | Aria       | Aria     | ARA/Aria    |
 | Cortez     | N/A      | N/A         |
 | Brooks     | Femme    | FTL         |
-| Joker      | N/A      | LEG/Legion  |
+| Joker      | N/A      | Joker       |
 
 ### **LE2 Character File Names** 
 
