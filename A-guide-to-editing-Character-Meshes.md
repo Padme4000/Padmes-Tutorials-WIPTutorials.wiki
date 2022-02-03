@@ -70,39 +70,40 @@ For more detailed information on the other tabs we won't be using in this tutori
 
 Some are straight forward but I will still write them, others have unique code names. So this list will show what they are known as usually in packages as well the short hand used in their unique meshes and textures. When not listed it means they don't have a unique mesh/texture and instead use generic outfits that are shared, and/or use morphs to define a unique face.
 
-**LE3** 
+### **LE3 Character File Names** 
 
 Table below is for LE3, scroll along to find the character you want to search for. It is not a list for all characters as some use the standard head and morphs and therefore aren't in the mesh format for editing.
 
-Squadmates
+| Character  | Package  | Assets      |
+| ---------- | -------- | ----------- |
+| Ashley     | Ashley   | Ash/Ashley  |
+| EDI        | EDI      | EDI         |
+| Garrus     | Garrus   | Gar/Garrus  |
+| Kaidan     | Kaidan   | Kai/Kaiden  |
+| Liara      | Liara    | Lia/Liara   |
+| James      | Marine   | San/James   |
+| Javik      | Prothean | Prn/Pro     |  
+| Joker      | N/A      | LEG/Legion  |
+| Aria       | Aria     | ARA/Aria    |
+| Cortez     | N/A      | N/A         |
+| Brooks     | Femme    | FTL         |
+| Joker      | N/A      | LEG/Legion  |
 
-| Character  | Package  | Assets                  |
-| ---------- | -------- | ----------------------- |
-| Ashley     | Ashley   | Ash/ProAshley           |
-| Kaidan     | EDI      | EDI                     |
-| EDI        | EDI      | EDI                     |
-| Garrus     | Garrus   | Gar/ProGarrus           |
-| Joker      | N/A      | LEG/ProLegion           |
-
-Others
-
-| Character  | Package  | Assets                  |
-| ---------- | -------- | ----------------------- |
-| Aria       | Aria     | ARA/Aria                |
-| Cortez     | N/A      | N/A                     |
-| Brooks     | Femme    | FTL                     |
-| Joker      | N/A      | LEG/ProLegion           |
-
-**LE2**
+### **LE2 Character File Names** 
 
 Please be aware some characters use outfits with generic names rather than part of their character name. Such as Jacob's armour is called HMM_ARM_MEDe. But if you can locate their files, you are halfway there. Another part of this tutorial will be showing how to find what else they use.
 
-| Character  | Package  | Assets                  |
-| ---------- | -------- | ----------------------- |
-| Thane      | Assassin | THN/ProThane            |
-| Jack       | Convict  | JCK/ProJack             |
-| Grunt      | Grunt    | GNT/Grunt/ProGrunt      |
-| Jacob      | Leading  | MEDe/JCB/ProJacob       |
-| Legion     | Geth     | LEG/ProLegion           |
-| Garrus     | Garrus   | GAR/ProGarrus           |
-| Samara     | Mystic   | LGTa/Sam/ProSamara      |
+| Character  | Package   | Assets      |
+| ---------- | --------- | ----------- |
+| Thane      | Assassin  | THN/Thane   |
+| Jack       | Convict   | JCK/Jack    |
+| Grunt      | Grunt     | GNT/Grunt   |
+| Jacob      | Leading   | JCB/Jacob   |
+| Legion     | Geth      | LEG/Legion  |
+| Garrus     | Garrus    | GAR/Garrus  |
+| Samara     | Mystic    | Sam/Samara  |
+| Mordin     | Professor | MOR/Mordin  |
+| Tali       | Tali      | TLI/Tali    |
+| Kasumi     | Thief     | KSM/Kasumi  |
+| Zaeed      | Veteran   | Zad/Zaeed   |
+| Miranda    | Vixen     | Mir/Miranda |
