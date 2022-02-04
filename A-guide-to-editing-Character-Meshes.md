@@ -64,15 +64,22 @@ If you have already scanned the game to create the database for the game you're 
 ![](https://i.imgur.com/Kl0zvbt.png)
 <br>[Image 05](https://i.imgur.com/Kl0zvbt.png)
 
-For more detailed information on the other tabs we won't be using in this tutorial for Asset Database including setting up the dtatabase see this tutorial [Finding in game assets quickly](https://github.com/ME3Tweaks/LegendaryExplorer/wiki/Finding-in-game-assets-quickly-(Asset-Database)) by [Kinkojiro](https://www.nexusmods.com/masseffectlegendaryedition/users/10825753)
+For more detailed information on the other tabs we won't be using in this tutorial for Asset Database including setting up the database see this guide [Finding in game assets quickly](https://github.com/ME3Tweaks/LegendaryExplorer/wiki/Finding-in-game-assets-quickly-(Asset-Database)) by [Kinkojiro](https://www.nexusmods.com/masseffectlegendaryedition/users/10825753)
+
+However if you want to generate a new database go to Database and generate new database (see image 06)
+
+![](https://i.imgur.com/4GNLKw8.png)
+<br>[Image 06](https://i.imgur.com/4GNLKw8.png)
 
 ### Characters File Names
 
 Some are straight forward but I will still write them, others have unique code names. So this list will show what they are known as usually in packages as well the short hand used in their unique meshes and textures. When not listed it means they don't have a unique mesh/texture and instead use generic outfits that are shared, and/or use morphs to define a unique face.
 
+When not using unique assets this does make it a bit harder to locate their packages but this is where the ASI I showed you how to install comes in handy.
+
 ### **LE3 Character File Names** 
 
-Table below is for LE3, scroll along to find the character you want to search for. It is not a list for all characters as some use the standard head and morphs and therefore aren't in the mesh format for editing.
+Table below is for LE3. 
 
 | Character  | Package  | Assets      |
 | ---------- | -------- | ----------- |
@@ -86,13 +93,15 @@ Table below is for LE3, scroll along to find the character you want to search fo
 | EDI        | EDI      | EDI         |
 | Jack       | Jack     | JCK/Jack    |
 | Aria       | Aria     | ARA/Aria    |
-| Cortez     | N/A      | N/A         |
+| Cortez     | Cortez   | N/A         |
 | Brooks     | Femme    | FTL         |
-| Joker      | N/A      | Joker       |
+| Joker      | Joker    | Joker       |
+| Anderson   | Anderson | Anderson    |
+| Hackett    | Hackett  | Hackett     |
 
 ### **LE2 Character File Names** 
 
-Please be aware some characters use outfits with generic names rather than part of their character name. Such as Jacob's armour is called HMM_ARM_MEDe. But if you can locate their files, you are halfway there. Another part of this tutorial will be showing how to find what else they use.
+Please be aware some characters use outfits with generic names rather than part of their character name. Such as Jacob's armour is called HMM_ARM_MEDe. But if you can locate their files, you are halfway there. Another part of this tutorial will be showing how to find what else they use via references.
 
 | Character  | Package   | Assets      |
 | ---------- | --------- | ----------- |
@@ -108,3 +117,43 @@ Please be aware some characters use outfits with generic names rather than part 
 | Kasumi     | Thief     | KSM/Kasumi  |
 | Zaeed      | Veteran   | Zad/Zaeed   |
 | Miranda    | Vixen     | Mir/Miranda |
+
+## Using Asset Database
+
+Now we have our list we can search for the character we want to work on, in my LE2 examples I will be using Garrus as there is something else I want to show as LE2 has some unique issues that in this case are luckily an easy fix.
+
+However first lets open up another Asset Database and in one type in the search with the Files tab open the character we're searching for using the tables above to better find them. And here is the why I have in some cases two instances of Asset Database open. It is so I can have both File tab open and the meshes tab open, this way we can compare to see what PCC's actually have the meshes we want to edit in them.
+
+As in some cases we may have PCC's with the character name that don't actually require editing due to not housing the meshes we want to edit. You could just use the meshes tab but to be on safe side I do have both open in order to compare on what needs editing and what doesn't need editing. (see image 07)
+
+![](https://i.imgur.com/vgX9S9w.png)
+<br>[Image 07](https://i.imgur.com/vgX9S9w.png)
+
+Now we click on the mesh in my case TUR_HED_PROGarrus_Damage_MDL as his armours don't have his name in them and then I compare the list of usages on the right with meshes to the list of PCC's in my file search. (see image 08)
+
+So now to explain which we use when there are more than one, why? Simply that with Legendary Edition patches were made as separate "DLC" and therefore mount higher than the basegame so if we were to use the basegame version of the file we wouldn't have any fixes done in the DLC_METR_Patch01. So if you ever see that latter name when there are duplicates always use that version instead.
+
+In the Image 08 below I show this highlighted in red. Highlighted in green is the mesh I mentioned and highlighted in yellow are the PCC's I would require. As you can see comparing the right list to the left we do not need to edit the LOC_INT files as they do not contain the meshes.
+
+![](https://i.imgur.com/wengGGQ.png)
+<br>[Image 08](https://i.imgur.com/wengGGQ.png)
+
+Now we know which ones we want right click on the PCC name on either file tab or meshes tab and click open in Windows explorer (see image 09)
+
+![](https://i.imgur.com/wxjkq2Q.png)
+<br>[Image 09](https://i.imgur.com/wxjkq2Q.png)
+
+Now copy this pcc into your mods folder, repeating until you have all the PCC's you require to edit (see image 10)
+
+![](https://i.imgur.com/dBMm4u8.png)
+<br>[Image 10](https://i.imgur.com/dBMm4u8.png)
+
+Now for characters like Garrus he has two unique head meshes in LE2 this means I also need to check what PCC's that is in, as that is another mesh I would need to edit. Especially since the mod I am creating will be editing the head. If you want to see the mesh you're clicking on Press Toggle Mesh Rendering at the bottom of the middle bar, with doing this I can see when clicking on TUR_HED_PROGarrus_MDL that is the other mesh I would need to edit. (see image 11)
+
+![](https://i.imgur.com/CqMZhvC.png)
+<br>[Image 11](https://i.imgur.com/CqMZhvC.png)
+
+Now as you can see we can now see the mesh in the middle section, as well as another PCC I would require to edit (see image 12)
+
+![](https://i.imgur.com/quN34Oz.png)
+<br>[Image 12](https://i.imgur.com/quN34Oz.png)
