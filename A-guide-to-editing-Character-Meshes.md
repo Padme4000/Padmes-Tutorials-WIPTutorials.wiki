@@ -157,3 +157,10 @@ Now as you can see we can now see the mesh in the middle section, as well as ano
 
 ![](https://i.imgur.com/quN34Oz.png)
 <br>[Image 12](https://i.imgur.com/quN34Oz.png)
+
+Now before I start editing these files once I have all the ones I need I copy them to a seperate folder somewhere else, usually my workspace folders. So in case I mess anything up I don't have to do all that again to get the file. Only slightly increases the workflow speed but also a nice thing to do if its a character I also regularly make mods for, as then I have a starting point each time.
+
+And when I successfully make edits that could then work as a base for other mods I also tend to back those up into their own folders as well. (see image 13)
+
+![](https://i.imgur.com/hyr8t62.png)
+<br>[Image 13](https://i.imgur.com/hyr8t62.png)
