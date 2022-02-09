@@ -173,6 +173,17 @@ I will also be showing how to fix a common bug when editing meshes in LE2, it do
 
 Now for LE2 the first rule is remember when importing a mesh always use Import as Single LOD. I will be covering this again in the steps but stating it now as well. As it is an important part of LE2 mesh modding.
 
+Another thing you must know before moving onto modding LE2 characters is that squadmates do not have their own Non-Combat outfits for down time like they do in LE3. Instead whatever armour you choose is what they wear on the Normandy for example.
+
+## Editing the Head
+
+I am starting with the head to show the bug that happens when you are only editing the head. This is so if you decide you only want to edit the head you will know how to fix the bug.
+
+So we want to first open Package Editor (see Image 14)
+
+![](https://i.imgur.com/MKLfumW.png)
+<br>[Image 14](https://i.imgur.com/MKLfumW.png)
+
 # Creating an LE3 Mod
 
 As we covered a lot of bases in the LE2 mod, this version for LE3 will be showing how to just edit the Non-Combat (NC) files, these are the files your squadmates use when on the Normandy and when roaming about in places where they are not wearing armour, such as some citadel scenes.
