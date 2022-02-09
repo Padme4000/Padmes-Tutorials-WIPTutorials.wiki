@@ -164,3 +164,19 @@ And when I successfully make edits that could then work as a base for other mods
 
 ![](https://i.imgur.com/hyr8t62.png)
 <br>[Image 13](https://i.imgur.com/hyr8t62.png)
+
+# Creating an LE2 Mod
+
+So now we know how to use asset database and the asi, we can now start making the edits we want to make on the files for our mod idea. For this LE2 mod I will be showing replacing the head, outfit which also include importing new textures. So this will be a combination of import and cloning.
+
+I will also be showing how to fix a common bug when editing meshes in LE2, it does happen in LE3 as well and the fix will work there as well but it happens much less in LE3 than it does in LE2. It now has the name of melting face bug and you will see why when we come to editing the head.
+
+Now for LE2 the first rule is remember when importing a mesh always use Import as Single LOD. I will be covering this again in the steps but stating it now as well. As it is an important part of LE2 mesh modding.
+
+# Creating an LE3 Mod
+
+As we covered a lot of bases in the LE2 mod, this version for LE3 will be showing how to just edit the Non-Combat (NC) files, these are the files your squadmates use when on the Normandy and when roaming about in places where they are not wearing armour, such as some citadel scenes.
+
+If using the LE3 Community Patch Framework you will also have NPC files for characters such as Joker.
+
+So for the LE3 example, I will be showing editing one NC file from the vanilla game and one NPC file from the Framework. Kaidan's NC file, and Joker's NPC file from the Framework of the LE3 Community Patch.
