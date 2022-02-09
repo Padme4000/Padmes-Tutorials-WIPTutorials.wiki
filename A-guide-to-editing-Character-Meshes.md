@@ -23,6 +23,8 @@ Legendary Explorer
 ME3 Tweaks Mod Manager
  - ASI Manager (Streaming Levels HUD)
 
+GIMP (or your preferred photo editing software but for this tutorial I will be showing GIMP as it is what I have access to)
+
 # Getting Started
 
 From this point onwards I will assume you have your meshes ready for import if not follow these tutorials;
@@ -194,7 +196,129 @@ or dragging our PCC onto the right side of the Package Editor Window (see Image 
 ![](https://i.imgur.com/rIQ1aTb.png)
 <br>[Image 16](https://i.imgur.com/rIQ1aTb.png)
 
+Going back to our [LE2 Character Names List](https://github.com/Padme4000/Padmes-snippets/wiki/A-guide-to-editing-Character-Meshes#le2-character-file-names) we can compare to the file. Such as to make those lists I compared the files.
 
+In this instance because I am editing Garrus I want to go to BIOG_TUR as TUR is short for Turian and then BIOG_TUR_HED_PROMorph as this is where his head is located. Then open it up and then open up PROGarrus and click on TUR_HED_PROGarrus_Damage_MDL(SKeletalMesh) as this is the head mesh for Garrus as its post recruitment scene so he already has a scarred face. If we click on the Mesh tab we will see the mesh like he did in Asset Database (see Image 17)
+
+![](https://i.imgur.com/eRC5tQC.png)
+<br>[Image 17](https://i.imgur.com/eRC5tQC.png)
+
+### Mass Renaming Assets
+
+Now we're going to edit the names of the meshes and textures first, while I wouldn't have a different version between romance head and default head, this is a way for you to have differences in each scene without the game possibly loading it from another PCC that is streaming in.
+
+So we go to Tools > Convenience Tools > Search and Replace Names (see image 18)
+
+![](https://i.imgur.com/zDmxs9k.png)
+<br>[Image 18](https://i.imgur.com/zDmxs9k.png)
+
+In the first pop up window we want to write the part of the asset names we want to edit, so where it says search text type part of the asset name you want to change, for example mine is HED_PROGarrus and when ready press OK (see Image 19)
+
+![](https://i.imgur.com/WLBmn6y.png)
+<br>[Image 19](https://i.imgur.com/WLBmn6y.png)
+
+And now in next window we want to write what we want it changed to, so for me I change replacement text to HED_PROGarrus_ROM ROM being for romance since this is one of his romance PCC's and when ready press OK (see Image 20)
+
+![](https://i.imgur.com/dEchWCQ.png)
+<br>[Image 20](https://i.imgur.com/dEchWCQ.png)
+
+On next popup press OK, this is just a warning references can break. I personally have not ran into this. But doing this at the start does make it easier to start fresh in case it does. (see image 21)
+
+![](https://i.imgur.com/XtFqcB0.png)
+<br>[Image 21](https://i.imgur.com/XtFqcB0.png)
+
+Then you will get a message telling you how many names were replaced, you can press OK (see Image 22)
+
+![](https://i.imgur.com/nM0P71h.png)
+<br>[Image 22](https://i.imgur.com/nM0P71h.png)
+
+### Textures
+
+Now lets move onto textures so when we import the mesh the textures will look correct on the mesh. 
+
+In my case the textures I need to replace to my Saren based ones are;
+
+TUR_HED_PROGarrus_ROM_Damage_Norm
+TUR_HED_PROGarrus_ROM_Damage_Diff
+TUR_HED_PROGarrus_ROM_Damage_Spec
+
+So we click on the first one, go to the texture tab and where it says Texture Cache: with a drop down menu below? We want to change that to Create new TFC and then click on Import from File (see Image 23) 
+
+![](https://i.imgur.com/vyKObUN.png)
+<br>[Image 23](https://i.imgur.com/vyKObUN.png)
+
+and then we locate our texture in our folders and then click Open (see Image 24)
+
+![](https://i.imgur.com/OBzTRKo.png)
+<br>[Image 24](https://i.imgur.com/OBzTRKo.png)
+
+And then this window will pop up (see Image 25)
+
+![](https://i.imgur.com/GuzDKFg.png)
+<br>[Image 25](https://i.imgur.com/GuzDKFg.png)
+
+In mine it says Textures_DLC_MOD_Saren_as_Garrus. It should automatically add the name of your DLC mod onto the end, do not change that. Then press OK
+
+Now Repeat for your other textures making sure to switch the drop down menu on the Texture Cache to your now new TFC (see Image 26)
+
+![](https://i.imgur.com/JbLxDtj.png)
+[Image 26](https://i.imgur.com/JbLxDtj.png)
+
+Now when we come to the Spec if you are using a texture you made for LE3 you may need to edit the texture to match LE2 Spec. So first extract the vanilla texture using Export to File (see Image 27) then export it to whatever folder you want.
+
+This is also a good way to compare the Diffuse and normal maps as well if required, in this case for me I only need to compare my spec map to Garrus' default spec map.
+
+![](https://i.imgur.com/LRxOaLz.png)
+<br>[Image 27](https://i.imgur.com/LRxOaLz.png)
+
+Now open the textures in your preferred editing software, mine is GIMP as its the one I have access to. Now with both textures in your editing software we want to split the layers into their channels. For my ME3 spec I made for Saren it has alpha, however LE2 is using DXT1 which means no alpha. We can see what format a texture is in if we go to the properties tab while the texture is selected in Package Editor as seen in Image 28
+
+![](https://i.imgur.com/KZW6Vrk.png)
+<br>[Image 28](https://i.imgur.com/KZW6Vrk.png)
+
+Now I know in GIMP I would need to decompose my ME3 texture to RGBA and the LE2 texture to RGB as DXT1 has no alpha channel.
+
+So with both textures open I go to Colors > Components > Decompose (see Image 29)
+
+![](https://i.imgur.com/AthHps2.png)
+<br>[Image 29](https://i.imgur.com/AthHps2.png)
+
+On the next popup for the texture with an Alpha I would choose Color Model: RGBA (see Image 30)
+
+![](https://i.imgur.com/978HmZN.png)
+<br>[Image 30](https://i.imgur.com/978HmZN.png)
+
+Then we can see on the right panel the channels have been broken down to layers, the first active one being the Red channel (see Image 31)
+
+![](https://i.imgur.com/LtdOSZI.png)
+<br>[Image 31](https://i.imgur.com/LtdOSZI.png)
+
+Now decompose the other texture, for mine it is Color Model: RGB (see Image 32)
+
+![](https://i.imgur.com/gzsgyy3.png)
+<br>[Image 32](https://i.imgur.com/gzsgyy3.png)
+
+Now if want to compare side by side rather than switching between windows first close the non decomposed versions of the textures, as we will be recomposing the one we are editing when ready. Then go to Windows > Untick Single-Window Mode (see image 33)
+ - this will mean you can compare side by side rather than switching between the windows, but only do this if you want. This is just part of my process I thought I would share but is not at all required.
+
+![](https://i.imgur.com/neeBMzQ.png)
+<br>[Image 33](https://i.imgur.com/neeBMzQ.png)
+
+Now make edits to your texture comparing red channel to red channel, green to green, blue to blue and alpha to alpha as well if required. For example I can see my Spec already needs adjusting on the Red channel. My spec left side and the default/vanilla spec's red channel on the right (see image 34)
+
+![](https://i.imgur.com/xXcfKVA.png)
+<br>[Image 34](https://i.imgur.com/xXcfKVA.png)
+
+Once done we are ready to pack our textures back into one layer and all channels applied together. Go to Colors > Components > Compose (see Image 35)
+
+Then choose the format you require such as for me it is RGB, also in this window you will see your layers listed below (see Image 36)
+
+### Mesh
+
+Now we want to import our edited/new mesh. So to open Mesh Explorer from within the Package Editor so it goes straight to our mesh right click the mesh name, and open in Mesh explorer. In my example I am right clicking on our renamed TUR_HED_PROGarrus_ROM_Damage_MDL(SKeletalMesh) (see Image 27)
+
+![](https://i.imgur.com/mfF5VZd.png)
+<br>[Image 27](https://i.imgur.com/mfF5VZd.png)
 
 # Creating an LE3 Mod
 
