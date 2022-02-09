@@ -184,6 +184,18 @@ So we want to first open Package Editor (see Image 14)
 ![](https://i.imgur.com/MKLfumW.png)
 <br>[Image 14](https://i.imgur.com/MKLfumW.png)
 
+Now with Package Editor open we can open our package files by either going to File > Open then locating the PCC in our mod CookedPCConsole folder (see Image 15) 
+
+![](https://i.imgur.com/ic8zCgK.png)
+<br>[Image 15](https://i.imgur.com/ic8zCgK.png)
+
+or dragging our PCC onto the right side of the Package Editor Window (see Image 16)
+
+![](https://i.imgur.com/rIQ1aTb.png)
+<br>[Image 16](https://i.imgur.com/rIQ1aTb.png)
+
+
+
 # Creating an LE3 Mod
 
 As we covered a lot of bases in the LE2 mod, this version for LE3 will be showing how to just edit the Non-Combat (NC) files, these are the files your squadmates use when on the Normandy and when roaming about in places where they are not wearing armour, such as some citadel scenes.
