@@ -1,18 +1,26 @@
 # Introduction
 
-When replacing meshes for characters such as Squadmates or well known characters you have to edit what is called a pcc (package) but sometimes the pcc's are shared between multiple characters. 
+When replacing meshes for characters such as Squadmates or well known characters you have to edit what is called a pcc. It is these files we edit in order to put our characters into new outfits or give them a new hairstyle.
 
-So these types of mods do sometimes come with incompatibility problems however that is where [Mounts, Patching, Moddesc oh my](https://github.com/ME3Tweaks/LegendaryExplorer/wiki/Mounts,-Patching-and-Moddesc-oh-my) comes in to save the day.
+If you are looking to edit hair colour, eye colour or skin tint then I advise this tutorial: [How To Change Hair, Eye, and Skin Color for NPCS](https://i.imgur.com/GUF9xJk.png)
 
-I suggest a read of this tutorial as it gives a good idea of how patching works in Mass Effect modding. However don't be discouraged as modding and seeing your mod in action is a great feeling. 
+# Patching
+
+Originally I was going to write a small section about Patching but then realised it was a broader subject that could do with its own tutorial which is where this [Mounts, Patching, Moddesc oh my](https://github.com/ME3Tweaks/LegendaryExplorer/wiki/Mounts,-Patching-and-Moddesc-oh-my) comes in. 
+
+I definitely class this is a companion piece to this guide/tutorial due to these types of mods having a high need for compatibility patches. But also because I explain Mounts and how they work, so you get a better idea of why your mod may not be showing if you have another installed for the same character.
+
+As sometimes the pcc's we use for these characters are shared between multiple characters. 
+
+So I suggest a read of this tutorial as it gives a good idea of how patching works in Mass Effect modding, as well as some tips on creating [Installation Groups](https://github.com/ME3Tweaks/LegendaryExplorer/wiki/Mounts,-Patching-and-Moddesc-oh-my#editing-moddesc-to-add-install-options-for-patch-files) for your mods. The example is for patches but groups can be used when making multiple outfits for one PCC so users can then choose what they want but not accidentally install two of the same option.
+
+However don't be discouraged as modding and seeing your mod in action is a great feeling. This is just to give you a heads up on Mounts, Patching and ModDesc for creating groups.
 
 I also highly suggest to check any patches for the games for files that have been fixed so your mod can include those fixes instead of overriding them. Due to your mod mounting higher than the Patches.
 
 I also suggest the LE3 Community Patch's optional Framework if it has a character you want to edit included.
 
-If you are looking to edit hair colour, eye colour or skin tint then I advise this tutorial: [How To Change Hair, Eye, and Skin Color for NPCS](https://i.imgur.com/GUF9xJk.png)
-
-## Tools We'll Be Using
+# Tools We'll Be Using
 
 Legendary Explorer
  - Asset Database
@@ -311,14 +319,30 @@ Now make edits to your texture comparing red channel to red channel, green to gr
 
 Once done we are ready to pack our textures back into one layer and all channels applied together. Go to Colors > Components > Compose (see Image 35)
 
-Then choose the format you require such as for me it is RGB, also in this window you will see your layers listed below (see Image 36)
+![](https://i.imgur.com/o4EO5fI.png)
+<br>[Image 35](https://i.imgur.com/o4EO5fI.png)
+
+Then choose the format you require such as for me it is RGB, also in this window you will see your layers listed below the choice, this shouldn't need touching unless you moved your layers around. When ready press OK (see Image 36)
+
+![](https://i.imgur.com/rDImaps.png)
+<br>[Image 36](https://i.imgur.com/rDImaps.png)
+
+Now export your texture and import it into the Package as we previously did for the other textures.
+
+If you imported a texture multiple times and this was the only edit you was going to do then we would use TFC compactor in order to remove any unused textures such as our previous imports. Such as if you noticed afterwards your imported texture was in a different format to the one you imported over which would cause some visual issues in game.
+
+For example the texture might show up as extremely bright
+
+### TFC Compactor
+
+show how to use TFC compactor
 
 ### Mesh
 
-Now we want to import our edited/new mesh. So to open Mesh Explorer from within the Package Editor so it goes straight to our mesh right click the mesh name, and open in Mesh explorer. In my example I am right clicking on our renamed TUR_HED_PROGarrus_ROM_Damage_MDL(SKeletalMesh) (see Image 27)
+Now we want to import our edited/new mesh. So to open Mesh Explorer from within the Package Editor so it goes straight to our mesh right click the mesh name, and open in Mesh explorer. In my example I am right clicking on our renamed TUR_HED_PROGarrus_ROM_Damage_MDL(SKeletalMesh) (see Image )
 
 ![](https://i.imgur.com/mfF5VZd.png)
-<br>[Image 27](https://i.imgur.com/mfF5VZd.png)
+<br>[Image ](https://i.imgur.com/mfF5VZd.png)
 
 # Creating an LE3 Mod
 
@@ -327,3 +351,5 @@ As we covered a lot of bases in the LE2 mod, this version for LE3 will be showin
 If using the LE3 Community Patch Framework you will also have NPC files for characters such as Joker.
 
 So for the LE3 example, I will be showing editing one NC file from the vanilla game and one NPC file from the Framework. Kaidan's NC file, and Joker's NPC file from the Framework of the LE3 Community Patch.
+
+Now since I covered a lot of the bases of what needs to be done in the LE2 section, if you are only here for LE3 you will be seeing new things, but if you're here for both you will be seeing some repeated information.
