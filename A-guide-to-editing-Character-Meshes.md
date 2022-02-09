@@ -175,13 +175,15 @@ And when I successfully make edits that could then work as a base for other mods
 ![](https://i.imgur.com/hyr8t62.png)
 <br>[Image 13](https://i.imgur.com/hyr8t62.png)
 
-# Creating an LE2 Mod
+# Creating our Mod
 
-So now we know how to use asset database and the asi, we can now start making the edits we want to make on the files for our mod idea. For this LE2 mod I will be showing replacing the head, outfit which also include importing new textures. So this will be a combination of import and cloning.
+So now we know how to use asset database and the asi, we can now start making the edits we want to make on the files for our mod idea. For this which is a LE2 mod I will be showing replacing the head, outfit which also include importing new textures and editing material colours. So this will be a combination of import and cloning.
 
-I will also be showing how to fix a common bug when editing meshes in LE2, it does happen in LE3 as well and the fix will work there as well but it happens much less in LE3 than it does in LE2. It now has the name of melting face bug and you will see why when we come to editing the head.
+Now for LE2 the first rule is remember when importing a mesh always use Import as Single LOD. I will be covering this again in the steps but stating it now as well. As it is an important part of LE2 mesh modding. 
 
-Now for LE2 the first rule is remember when importing a mesh always use Import as Single LOD. I will be covering this again in the steps but stating it now as well. As it is an important part of LE2 mesh modding.
+I will also be showing how to fix a common bug when editing meshes in LE2, it does happen in LE3 as well and the fix will work there as well but it happens much less in LE3 than it does in LE2. It now has the name of melting face bug and you will see why when we come to editing the head on its own, before we touch outfits.
+
+Everything shown in this section can be used for LE3 as well, except LE3 does not have a Import as Single-LOD requirement, only when the same bug shows up. Though some still use that automatically as well due to fixing the YAW issue if you forgot to fix it in UDK.
 
 Another thing you must know before moving onto modding LE2 characters is that squadmates do not have their own Non-Combat outfits for down time like they do in LE3. Instead whatever armour you choose is what they wear on the Normandy for example.
 
@@ -331,7 +333,7 @@ Now export your texture and import it into the Package as we previously did for 
 
 If you imported a texture multiple times and this was the only edit you was going to do then we would use TFC compactor in order to remove any unused textures such as our previous imports. Such as if you noticed afterwards your imported texture was in a different format to the one you imported over which would cause some visual issues in game.
 
-For example the texture might show up as extremely bright
+For example the texture might show up as extremely bright or be extremely dark.
 
 ### TFC Compactor
 
