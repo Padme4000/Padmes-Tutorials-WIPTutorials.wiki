@@ -187,6 +187,10 @@ Everything shown in this section can be used for LE3 as well, except LE3 does no
 
 Another thing you must know before moving onto modding LE2 characters is that squadmates do not have their own Non-Combat outfits for down time like they do in LE3. Instead whatever armour you choose is what they wear on the Normandy for example.
 
+So if you're planning to make a LE3 mod that just edits their down time outfits, all you need to edit is the _NC variant of their packages. These are the files your squadmates use when on the Normandy and when roaming about in places where they are not wearing armour, such as some citadel scenes.
+
+If using the LE3 Community Patch Framework you will also have NPC files for characters such as Joker.
+
 ## Editing the Head
 
 I am starting with the head to show the bug that happens when you are only editing the head. This is so if you decide you only want to edit the head you will know how to fix the bug.
@@ -206,7 +210,7 @@ or dragging our PCC onto the right side of the Package Editor Window (see Image 
 ![](https://i.imgur.com/rIQ1aTb.png)
 <br>[Image 16](https://i.imgur.com/rIQ1aTb.png)
 
-Going back to our [LE2 Character Names List](https://github.com/Padme4000/Padmes-snippets/wiki/A-guide-to-editing-Character-Meshes#le2-character-file-names) we can compare to the file. Such as to make those lists I compared the files.
+Going back to our [LE2 Character File Names List](https://github.com/Padme4000/Padmes-snippets/wiki/A-guide-to-editing-Character-Meshes#le2-character-file-names)/[LE3 Character File Names List](https://github.com/Padme4000/Padmes-snippets/wiki/A-guide-to-editing-Character-Meshes#le3-character-file-names) we can compare to the file. Such as to make those lists I compared the files.
 
 In this instance because I am editing Garrus I want to go to BIOG_TUR as TUR is short for Turian and then BIOG_TUR_HED_PROMorph as this is where his head is located. Then open it up and then open up PROGarrus and click on TUR_HED_PROGarrus_Damage_MDL(SKeletalMesh) as this is the head mesh for Garrus as its post recruitment scene so he already has a scarred face. If we click on the Mesh tab we will see the mesh like he did in Asset Database (see Image 17)
 
@@ -242,7 +246,7 @@ Then you will get a message telling you how many names were replaced, you can pr
 ![](https://i.imgur.com/nM0P71h.png)
 <br>[Image 22](https://i.imgur.com/nM0P71h.png)
 
-### Textures
+### Head Textures
 
 Now lets move onto textures so when we import the mesh the textures will look correct on the mesh. 
 
@@ -339,19 +343,35 @@ For example the texture might show up as extremely bright or be extremely dark.
 
 show how to use TFC compactor
 
-### Mesh
+### Head Mesh
 
 Now we want to import our edited/new mesh. So to open Mesh Explorer from within the Package Editor so it goes straight to our mesh right click the mesh name, and open in Mesh explorer. In my example I am right clicking on our renamed TUR_HED_PROGarrus_ROM_Damage_MDL(SKeletalMesh) (see Image )
 
 ![](https://i.imgur.com/mfF5VZd.png)
 <br>[Image ](https://i.imgur.com/mfF5VZd.png)
 
-# Creating an LE3 Mod
+Now for 
 
-As we covered a lot of bases in the LE2 mod, this version for LE3 will be showing how to just edit the Non-Combat (NC) files, these are the files your squadmates use when on the Normandy and when roaming about in places where they are not wearing armour, such as some citadel scenes.
+### Melting Face Bug
 
-If using the LE3 Community Patch Framework you will also have NPC files for characters such as Joker.
+This bug in LE2 happens to multiple characters including non squadmates, so if you ever run into it and you will know if you do. This is why I advise to test your mesh edits in both cutscenes and when first entering a place, or when they are idle. Such as Miranda at her desk or Garrus at his calibrating.
 
-So for the LE3 example, I will be showing editing one NC file from the vanilla game and one NPC file from the Framework. Kaidan's NC file, and Joker's NPC file from the Framework of the LE3 Community Patch.
+[Melting Face Bug Image Link ](https://i.imgur.com/jk3zzea.png)
 
-Now since I covered a lot of the bases of what needs to be done in the LE2 section, if you are only here for LE3 you will be seeing new things, but if you're here for both you will be seeing some repeated information.
+I am not directly showing it and instead only having a link, just so people who are not experiencing the bug don't have to see the bug as its well quite horrifying.
+
+But if you run into this bug, thankfully there is an easy fix. May take some time depending on amount of Packages you needed to edit, but if you already fixed this as I am telling you, then you should be fine. As I am bringing this up before you even import your head mesh.
+
+The fix is Export the Body Mesh as Export Mesh as UDK.
+
+Then we import the same body mesh as Single LOD and then import our head mesh. This will fix the melting bug. From testing we are sure its somewhere having the bones order being changed and thus if you only edit the head it causes issues but if you import first the body and then the head both are in same bone order.
+
+So recap;
+
+1. Export Body Mesh as Export Mesh as UDK
+2. Import Body Mesh as Single LOD
+3. Import Head Mesh as Single LOD
+
+Now you should not have the melting face bug.
+
+## Editing the Body
