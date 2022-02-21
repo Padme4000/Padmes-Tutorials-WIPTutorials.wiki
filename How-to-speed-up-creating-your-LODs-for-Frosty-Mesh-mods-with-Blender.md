@@ -1,4 +1,4 @@
-**How to speed up your mesh editing for Frosty with Blender**
+**How to speed up your mesh editing for LODs with Blender**
 
 To make the process even more quicker use my [script](https://github.com/Padme4000/Padmes-snippets/blob/main/Creating%20LODs%20for%20Frosty%20mesh%20import%20script.txt) in combination with this [plugin](https://www.nexusmods.com/starwarsbattlefront22017/mods/6412) by Dulana57. This plugin basically makes it so you don't have to rename the duplicated meshes when making the extra lods from your edited LOD0. With this plugin they will now be like this;
 
