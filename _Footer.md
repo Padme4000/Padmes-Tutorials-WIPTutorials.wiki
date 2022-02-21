@@ -1,6 +1,6 @@
 # Creating New LODs Tutorial
 
-- [How to speed up creating your LODs for Mesh mods with blender](https://github.com/Padme4000/Padmes-snippets/wiki/How-to-speed-up-creating-your-LODs-for-Frosty-Mesh-mods-with-Blender)
+- [How to speed up creating your LODs for Mesh mods with blender](https://github.com/Padme4000/Padmes-snippets/wiki/How-to-speed-up-creating-your-LODs-for-Mesh-mods-with-Blender)
 
 # Tutorials for Mass Effect OT/LE
  
