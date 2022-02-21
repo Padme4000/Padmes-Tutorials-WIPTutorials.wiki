@@ -404,7 +404,7 @@ Now you should not have the melting face bug.
 
 If you were planning on just editing the head mesh you are now finished, and if you haven't already please read [Mounts, Patching, Moddesc oh my](https://github.com/ME3Tweaks/LegendaryExplorer/wiki/Mounts,-Patching-and-Moddesc-oh-my) that I link again now, but also linked at the beginning of the tutorial.
 
-# Editing the Body - via cloning and references
+# Editing the Body
 
 Editing the body mesh is the same method as editing the head mesh, so in this next part I will be showing you how to use cloning, and changing references.
 
@@ -476,3 +476,32 @@ Now for the mesh in package editor highlight the mesh by clicking on it and then
 
 ![](https://i.imgur.com/DowAtwQ.png)
 <br>[Image 50](https://i.imgur.com/DowAtwQ.png)
+
+The window that pops up type in the number of the mesh on your keyboard and it should find it then press enter and it should select the number you typed, if not try again or scroll to find it and press OK (see Image 51)
+
+![](https://i.imgur.com/7cGzN7c.png)
+<br>[Image 51](https://i.imgur.com/7cGzN7c.png)
+
+It will then tell you how many replacements it made.
+
+Now when you load your mod in non combat areas they character should be wearing the outfit you gave them.
+
+## Materials with Tints
+
+Now say you have a mesh that is using a material that has tints, so takes the colour from the material rather than the texture itself. Now you want to edit it, I am hoping to show just how to do that in this quick part of the tutorial.
+
+You will need to change the name of the material, the colours, apply your mod and test in game a few times till you get the exact colour you want.
+
+Click on your material and here is where you need to change the colours (see Image 52)
+
+![](https://i.imgur.com/PaqLejg.png)
+<br>[Image 52](https://i.imgur.com/PaqLejg.png)
+
+As you can also see this is where the emissive is, so you can change the colour here to match your outfit as well. So we will first use the emissive as an example.
+
+This is what it looks like by default in the game (see Image 53)
+
+So now lets open up the emissive section until we the Linear Colour (see Image 54)
+
+![](https://i.imgur.com/qoWnImW.png)
+<br>[Image 54](https://i.imgur.com/qoWnImW.png)
