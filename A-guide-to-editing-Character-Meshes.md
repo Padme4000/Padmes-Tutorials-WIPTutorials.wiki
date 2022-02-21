@@ -404,13 +404,75 @@ Now you should not have the melting face bug.
 
 If you were planning on just editing the head mesh you are now finished, and if you haven't already please read [Mounts, Patching, Moddesc oh my](https://github.com/ME3Tweaks/LegendaryExplorer/wiki/Mounts,-Patching-and-Moddesc-oh-my) that I link again now, but also linked at the beginning of the tutorial.
 
-## Editing the Body
+# Editing the Body - via cloning and references
 
-Editing the body mesh is the same method as editing the head mesh, so in this part I will be mostly showing you how to change the colours of a mesh that use tints to define their colours instead of just the texture. 
+Editing the body mesh is the same method as editing the head mesh, so in this next part I will be showing you how to use cloning, and changing references.
 
-In this instance of the same PCC I would only need to edit the material so instead I will be showing the default armour, to also show cloning, and changing references.
+In this case with cloning if the textures aren't imported over the original texture it means texture mods that edit those same textures will edit your mod as well. As long as it is installed before MEM mods. If you don't want the texture able to be edited, after we have finished cloning export the textures and import them straight back in to your DLC tfc like previously with the head. This will give it a new ID.
 
-In this case with cloning if the textures aren't imported over it means texture mods that edit those same textures will edit your mod as well. If you don't want this after we have finished cloning export the textures and import them straight back in to your DLC tfc like previously with the head.
+## Using LE3 as an Example
 
-But first things first, finding the outfit we want to use.
+So since I've shown editing a character in LE2 now we will edit a character in LE3 since as I said most things follow the same rules, except if importing a mesh we only need to really use Replace single LOD from UDK if we run into issues such as melting face, though it is less common than in 2.
 
+So for this example I am going to show editing a Non Combat PCC, in this case the one for James "BioH_Marine_00_NC" as if we look at our list from earlier James is Marine in the files.
+
+If we want to give a character an existing mesh in the game then we can do it via cloning, and then changing the references.
+
+So with both packages open side by side, the one you are cloning from and the one you are cloning to, locate the assets in the package that has the assets you want to use, and then the folder in the package you are editing you want to clone them to. Drag the asset from the package that has them to the package you are editing for your DLC mod. Clicking clone all references on the pop up window (see image )
+ - if your materials, textures and mesh are all in different sub folders with other textures and materials, first drag the folder and then its sub folders using Add Only button on pop up window (highlighted in yellow in image 42) and then the material over and clone all references and then the mesh. 
+
+![](https://i.imgur.com/hMMfbML.png)
+<br>[Image 42](https://i.imgur.com/hMMfbML.png)
+
+Now save, I advise saving each step that is a success so you don't have to repeat this step.
+
+Now lets change the material and mesh references to our cloned material and mesh. We could use Tools > Convenience Tools > Replace all references to selection or do it manually. 
+ - For the material I only advise using this when the material has more than two or three references
+    - if there is only 2 manual references (not counting the mesh references as manually we don't have to change those) takes same time as using this tool and then editing the mesh back to its original material. Why would we edit the material back? in cases of some meshes that get shared with others there is a chance the wrong material would load for them if the package you are editing gets streamed in before their file.
+ - For meshes I definitely advise using this tool as it is quite handy.
+
+So manual, right click the original material and then Find References (see Image 43)
+
+![](https://i.imgur.com/d6mmOVZ.png)
+<br>[Image 43](https://i.imgur.com/d6mmOVZ.png)
+
+The window that pops up now shows our references, the ones I highlight in Image 44 are the ones I want to edit. So we double click on the first reference.
+
+![](https://i.imgur.com/FFhVDEk.png)
+<br>[Image 44](https://i.imgur.com/FFhVDEk.png)
+
+Now on this reference where it says Parent click on this, then in the box above where it shows the number same as the box in my case 1953 (see image 45)
+
+![](https://i.imgur.com/Dd4wKxu.png)
+<br>[Image 45](https://i.imgur.com/Dd4wKxu.png)
+
+Now we want to change that number to the one that matches your material and then click Set (see Image 46)
+
+![](https://i.imgur.com/TW6SbC6.png)
+<br>[Image 46](https://i.imgur.com/TW6SbC6.png)
+
+Now if you didn't close the references window make it visible again and go through each of the materialconstant refererences until it matches your mesh. 
+
+In some cases if your mesh has more materials you will want to clone the material constant by right clicking it and clicking clone (see image 47)
+
+![](https://i.imgur.com/GAAz9oD.png)
+<br>[Image 47](https://i.imgur.com/GAAz9oD.png)
+
+In your new cloned materialconstant change the Parent to the next material on your mesh. the material order must match the material order of the mesh.
+
+Now we want to make sure the skeletalmeshcomponent has all the material constant references, it is the asset above your material constant, open up Materials tab in this, click on it again just to make sure it is highlighted and press Add Array Element until you have the amount you need. (see Image 48)
+
+![](https://i.imgur.com/kbePixz.png)
+<br>[Image 48](https://i.imgur.com/kbePixz.png)
+
+Click on our new item under materials and in the box above as before change the number to match the number of the new material constant and click set (see Image 49)
+
+![](https://i.imgur.com/eanJr6d.png)
+<br>[Image 49](https://i.imgur.com/eanJr6d.png)
+
+Repeat for each materialconstant reference the original material had.
+
+Now for the mesh in package editor highlight the mesh by clicking on it and then go to Tools > Convenience Tools > Replace all references to selection (see image 50)
+
+![](https://i.imgur.com/DowAtwQ.png)
+<br>[Image 50](https://i.imgur.com/DowAtwQ.png)
