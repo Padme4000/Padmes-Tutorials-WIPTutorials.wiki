@@ -501,7 +501,22 @@ As you can also see this is where the emissive is, so you can change the colour 
 
 This is what it looks like by default in the game (see Image 53)
 
+![](https://i.imgur.com/8TNeC8O.png)
+<br>[Image 53](https://i.imgur.com/8TNeC8O.png)
+
 So now lets open up the emissive section until we the Linear Colour (see Image 54)
 
 ![](https://i.imgur.com/qoWnImW.png)
 <br>[Image 54](https://i.imgur.com/qoWnImW.png)
+
+Open up the linear drop down menu by clicking on it, then personally I use the Advanced tab and as you can see its showing the blue that we saw in game (see Image 55)
+
+![](https://i.imgur.com/TTv597s.png)
+<br>[Image 55](https://i.imgur.com/TTv597s.png)
+
+Pick the colour you want and if you want to already click on the others to change their colours. This is another reason why its good to look at the mesh in game, this way when looking at these tabs you might be able to work out which is which. Then test in game again (see Image 56)
+
+![](https://i.imgur.com/VXcxwMH.png)
+<br>[Image 56](https://i.imgur.com/VXcxwMH.png)
+
+Keep editing until you're happy with the colours. This concludes this tutorial I hope it was useful.
