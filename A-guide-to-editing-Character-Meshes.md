@@ -341,37 +341,76 @@ For example the texture might show up as extremely bright or be extremely dark.
 
 ### TFC Compactor
 
-show how to use TFC compactor
+Now if we were finished with our meshes and textures we'd want to use TFC compactor to remove any unused textures from the process (see image 37)
+
+![](https://i.imgur.com/N1pMXq8.png)
+<br>[Image 37](https://i.imgur.com/N1pMXq8.png)
+
+Once the screen opens you will see something like this in image 38
+ - where it says Select base compaction directory, click on it and navigate it to your DLC_Mod folder
+
+![](https://i.imgur.com/7srDMCi.png)
+<br>[Image 38](https://i.imgur.com/7srDMCi.png)
+
+As you can see in Image 39 mine now says DLC_MOD_Saren_as_Garrus as that is my DLC folder, this is also what is ticked on the left as that is what it will be looking through to unpack and then repack.
+
+Below you will see a section that says Staging Directory this needs a folder that is empty but also on a drive with space so it can unpack in this folder and repack.
+
+Mine is D:\MELE\My MELE Mods\tfc
+
+![](https://i.imgur.com/IgR8cei.png)
+<br>![https://i.imgur.com/IgR8cei.png](Image 39)
+
+Now once this is all sorted we should be allowed to click on Compact TFC, if everything is working it will repack your TFC
 
 ### Head Mesh
 
-Now we want to import our edited/new mesh. So to open Mesh Explorer from within the Package Editor so it goes straight to our mesh right click the mesh name, and open in Mesh explorer. In my example I am right clicking on our renamed TUR_HED_PROGarrus_ROM_Damage_MDL(SKeletalMesh) (see Image )
+Now we want to import our edited/new mesh. So to open Mesh Explorer from within the Package Editor so it goes straight to our mesh right click the mesh name, and open in Mesh explorer. In my example I am right clicking on our renamed TUR_HED_PROGarrus_ROM_Damage_MDL(SKeletalMesh) (see Image 40)
 
 ![](https://i.imgur.com/mfF5VZd.png)
-<br>[Image ](https://i.imgur.com/mfF5VZd.png)
+<br>[Image 40](https://i.imgur.com/mfF5VZd.png)
 
-Now for 
+Now for importing the mesh over the mesh we are editing, right click on the mesh and click Replace from single LOD from UDK (see image 41)
+ - Don't worry if textures look messed up, once we import the mesh they should look correct
+ - always use Replace single LOD from UDK for LE2, and in 3 use it if the meshes get issues.
+
+![](https://i.imgur.com/7fVQZxo.png)
+<br>[Image 41](https://i.imgur.com/7fVQZxo.png)
+
+Now if I was to load the game to this scene, the mesh due to having a unique name it should show up with my edits, however Garrus is one of the characters that runs into an unfortunate bug these days named Melting Face bug. If it happens to turn out a character who doesn't have the face bug you will be okay just editing the head mesh, 
 
 ### Melting Face Bug
 
-This bug in LE2 happens to multiple characters including non squadmates, so if you ever run into it and you will know if you do. This is why I advise to test your mesh edits in both cutscenes and when first entering a place, or when they are idle. Such as Miranda at her desk or Garrus at his calibrating.
+This bug in LE2 happens to multiple characters including non squadmates, so if you ever run into it and you will know if you do. This is why I advise to test your mesh edits in both cutscenes and when first entering a place, or when they are idle. Such as Miranda at her desk or Garrus doing his calibrating.
 
+For characters such as Jack, Garrus, Grunt, Miranda, and some others part of their face mesh will look like its stretching or melting. Some more were discovered as initially we believed it was just Garrus and Miranda, then someone experienced it with Grunt and then with Jack. So I am sure others will run into it as well, this is why its good to be aware of this bug if you plan to make character mods that edit their meshes.
+
+![](https://i.imgur.com/jk3zzea.png)
 [Melting Face Bug Image Link ](https://i.imgur.com/jk3zzea.png)
 
-I am not directly showing it and instead only having a link, just so people who are not experiencing the bug don't have to see the bug as its well quite horrifying.
-
-But if you run into this bug, thankfully there is an easy fix. May take some time depending on amount of Packages you needed to edit, but if you already fixed this as I am telling you, then you should be fine. As I am bringing this up before you even import your head mesh.
+If you run into this bug, thankfully there is an easy fix. May take some time depending on amount of Packages you needed to edit, but if you already fixed this as I am telling you, then you should be fine. As I am bringing this up before you even import your head mesh.
 
 The fix is Export the Body Mesh as Export Mesh as UDK.
 
-Then we import the same body mesh as Single LOD and then import our head mesh. This will fix the melting bug. From testing we are sure its somewhere having the bones order being changed and thus if you only edit the head it causes issues but if you import first the body and then the head both are in same bone order.
+Then we import the same body mesh with Replace single LOD from UDK and then import our head mesh the same way. This will fix the melting bug. 
 
 So recap;
 
 1. Export Body Mesh as Export Mesh as UDK
-2. Import Body Mesh as Single LOD
-3. Import Head Mesh as Single LOD
+2. Import Body Mesh as Replace single LOD from UDK
+3. Import Head Mesh as Replace single LOD from UDK
 
 Now you should not have the melting face bug.
 
+If you were planning on just editing the head mesh you are now finished, and if you haven't already please read [Mounts, Patching, Moddesc oh my](https://github.com/ME3Tweaks/LegendaryExplorer/wiki/Mounts,-Patching-and-Moddesc-oh-my) that I link again now, but also linked at the beginning of the tutorial.
+
 ## Editing the Body
+
+Editing the body mesh is the same method as editing the head mesh, so in this part I will be mostly showing you how to change the colours of a mesh that use tints to define their colours instead of just the texture. 
+
+In this instance of the same PCC I would only need to edit the material so instead I will be showing the default armour, to also show cloning, and changing references.
+
+In this case with cloning if the textures aren't imported over it means texture mods that edit those same textures will edit your mod as well. If you don't want this after we have finished cloning export the textures and import them straight back in to your DLC tfc like previously with the head.
+
+But first things first, finding the outfit we want to use.
+
