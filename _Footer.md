@@ -6,6 +6,7 @@
  
 - [Mounts, Patching, Moddesc oh my](https://github.com/Padme4000/Padmes-snippets/wiki/How-Mounts-and-Patching-for-Other-Mods-Works)
 - [Adding your Assets to the Store in LE3](https://github.com/Padme4000/Padmes-snippets/wiki/Adding-your-assets-to-the-Store-in-LE3)
+- [Editing the Sounds of Music - Ambient, Music, etc](https://github.com/Padme4000/Padmes-snippets/wiki/Editing-the-Sounds-of-Music)
 
 ## Coalesced Editing
 
