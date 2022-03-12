@@ -106,7 +106,14 @@ It will open a package file directly to a asset of the same name of what you wan
 ![](https://i.imgur.com/v6NvaOc.png)
 <br>[Image 15](https://i.imgur.com/v6NvaOc.png)
 
-## Cabin Music - More Variety
+## Sound Explorer
+
+Now if we wanted to straight replace this track or all these tracks we would right click the sound asset and Open in Sound Explorer (see image 16)
+
+![](https://i.imgur.com/jPOxHxf.png)
+<br>[Image 16](https://i.imgur.com/jPOxHxf.png)
+
+### Cabin Music - More Variety
 
 Now if no other mods edited this file it would be okay, or you would need to make a patch for the other mod that edits it as well. However the BioP_Nor is used in a very popular mod, Expanded Galaxy Mod. So this is where we come to why I've done the edits I have done for the Cabin Music - More Variety, I rebuilt the CabinMusic package to still work as it normally does, but to also not be streaming from BioP_Nor instead it directly uses CabinMusic for the music.
 
