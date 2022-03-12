@@ -35,7 +35,7 @@ Then in game you get to the area you want to edit. On top left you will see gree
 
 So why do we do this? We do this to better work out what PCC we may need to edit in the area we go to. So when we use asset database we can search for all mentioned packages and open them until we find the one we believe the sound is being streamed from. 
 
-So from my image above we would assume the Cabin music is being streamed from BioD_Nor_100CabinMusic
+So from my image above we would assume the Cabin music is being streamed from BioD_Nor_101CabinMusic
 
 ## Using Asset Database
 
@@ -43,3 +43,66 @@ So since we have a rough idea of which file we want to edit or look at we open A
 
 ![](https://i.imgur.com/GJLTrjK.png)
 <br>[Image 04](https://i.imgur.com/GJLTrjK.png)
+
+If you have already scanned the game to create the database for the game you're editing it will look something like this (see image 05)
+
+![](https://i.imgur.com/Kl0zvbt.png)
+<br>[Image 05](https://i.imgur.com/Kl0zvbt.png)
+
+For more detailed information on the other tabs we won't be using in this tutorial for Asset Database including setting up the database see this guide [Finding in game assets quickly](https://github.com/ME3Tweaks/LegendaryExplorer/wiki/Finding-in-game-assets-quickly-(Asset-Database)) by [Kinkojiro](https://www.nexusmods.com/masseffectlegendaryedition/users/10825753)
+
+However if you want to generate a new database go to Database and generate new database (see image 06)
+
+![](https://i.imgur.com/4GNLKw8.png)
+<br>[Image 06](https://i.imgur.com/4GNLKw8.png)
+
+Now in the top right search bar type in the package you want to find, in this case CabinMusic (see image 07)
+
+![](https://i.imgur.com/WTu25cR.png)
+<br>[Image 07](https://i.imgur.com/WTu25cR.png)
+
+Now right click the package and click open in windows explorer (see image 08) 
+
+![](https://i.imgur.com/2RUotyo.png)
+<br>[Image 08](https://i.imgur.com/2RUotyo.png)
+
+This will open the game folder with the package highlighted (see image 09) so we can copy the package into our dlc folder, this way if we edit anything it won't be editing the basegame file but a copy of it.
+
+![](https://i.imgur.com/PO6W3zN.png)
+<br>[Image 09](https://i.imgur.com/PO6W3zN.png)
+
+Now don't close asset database as if we find out we need to edit another file we can search for it and copy that as well.
+
+# Locating the Sound
+
+So now we want to open the package we copied in package editor. Found under Core Editors in Legendary Explorer (see image 10)
+
+![](https://i.imgur.com/J5Dn8kl.png)
+<br>[Image 10](https://i.imgur.com/J5Dn8kl.png)
+
+Drag the package you copied into the part of the window of package editor that says welcome to package editor (see image 11)
+
+![](https://i.imgur.com/PhKMluj.png)
+<br>[Image 11](https://i.imgur.com/PhKMluj.png)
+
+Open up the folder that says WWise Streaming. Wwise is the format used for the sounds in the game. Now when opened up you will see at the top we have two things that say play and stop, that have a positive number and then a bunch of files that start with negatives. (see image 12)
+
+![](https://i.imgur.com/WrwbQ2G.png)
+<br>[Image 12](https://i.imgur.com/WrwbQ2G.png)
+
+If you ever see files that start with negatives this means the files are streaming from another package. If we scroll down this list until we find the ones with shepradio in the name we can see those are negative as well. This means Shepards music in the cabin streams from another package not the CabinMusic package (see image 13)
+
+![](https://i.imgur.com/QI9Ibwv.png)
+<br>[Image 13](https://i.imgur.com/QI9Ibwv.png)
+
+Right click on one of the music files and then we want to click on Attempt to find definition of import, as the package editor says it will attempt to find the source of the import. But due to how unreal engine handles memory it may not be the one it uses. So far in most cases it has for me found the one it uses (see image 14)
+
+![](https://i.imgur.com/qySEc6L.png)
+<br>[Image 14](https://i.imgur.com/qySEc6L.png)
+
+It will open a package file directly to a asset of the same name of what you wanted to search for. As we can see now the files are not a negative and in upper right it is the BioP_Nor (see image 15)
+
+![](https://i.imgur.com/v6NvaOc.png)
+<br>[Image 15](https://i.imgur.com/v6NvaOc.png)
+
+Now if no other mods edited this file it would be okay, or you would need to make a patch for the other mod that edits it as well. However the BioP_Nor is used in a very popular mod, Expanded Galaxy Mod. So this is where we come to why I've done the edits I have done for the Cabin Music - More Variety, I rebuilt the CabinMusic package to still work as it normally does, but to also not be streaming from BioP_Nor instead it directly uses CabinMusic for the music.
