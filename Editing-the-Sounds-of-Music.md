@@ -5,6 +5,7 @@ Joke name aside this tutorial will be showing in general how to find the sound y
 Legendary Explorer
  - Asset Database
  - Package Editor
+ - Sound Explorer
  - AFC Compactor
 
 ME3 Tweaks Mod Manager
@@ -105,4 +106,10 @@ It will open a package file directly to a asset of the same name of what you wan
 ![](https://i.imgur.com/v6NvaOc.png)
 <br>[Image 15](https://i.imgur.com/v6NvaOc.png)
 
+## Cabin Music - More Variety
+
 Now if no other mods edited this file it would be okay, or you would need to make a patch for the other mod that edits it as well. However the BioP_Nor is used in a very popular mod, Expanded Galaxy Mod. So this is where we come to why I've done the edits I have done for the Cabin Music - More Variety, I rebuilt the CabinMusic package to still work as it normally does, but to also not be streaming from BioP_Nor instead it directly uses CabinMusic for the music.
+
+So if we wanted to edit the sound in the BioP_Nor it would override EGM's if mounted above that mod. So what Cabin Music - More Variety does by making the sounds in that file, is it makes it compatible with EGM. And is why myself and beccatoria also made it so more music could be used via an extra playlist.
+
+And also why we made it as a base for anyone who wants to make their own cabin music, though please read the permissions before doing so. As we put a lot of work into this mod to make it as a base for others.
