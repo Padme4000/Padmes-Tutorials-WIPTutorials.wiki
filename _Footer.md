@@ -17,4 +17,4 @@
 - [How to get your meshes setup for import into a PCC](https://github.com/Padme4000/Padmes-snippets/wiki/How-to-get-your-meshes-setup-for-import-into-a-PCC)
 - [A guide for Multiple Material Meshes](https://github.com/Padme4000/Padmes-snippets/wiki/Help-with-Meshes-with-Multiple-Materials)
 - [Adding your outfit armour for Shepard as a new asset](https://github.com/Padme4000/Padmes-snippets/wiki/Adding-your-outfit-armour-for-Shepard-as-a-new-asset)
-- [A guide to editing character meshes](https://github.com/Padme4000/Padmes-snippets/wiki/Editing-NPCs-and-Companions-Meshes)
+- [A guide to editing character meshes](https://github.com/Padme4000/Padmes-snippets/wiki/A-guide-to-editing-Character-Meshes)
