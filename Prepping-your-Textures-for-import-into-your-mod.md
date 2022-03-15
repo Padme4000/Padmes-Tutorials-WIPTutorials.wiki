@@ -25,7 +25,7 @@ If you are trying to convert a favourite mod of yours from OT to LE remember if 
 
 Now we want to use Asset Database to find our textures and extract them though you can also use MEM to extract your textures if you wish. Though we do need Asset Database to still find the mesh. Open Legendary Explorer 
 
-### Alien Head Textures
+# Example of comparing the colour layers of a Turian Head
 
 For this first one I am going to show comparing my 
 
