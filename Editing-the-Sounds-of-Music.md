@@ -184,13 +184,3 @@ So this is where we come to why I've done the edits I have done for the Cabin Mu
 So what Cabin Music - More Variety does by having the sounds in that file, is it makes it compatible with EGM. And is why myself and beccatoria also made it so more music could be used via an extra playlist. In fact without beccatoria the second playlist would not be a thing, which is why the mod is as much hers as it is mine.
 
 And also why we made it as a base for anyone who wants to make their own cabin music, though please read the permissions before doing so. As we put a lot of work into this mod to make it as a base for others.
-
-### Adding Not Replacing Sounds
-
-Sadly right now we can't make new sounds, we have to use existing sounds as a base, as sadly wwisebanks are pretty limited currently on what we can edit, and some things in the hex we don't know yet what does what. So maybe in the future you will find its much easier to do, but right now its definitely more complicated.
-
-You can clone in playlists from other packages and use those as a replacement, but you can't really add new songs to the playlists right now. In the case of this mod example we used sequences Beccatoria worked out to have two playlists available to switch between. 
-
-But because we can't add new sounds to existing playlists this was another reason I planned on making a base for others to use, and then got the help of beccatoria with the sounds. We did many tests with the wwisebanks trying to work them out further, but they also changed from the Original Trilogy which made some things more difficult. As its sort of like starting from the starting line again as what you thought worked in OT doesn't in LE.
-
-So right now we're using existing assets to work around the current limitations so in most cases it is just replacing what we have by cloning them or adding extra sounds from other areas.
