@@ -115,7 +115,69 @@ Now if we wanted to straight replace this track or all these tracks we would rig
 
 Now if no other mods edited this file it would be okay, or you would need to make a patch for the other mod that edits it as well. However in this instance the BioP_Nor is used in a very popular mod, [Expanded Galaxy Mod](https://www.nexusmods.com/masseffectlegendaryedition/mods/422). So if we wanted to edit the sound in the BioP_Nor it would override EGM's if mounted above that mod. Or EGM would override ours if we were mounted below. 
 
-## Cabin Music - More Variety
+However having said that let's continue, as patching would come later once your mod is done. When Soundplorer is open it will look like in Image 17
+
+![Image 17](https://i.imgur.com/ltbwTWR.png)
+<br>[Image 17](https://i.imgur.com/ltbwTWR.png)
+
+Now if we wanted to replace this track we would first click Replace (see image 18)
+
+![Image 18](https://i.imgur.com/kz2PpPC.png)
+<br>[Image 18](https://i.imgur.com/kz2PpPC.png)
+
+Now locate the track you want to replace the music with, and in the new window (see image 19) change the Sample Rate to 44100 and make sure it picked the correct game under Game then click replace Audio. If you run into issues where the music doesn't play fully click Update Event Lengths on import
+
+![Image 19](https://i.imgur.com/7QQ4XnF.png)
+<br>[Image 19](https://i.imgur.com/7QQ4XnF.png)
+
+When you've finished replacing all the sounds you want to replace for your mod you need to use AFC compactor (see Image 20)
+
+![Image 20](https://i.imgur.com/SHfuSdl.png)
+<br>[Image 20](https://i.imgur.com/SHfuSdl.png)
+
+This is what afc compactor looks like when it opens (see Image 21)
+
+![Image 21](https://i.imgur.com/6rWF9gT.png)
+<br>[Image 21](https://i.imgur.com/6rWF9gT.png)
+
+In the drop down menu change to the game you are working on, in this tutorials example LE3 (see Image 22)
+
+![Image 22](https://i.imgur.com/Hsp6Z4t.png)
+<br>[Image 22](https://i.imgur.com/Hsp6Z4t.png)
+
+Now if you have multiple options for your mod in which case you likely have folders outside your DLC_MOD_yourmodname folder. Such as Image 23
+
+![Image 23](https://i.imgur.com/arNorhO.png)
+<br>[Image 23](https://i.imgur.com/arNorhO.png)
+
+Before using AFC it is best to move these optional folders into the CookedPCConsole folder within your DLC_MOD_yourmodname folder so afc compactor will compact the edited audio in these as well (see image 24)
+
+![Image 24](https://i.imgur.com/4k7IIMP.png)
+<br>[Image 24](https://i.imgur.com/4k7IIMP.png)
+
+Now once you've done this we can go back into afc compactor and click on Select folder and locate your DLC_MOD_yourmodname folder making sure to click on that folder (see Image 25)
+
+![Image 25](https://i.imgur.com/vpmdbaL.png)
+<br>[Image 25](https://i.imgur.com/vpmdbaL.png)
+
+Then we click on scan for references (see image 26)
+
+![Image 26](https://i.imgur.com/S6R5qFC.png)
+<br>[Image 26](https://i.imgur.com/S6R5qFC.png)
+
+Once it finishes scanning you may need to tick and untick the audio to include for example see image 27
+
+![Image 27](https://i.imgur.com/CM5M2xu.png)
+<br>[Image 27](https://i.imgur.com/CM5M2xu.png)
+
+Now if the compact Audio text is not greyed out you can now click on it to compact your DLC afc (see Image 28)
+
+![Image 28](https://i.imgur.com/THIJukf.png)
+<br>[Image 28](https://i.imgur.com/THIJukf.png)
+
+Now once its finished compacting and you've tested your mod is working, your mod is finished. Congrats
+
+## Mod Example Cabin Music - More Variety
 
 So this is where we come to why I've done the edits I have done for the Cabin Music - More Variety, I rebuilt the CabinMusic package to still work as it normally does, but to also not be streaming from BioP_Nor instead it directly uses CabinMusic for the music.
 
@@ -123,10 +185,12 @@ So what Cabin Music - More Variety does by having the sounds in that file, is it
 
 And also why we made it as a base for anyone who wants to make their own cabin music, though please read the permissions before doing so. As we put a lot of work into this mod to make it as a base for others.
 
-### Adding More Sounds
+### Adding Not Replacing Sounds
 
-This is a really complicated process and not as easy as it sounds, sadly wwisebanks are pretty limited currently on what we can edit, and some things in the hex we don't know yet what does what. So maybe in the future you will find its much easier to do, but right now its definitely more complicated.
+Sadly right now we can't make new sounds, we have to use existing sounds as a base, as sadly wwisebanks are pretty limited currently on what we can edit, and some things in the hex we don't know yet what does what. So maybe in the future you will find its much easier to do, but right now its definitely more complicated.
 
-And another reason I planned on making a base for others to use, and then got the help of beccatoria with the sounds. We did many tests with the wwisebanks trying to work them out further, but they also changed from the Original Trilogy which made some things more difficult. As its sort of like starting from the starting line again as what you thought worked in OT doesn't in LE.
+You can clone in playlists from other packages and use those as a replacement, but you can't really add new songs to the playlists right now. In the case of this mod example we used sequences Beccatoria worked out to have two playlists available to switch between. 
 
-So this tutorial won't be going into adding sounds, maybe in the future it would be a good tutorial once more things are worked out.
+But because we can't add new sounds to existing playlists this was another reason I planned on making a base for others to use, and then got the help of beccatoria with the sounds. We did many tests with the wwisebanks trying to work them out further, but they also changed from the Original Trilogy which made some things more difficult. As its sort of like starting from the starting line again as what you thought worked in OT doesn't in LE.
+
+So right now we're using existing assets to work around the current limitations so in most cases it is just replacing what we have by cloning them or adding extra sounds from other areas.
