@@ -10,9 +10,9 @@ Some of these tutorials are a work in progress for Mass Effect tutorials you can
 
 # Tutorials for Mass Effect OT/LE
  
-- [Mounts, Patching, Moddesc oh my](https://github.com/Padme4000/Padmes-snippets/wiki/How-Mounts-and-Patching-for-Other-Mods-Works)
-- [Adding your Assets to the Store in LE3](https://github.com/Padme4000/Padmes-snippets/wiki/Adding-your-assets-to-the-Store-in-LE3)
-- [Editing the Sounds of Music - Ambient, Music, etc](https://github.com/Padme4000/Padmes-snippets/wiki/Editing-the-Sounds-of-Music) **Still a WIP ** but can be used already to get a good idea, just not the mod it mentions yet.
+- **[INTERMEDIATE]** [Mounts, Patching, Moddesc oh my](https://github.com/Padme4000/Padmes-snippets/wiki/How-Mounts-and-Patching-for-Other-Mods-Works)
+- **[INTERMEDIATE]** [Adding your Assets to the Store in LE3](https://github.com/Padme4000/Padmes-snippets/wiki/Adding-your-assets-to-the-Store-in-LE3)
+- **[INTERMEDIATE]** [Editing the Sounds of Music - Ambient, Music, etc](https://github.com/Padme4000/Padmes-snippets/wiki/Editing-the-Sounds-of-Music) **Still a WIP ** but can be used already to get a good idea, just not the mod it mentions yet.
 
 ## Coalesced Editing
 
@@ -21,7 +21,7 @@ Some of these tutorials are a work in progress for Mass Effect tutorials you can
 
 ## Meshes
 
-- [How to get your meshes setup for import into a PCC](https://github.com/Padme4000/Padmes-snippets/wiki/How-to-get-your-meshes-setup-for-import-into-a-PCC)
-- [A guide for Multiple Material Meshes](https://github.com/Padme4000/Padmes-snippets/wiki/Help-with-Meshes-with-Multiple-Materials)
-- [Adding your outfit armour for Shepard as a new asset](https://github.com/Padme4000/Padmes-snippets/wiki/Adding-your-outfit-armour-for-Shepard-as-a-new-asset)
-- [A guide to editing character meshes](https://github.com/Padme4000/Padmes-snippets/wiki/A-guide-to-editing-Character-Meshes)
+- **[INTERMEDIATE]** [How to get your meshes setup for import into a PCC](https://github.com/Padme4000/Padmes-snippets/wiki/How-to-get-your-meshes-setup-for-import-into-a-PCC)
+- **[INTERMEDIATE]** [A guide for Multiple Material Meshes](https://github.com/Padme4000/Padmes-snippets/wiki/Help-with-Meshes-with-Multiple-Materials)
+- **[ADVANCED]** [Adding your outfit armour for Shepard as a new asset](https://github.com/Padme4000/Padmes-snippets/wiki/Adding-your-outfit-armour-for-Shepard-as-a-new-asset)
+- **[ADVANCED]** [A guide to editing character meshes](https://github.com/Padme4000/Padmes-snippets/wiki/A-guide-to-editing-Character-Meshes)
