@@ -16,8 +16,8 @@ Some of these tutorials are a work in progress for Mass Effect tutorials you can
 
 ## Coalesced Editing
 
-- [How to make your LE2 Coal Edits into the more compatible DLC Mods](https://github.com/Padme4000/Padmes-snippets/wiki/How-to-make-your-LE2-Coal-Edits-into-the-more-compatible-DLC-Mods)
-- [How to make your LE3 Coal Edits into the more compatible DLC Mods](https://github.com/Padme4000/Padmes-snippets/wiki/How-to-make-your-LE3-Coal-Edits-into-the-more-compatible-DLC-Mods-format)
+- **[EASY]** [How to make your LE2 Coal Edits into the more compatible DLC Mods](https://github.com/Padme4000/Padmes-snippets/wiki/How-to-make-your-LE2-Coal-Edits-into-the-more-compatible-DLC-Mods)
+- **[EASY]** [How to make your LE3 Coal Edits into the more compatible DLC Mods](https://github.com/Padme4000/Padmes-snippets/wiki/How-to-make-your-LE3-Coal-Edits-into-the-more-compatible-DLC-Mods-format)
 
 ## Meshes
 
