@@ -1,5 +1,9 @@
 Some of these tutorials are a work in progress for Mass Effect tutorials you can find the most up to date ones [here on the Legendary Explorer Wiki](https://github.com/ME3Tweaks/LegendaryExplorer/wiki), I will also to try and keep the ones here up to date as well. Any you see here but not there are still in process of fine tuning or finishing.
 
+
+***
+
+
 # Creating New LODs Tutorial
 
 - [How to speed up creating your LODs for Mesh mods with blender](https://github.com/Padme4000/Padmes-snippets/wiki/How-to-speed-up-creating-your-LODs-for-Mesh-mods-with-Blender)
@@ -8,7 +12,7 @@ Some of these tutorials are a work in progress for Mass Effect tutorials you can
  
 - [Mounts, Patching, Moddesc oh my](https://github.com/Padme4000/Padmes-snippets/wiki/How-Mounts-and-Patching-for-Other-Mods-Works)
 - [Adding your Assets to the Store in LE3](https://github.com/Padme4000/Padmes-snippets/wiki/Adding-your-assets-to-the-Store-in-LE3)
-- [Editing the Sounds of Music - Ambient, Music, etc](https://github.com/Padme4000/Padmes-snippets/wiki/Editing-the-Sounds-of-Music) **Still a WIP** but can be used already to get a good idea, just not the mod it mentions yet.
+- [Editing the Sounds of Music - Ambient, Music, etc](https://github.com/Padme4000/Padmes-snippets/wiki/Editing-the-Sounds-of-Music) **Still a WIP ** but can be used already to get a good idea, just not the mod it mentions yet.
 
 ## Coalesced Editing
 
