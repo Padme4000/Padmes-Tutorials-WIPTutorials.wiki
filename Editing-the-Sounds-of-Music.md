@@ -179,8 +179,8 @@ Now once its finished compacting and you've tested your mod is working, your mod
 
 ## Mod Example Cabin Music - More Variety
 
-So this is where we come to why I've done the edits I have done for the Cabin Music - More Variety, I rebuilt the CabinMusic package to still work as it normally does, but to also not be streaming from BioP_Nor instead it directly uses CabinMusic for the music.
+So this is where we come to why I've done the edits I have done for the Cabin Music - More Variety, I rebuilt the CabinMusic package to still work as it normally does, but to also not be streaming from BioP_Nor instead it directly uses CabinMusic for the music. However due to how the mod works you still need to be mounted above this mod in order for you to only need to edit CabinMusic. Which basically makes *Cabin Music - More Variety* a framework.
 
-So what Cabin Music - More Variety does by having the sounds in that file, is it makes it compatible with EGM. And is why myself and beccatoria also made it so more music could be used via an extra playlist. In fact without beccatoria the second playlist would not be a thing, which is why the mod is as much hers as it is mine.
+So what Cabin Music - More Variety does by having the sounds in that file and having the framework your mod doesn't require the BioP_Nor it just requires this mod to be installed for others to use, as it makes it compatible with EGM and leaves any updates to that file only on my end not your end. And is why myself and beccatoria also made it so more music could be used via an extra playlist. In fact without beccatoria the second playlist would not be a thing, which is why the mod is as much hers as it is mine.
 
 And also why we made it as a base for anyone who wants to make their own cabin music, though please read the permissions before doing so. As we put a lot of work into this mod to make it as a base for others.
