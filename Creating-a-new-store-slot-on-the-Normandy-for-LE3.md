@@ -128,7 +128,7 @@ Then change all instances of DLC_MOD_YOURMODNAME to what you named each section 
 
 This is the name you gave your package.
 
-##BioUI.xml
+## BioUI.xml
 
 1. We first need want to change `<Sections />`
 
