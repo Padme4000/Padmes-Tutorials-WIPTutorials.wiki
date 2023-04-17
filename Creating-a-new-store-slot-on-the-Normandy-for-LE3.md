@@ -14,26 +14,36 @@ Once downloaded to the mod manager navigate to:
 
 Copy `SFXGUIData_Store_DLC_MOD_New_Store_Example.pcc` to your mod folder. 
 
-Rename the part that says `DLC_MOD_New_Store_Example` to match your DLC folder so it has less chance of conflict with another mod.
+Rename the part that says `DLC_MOD_New_Store_Example` to match your DLC folder `DLC_Mod_insertmodnamehere` so it has less chance of conflict with another mod. For example copy from your folders name as seen in Figure 01
 
-Now let's open the PCC up with Package Editor we end up with the below figure 01
+![](https://imgur.com/nVCTjld.png)
+_[Figure 01](https://imgur.com/nVCTjld.png)_
+
+Now let's open the PCC up with Package Editor. We end up with the below in figure 01
 
 ![](https://imgur.com/INMsznH.png)
-_[Figure 01](https://imgur.com/INMsznH.png)_
+_[Figure 02](https://imgur.com/INMsznH.png)_
 
-So what we want to do is like the package change all instances `DLC_MOD_New_Store_Example` to the name of your DLC_Mod_insertmodnamehere.
+So what we want to do is like the package change all instances `DLC_MOD_New_Store_Example` to the name of your `DLC_Mod_insertmodnamehere`.
 
 Like figure 02 change to the meta data tab:
 
 ![](https://imgur.com/mizoVo3.png)
-_[Figure 02](https://imgur.com/mizoVo3.png)_
+_[Figure 03](https://imgur.com/mizoVo3.png)_
 
-Highlight `New_Store_Example` as seen in Figure 03 or the full text and replace it either via copy and paste or typing with your `DLC_Mod_insertmodnamehere`
+Highlight `New_Store_Example` as seen in Figure 03 or the full text and replace it either via copy and paste your `DLC_Mod_insertmodnamehere`
 
 ![](https://imgur.com/w5FUGNK.png)
-_[Figure 03](https://imgur.com/w5FUGNK.png)_
+_[Figure 04](https://imgur.com/w5FUGNK.png)_
+
+Before moving on to the next instance press Enter in the same Object Name field and press Enter on your keyboard. Figure 05 below will then pop up. Press OK
+
+![](https://imgur.com/WFF12AN.png)
+_[Figure 05](https://imgur.com/WFF12AN.png)_
 
 Repeat until all three instances have your `DLC_Mod_insertmodnamehere`
+
+We have now completed prepping your Store package.
 
 # Editing your DLC TLKs
 
