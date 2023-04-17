@@ -134,8 +134,7 @@ This is the name you gave your package.
 
 to
 
->	<Sections>
-	
+>	<Sections>	
 	</Sections>
 
 2. Then add this section in between those. This section is for adding your store to the Normandy
