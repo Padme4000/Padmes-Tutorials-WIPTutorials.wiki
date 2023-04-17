@@ -132,10 +132,11 @@ This is the name you gave your package.
 
 1. We first need want to change `<Sections />`
 
-to
+to as shown in Figure 08 below
 
->	<Sections>	
-	</Sections>
+![](https://i.imgur.com/A72Z2Zx.png)
+
+_[Figure 08](https://i.imgur.com/coQAjnl.png)_
 
 2. Then add this section in between those. This section is for adding your store to the Normandy
 
