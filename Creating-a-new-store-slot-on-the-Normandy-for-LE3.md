@@ -91,7 +91,7 @@ _[Figure 07](https://i.imgur.com/coQAjnl.png)_
 7. Once you have finished adding all the ids you need, repack them. So Drag and drop each xml over me3 tweaks mod manager to repack them into .tlk
 8. Congrats your TLKs are now done, if you plan on not adding anymore lines right now you can delete the xml versions or move them somewhere else
 
-#Editing our Coalesced Files
+# Editing our Coalesced Files
 
 First unpack your DLC_MOD_YOURMODNAME.bin by dragging and dropping it over me3tweaks mod manager window.
 
