@@ -9,7 +9,31 @@ This tutorial shows you how to setup your own new store. Once you have it setup 
 
 So first grab my [new store example](https://www.nexusmods.com/masseffectlegendaryedition/mods/1722) mod so you can use its store package to create your own. 
 
-Once downloaded to the mod manager navigate to `ME3TweaksModManager\mods\LE3\New Store Example\DLC_MOD_New_Store_Example\CookedPCConsole` and
+Once downloaded to the mod manager navigate to:
+`ME3TweaksModManager\mods\LE3\New Store Example\DLC_MOD_New_Store_Example\CookedPCConsole`
+
+Copy `SFXGUIData_Store_DLC_MOD_New_Store_Example.pcc` to your mod folder. 
+
+Rename the part that says `DLC_MOD_New_Store_Example` to match your DLC folder so it has less chance of conflict with another mod.
+
+Now let's open the PCC up with Package Editor we end up with the below figure 01
+
+![](https://imgur.com/INMsznH.png)
+_[Figure 01](https://imgur.com/INMsznH.png)_
+
+So what we want to do is like the package change all instances `DLC_MOD_New_Store_Example` to the name of your DLC_Mod_insertmodnamehere.
+
+Like figure 02 change to the meta data tab:
+
+![](https://imgur.com/mizoVo3.png)
+_[Figure 02](https://imgur.com/mizoVo3.png)_
+
+Highlight `New_Store_Example` as seen in Figure 03 or the full text and replace it either via copy and paste or typing with your `DLC_Mod_insertmodnamehere`
+
+![](https://imgur.com/w5FUGNK.png)
+_[Figure 03](https://imgur.com/w5FUGNK.png)_
+
+Repeat until all three instances have your `DLC_Mod_insertmodnamehere`
 
 # Editing your DLC TLKs
 
