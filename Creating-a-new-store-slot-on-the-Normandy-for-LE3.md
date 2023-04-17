@@ -4,6 +4,8 @@ This tutorial shows you how to setup your own new store. Once you have it setup 
 
 - [ME3 Tweaks Mod Manager](https://www.nexusmods.com/masseffectlegendaryedition/mods/2)
 - [NotePad ++](https://notepad-plus-plus.org/downloads/) for any line editing this helps so much
+- Legendary Explorer
+  - Package Editor
 
 #Creating Our Store PCC
 
@@ -14,9 +16,10 @@ Once downloaded to the mod manager navigate to:
 
 Copy `SFXGUIData_Store_DLC_MOD_New_Store_Example.pcc` to your mod folder. 
 
-Rename the part that says `DLC_MOD_New_Store_Example` to match your DLC folder `DLC_Mod_insertmodnamehere` so it has less chance of conflict with another mod. For example copy from your folders name as seen in Figure 01
+Rename the part that says `DLC_MOD_New_Store_Example` to match your DLC folder `DLC_MOD_YOURMODNAME` so it has less chance of conflict with another mod. For example copy from your folders name as seen in Figure 01
 
 ![](https://imgur.com/nVCTjld.png)
+
 _[Figure 01](https://imgur.com/nVCTjld.png)_
 
 Now let's open the PCC up with Package Editor. We end up with the below in figure 01
@@ -24,56 +27,60 @@ Now let's open the PCC up with Package Editor. We end up with the below in figur
 ![](https://imgur.com/INMsznH.png)
 _[Figure 02](https://imgur.com/INMsznH.png)_
 
-So what we want to do is like the package change all instances `DLC_MOD_New_Store_Example` to the name of your `DLC_Mod_insertmodnamehere`.
+So what we want to do is like the package change all instances `DLC_MOD_New_Store_Example` to the name of your `DLC_MOD_YOURMODNAME`.
 
 Like figure 02 change to the meta data tab:
 
 ![](https://imgur.com/mizoVo3.png)
+
 _[Figure 03](https://imgur.com/mizoVo3.png)_
 
-Highlight `New_Store_Example` as seen in Figure 03 or the full text and replace it either via copy and paste your `DLC_Mod_insertmodnamehere`
+Highlight `New_Store_Example` as seen in Figure 03 or the full text and replace it either via copy and paste your `DLC_MOD_YOURMODNAME`
 
 ![](https://imgur.com/w5FUGNK.png)
+
 _[Figure 04](https://imgur.com/w5FUGNK.png)_
 
 Before moving on to the next instance press Enter in the same Object Name field and press Enter on your keyboard. Figure 05 below will then pop up. Press OK
 
 ![](https://imgur.com/WFF12AN.png)
+
 _[Figure 05](https://imgur.com/WFF12AN.png)_
 
-Repeat until all three instances have your `DLC_Mod_insertmodnamehere`
+Repeat until all three instances have your `DLC_MOD_YOURMODNAME`
 
 We have now completed prepping your Store package.
 
-# Editing your DLC TLKs
+# Editing your DLC TLKs for your Store
+
+I like to do this before I start on the coalesced files as then I already have these prepped for when I need them for the coalesced files.
 
 The Highest TLK in base game LE3 is 817979 the very high end is 134217731 so in between these numbers means you should be safe. 
- -  you may notice mine fall under that number, I was lucky I ended up using ones that the game doesn't use for whatever reason. So if you're not checking the vanilla TLK's yourself it is best to stick between or higher than the numbers above.
- - if you wish to look at the games TLK's to find whether one you want to use is used or not use the TLK editor in Lexplorer and locate BioGame_INT.tlk in the CookedPCConsole of LE3
+ -  there is no database for what mods use what, however a lot of mod pages have a section in the description or in the articles section that show what tlk, conditionals etc they use for that mod. If you wish to try and not conflict with mods you yourself play with. But also just a forewarning if people report a conflict between your mod and another.
 
 1. Drag and drop each TLK one by one over the me3 tweaks mod manager (batch conversion does not work) 
    - you need to do them all otherwise your mod won't run for these languages. DEU, ESN, FRA, INT, ITA, JPN, POL, RUS
    - you can use an online translator if you wish or just paste your English versions from INT into the others if you prefer not using an online translator
    - Or if you know someone willing to translate in one of the other languages that's great too
 
-2. Once done you will have 8 xml's alongside our 8 tlk's (see Figure 07)
+2. Once done you will have 8 xml's alongside our 8 tlk's (see Figure 06)
 
 ![](https://imgur.com/KPjthQ0.png)
 
-_[Figure 07](https://imgur.com/KPjthQ0.png)_
+_[Figure 06](https://imgur.com/KPjthQ0.png)_
 
 3. Open them all in NotePad ++ or program of your choice. Though I advise NotePad ++ as it helps find errors that may pop up
-4. Go to the one called DLC_MOD_YOURMODNAME_INT.xml this is the international one, though if not translating the others you are safe
-5. Under the String with the word Male add two new strings (see Figure 08)
-   - one you will use for the name of your outfit and the second for its description
+4. Go to the one called DLC_MOD_YOURMODNAME_INT.xml this is the international one
+5. Under the String with the word Male add two new strings (see Figure 07)
+   - one you will use for the name of your Store and the second for its description
    - do not edit any of the other string IDs
    - again anything in between 817979 and 134217731 should be safe, anything above will be safe too.
-   - some mod pages will list the TLK's they use so you won't clash (mine are at the top in my example spreadsheet and again I was very lucky mine didn't clash with vanilla TLK's)
+   - again some mod pages will list the TLK's they use so you won't clash
 >     <String id="TLK Number goes here">writing goes here</String>
 
-![](https://i.imgur.com/ZI70njQ.png)
+![](https://i.imgur.com/coQAjnl.png)
 
-_[Figure 08](https://i.imgur.com/ZI70njQ.png)_
+_[Figure 07](https://i.imgur.com/coQAjnl.png)_
 
 6. Copy the lines to each xml under Male in order for your mod to work in those languages.
    - again choose whether you translate them with an online translator or leave them in English
