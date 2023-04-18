@@ -1,4 +1,4 @@
-This tutorial shows you how to setup your own new store. Once you have it setup you can follow this tutorial: [Add your assets to the store in LE3](https://github.com/ME3Tweaks/LegendaryExplorer/wiki/Adding-your-assets-to-the-Store-in-LE3) to add your items to your new store. 
+This tutorial shows you how to setup your own new store. Once you have it setup you can follow this tutorial: [Add your assets to the store in LE3](https://github.com/ME3Tweaks/LegendaryExplorer/wiki/Adding-your-assets-to-the-Store-in-LE3) to add your items to your new store.
 
 First thank you to [KkJiro](https://www.nexusmods.com/masseffectlegendaryedition/users/10825753) and their EGM mod as I wasn't sure what to have as the StoreName in the script in order to make custom stores. 
 
@@ -196,8 +196,53 @@ If you already added your items to existing stores but want to change them to a 
 
 # Using the Same store across multiple mods
 
-Just make sure to have the Store package included. In my case it would be `SFXGUIData_Store_DLC_MOD_New_Store_Example.pcc` as well as the same sections we added above to the BioUI and BioEngine. This way people can install each mod independently and have the store working but also have them added to the same store if using multiple mods that use the same store.
+## When across your own mods
+
+What each mod requires;
+ - The Store package
+   - In my case it would be `SFXGUIData_Store_DLC_MOD_New_Store_Example.pcc`
+ - The TLK's for the Store Name and Store Description 
+   - do not change the TLK ID's
+ - Identical BioUI and BioEngine like we did above
+   - if you add images to your store items in the BioUI they only need to be added to the mod that uses them
+
+This way people can install each of your mods independently and have the store working but also have them added to the same store if using multiple mods that use the same store.
 
 And yes keeping the same package name is okay for your store package as this guarantees that the store doesn't duplicate. I am not sure if the store would duplicate if the package name would change but to be on safe side since these are for your custom store anyway I would keep the package name for your store package the same across the mods you want using the same store.
 
-So the only differences would be what items are in your store for each mod.
+So the only differences would be what items are in your store for each mod and the store images if you use them.
+
+## Adding to someone else's store
+
+So this is based on whether you have permission to add to a store someone else created.
+
+This is a bit different to the above as you don't need to add the full BioUI sections like above or BioEngine sections like we did in this tutorial instead you will follow the same method as shown in this part of this tutorial [Add your assets to the store in LE3](https://github.com/ME3Tweaks/LegendaryExplorer/wiki/Adding-your-assets-to-the-Store-in-LE3#editing-the-biouixml) so where in that tutorial you'd normally add `<Section name="sfxgamecontent.sfxguidata_store_human">` you'd instead have this bit identical to the new store.
+
+So for example you'd end up with something like this instead;
+
+>		<Section name="sfxgamecontentdlc_mod_new_store_example.sfxguidata_store_dlc_mod_new_store_example">
+			<Property name="storeitemarray">
+
+and then your items.
+
+For the store install option you'd make that option require the other mod in order to work by adding to your requireddlc section in your moddesc via moddesc ini editor the name of the DLC mod. The below will use my New Store Example mod as an example for the requirement.
+
+We do this by right clicking on your DLC mod name in me3tweaks mod manager and going to moddesc.ini editor as shown in Figure 09
+
+![](https://i.imgur.com/97oAThq.png)
+
+_[Figure 09](https://i.imgur.com/97oAThq.png)_
+
+If the store is your only option for your outfits we will add the requirement on the first page of the editor on the Metadata tab as shown in Figure 10
+
+![](https://i.imgur.com/KbOeCCw.png)
+
+_[Figure 10](https://i.imgur.com/KbOeCCw.png)_
+
+Where we add the name of the DLC_MOD to `requireddlc`
+
+If we instead have our store option as an AlternateDLC (Custom DLC) we go to that tab and add the DLC_MOD name to `DLCRequirements` as shown in Figure 11
+
+![](https://i.imgur.com/htpO2Je.png)
+
+_[Figure 11](https://i.imgur.com/htpO2Je.png)_
