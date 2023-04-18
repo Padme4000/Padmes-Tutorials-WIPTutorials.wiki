@@ -198,6 +198,6 @@ If you already added your items to existing stores but want to change them to a 
 
 Just make sure to have the Store package included. In my case it would be `SFXGUIData_Store_DLC_MOD_New_Store_Example.pcc` as well as the same sections we added above to the BioUI and BioEngine. This way people can install each mod independently and have the store working but also have them added to the same store if using multiple mods that use the same store.
 
-And yes keeping the same package name is okay for your store package as this guarantees that the store doesn't duplicate. 
+And yes keeping the same package name is okay for your store package as this guarantees that the store doesn't duplicate. I am not sure if the store would duplicate if the package name would change but to be on safe side since these are for your custom store anyway I would keep the package name for your store package the same across the mods you want using the same store.
 
 So the only differences would be what items are in your store for each mod.
