@@ -107,20 +107,20 @@ Open the folder it just created and let's start with the BioEngine.xml
 We want to add below 
 
 >			<Property name="seekfreepcpaths">
-				<Value type="2">..\..\BIOGame\DLC\DLC_Shared\CookedPCConsole</Value>
-				<Value type="2">..\..\BIOGame\DLC\DLC_MOD_YOURMODNAME\CookedPCConsole</Value>
-			</Property>
-		</Section>
+>				<Value type="2">..\..\BIOGame\DLC\DLC_Shared\CookedPCConsole</Value>
+>				<Value type="2">..\..\BIOGame\DLC\DLC_MOD_YOURMODNAME\CookedPCConsole</Value>
+>			</Property>
+>		</Section>
 
 This section:
 
 >		<Section name="sfxgame.sfxengine">
-			<Property name="dynamicloadmapping">
-				<Value type="3">(ObjectName="SFXGameContentDLC_MOD_YOURMODNAME.SFXGUIData_Store_DLC_MOD_YOURMODNAME",SeekFreePackageName="SFXGUIData_Store_DLC_MOD_YOURMODNAME")</Value>
-			</Property>
-			<Property name="sfxuniqueids" type="2">
-			</Property>
-		</Section>
+>			<Property name="dynamicloadmapping">
+>				<Value type="3">(ObjectName="SFXGameContentDLC_MOD_YOURMODNAME.SFXGUIData_Store_DLC_MOD_YOURMODNAME",SeekFreePackageName="SFXGUIData_Store_DLC_MOD_YOURMODNAME")</Value>
+>			</Property>
+>			<Property name="sfxuniqueids" type="2">
+>			</Property>
+>		</Section>
 
 Then change all instances of DLC_MOD_YOURMODNAME to what you named each section in the package.
 
@@ -146,9 +146,9 @@ _[Figure 08](https://i.imgur.com/coQAjnl.png)_
 2. Then add this section in between those. This section is for adding your store to the Normandy
 
 >		<Section name="sfxgamecontent.sfxgamechoiceguidata_storedata_normandy">
-			<Property name="storeitemarray" type="3">(ItemType=TYPE_NESTEDCATEGORY,ItemClassName="SFXGameContentDLC_MOD_YOURMODNAME.SFXGUIData_Store_DLC_MOD_YOURMODNAME",PlotUnlockConditionalID=0,ChoiceEntry=(srChoiceName=StoreNameTLKID,srChoiceDescription=StoreDescriptionTLKID),LargeImage="gui_codex_images.Codex.CDX_Alliance_512x256")</Property>
-			<Property name="storename" type="0">Normandy</Property>
-		</Section>
+>			<Property name="storeitemarray" type="3">(ItemType=TYPE_NESTEDCATEGORY,ItemClassName="SFXGameContentDLC_MOD_YOURMODNAME.SFXGUIData_Store_DLC_MOD_YOURMODNAME",PlotUnlockConditionalID=0,ChoiceEntry=(srChoiceName=StoreNameTLKID,srChoiceDescription=StoreDescriptionTLKID),LargeImage="gui_codex_images.Codex.CDX_Alliance_512x256")</Property>
+>			<Property name="storename" type="0">Normandy</Property>
+>		</Section>
 
 3. like before change the `DLC_MOD_YOURMODNAME` to yours.
  - `SFXGameContentDLC_MOD_YOURMODNAME` is the name you gave your folder in the store package
@@ -161,23 +161,23 @@ _[Figure 08](https://i.imgur.com/coQAjnl.png)_
 6. Now add this new section after the above
 
 >
-		<Section name="sfxgamecontentdlc_mod_new_store_example.sfxguidata_store_dlc_mod_yourmodname">
-			<Property name="defaultimage" type="0">gui_codex_images.Store.STO_Store_512x256</Property>
-			<Property name="discountpercent" type="0">0.1f</Property>
-			<Property name="discountunlockid" type="0">0</Property>
-			<Property name="discoveryid" type="0">0</Property>
-			<Property name="m_sratext" type="3">567685</Property>
-			<Property name="m_srbtext" type="3">567686</Property>
-			<Property name="m_srsubtitle" type="0">0</Property>
-			<Property name="m_srtitle" type="3">StoreNameTLKID</Property>
-			<Property name="sroutofstock" type="0">569508</Property>
-			<Property name="srstoredescription" type="3">StoreDescriptionTLKID</Property>
-			<Property name="storeitemarray">
-				<Value type="3">(ItemType=TYPE_QUEST,ArmorID=,BaseCost=0,PlotUnlockConditionalID=,PlotPurchaseID[0]=,ChoiceEntry=(srChoiceName=,srChoiceDescription=),LargeImage="gui_codex_images.Codex.CDX_Alliance_512x256",SmallImage="GUI_Icons.Notifications.NT_Store_256x1286")</Value>
-				<Value type="3">(ItemType=TYPE_QUEST,ArmorID=,BaseCost=0,PlotUnlockConditionalID=,PlotPurchaseID[0]=,ChoiceEntry=(srChoiceName=,srChoiceDescription=),LargeImage="gui_codex_images.Codex.CDX_Alliance_512x256",SmallImage="GUI_Icons.Notifications.NT_Store_256x1286")</Value>
-			</Property>
-			<Property name="storename" type="0">Example</Property>
-		</Section>
+>		<Section name="sfxgamecontentdlc_mod_new_store_example.sfxguidata_store_dlc_mod_yourmodname">
+>			<Property name="defaultimage" type="0">gui_codex_images.Store.STO_Store_512x256</Property>
+>			<Property name="discountpercent" type="0">0.1f</Property>
+>			<Property name="discountunlockid" type="0">0</Property>
+>			<Property name="discoveryid" type="0">0</Property>
+>			<Property name="m_sratext" type="3">567685</Property>
+>			<Property name="m_srbtext" type="3">567686</Property>
+>			<Property name="m_srsubtitle" type="0">0</Property>
+>			<Property name="m_srtitle" type="3">StoreNameTLKID</Property>
+>			<Property name="sroutofstock" type="0">569508</Property>
+>			<Property name="srstoredescription" type="3">StoreDescriptionTLKID</Property>
+>			<Property name="storeitemarray">
+>				<Value type="3">(ItemType=TYPE_QUEST,ArmorID=,BaseCost=0,PlotUnlockConditionalID=,PlotPurchaseID[0]=,ChoiceEntry=(srChoiceName=,srChoiceDescription=),LargeImage="gui_codex_images.Codex.CDX_Alliance_512x256",SmallImage="GUI_Icons.Notifications.NT_Store_256x1286")</Value>
+>				<Value type="3">(ItemType=TYPE_QUEST,ArmorID=,BaseCost=0,PlotUnlockConditionalID=,PlotPurchaseID[0]=,ChoiceEntry=(srChoiceName=,srChoiceDescription=),LargeImage="gui_codex_images.Codex.CDX_Alliance_512x256",SmallImage="GUI_Icons.Notifications.NT_Store_256x1286")</Value>
+>			</Property>
+>			<Property name="storename" type="0">Example</Property>
+>		</Section>
 
 7. `<Section name="sfxgamecontentdlc_mod_new_store_example.sfxguidata_store_dlc_mod_yourmodname">` this bit after the Section name= must be all in lower case.
  - `sfxgamecontentdlc_mod_new_store_example` is the name you gave your folder in the store package
@@ -188,7 +188,7 @@ _[Figure 08](https://i.imgur.com/coQAjnl.png)_
 9. In this tutorial we won't be editing 
 
 >				<Value type="3">(ItemType=TYPE_QUEST,ArmorID=,BaseCost=0,PlotUnlockConditionalID=,PlotPurchaseID[0]=,ChoiceEntry=(srChoiceName=,srChoiceDescription=),LargeImage="gui_codex_images.Codex.CDX_Alliance_512x256",SmallImage="GUI_Icons.Notifications.NT_Store_256x1286")</Value>
-				<Value type="3">(ItemType=TYPE_QUEST,ArmorID=,BaseCost=0,PlotUnlockConditionalID=,PlotPurchaseID[0]=,ChoiceEntry=(srChoiceName=,srChoiceDescription=),LargeImage="gui_codex_images.Codex.CDX_Alliance_512x256",SmallImage="GUI_Icons.Notifications.NT_Store_256x1286")</Value>
+>				<Value type="3">(ItemType=TYPE_QUEST,ArmorID=,BaseCost=0,PlotUnlockConditionalID=,PlotPurchaseID[0]=,ChoiceEntry=(srChoiceName=,srChoiceDescription=),LargeImage="gui_codex_images.Codex.CDX_Alliance_512x256",SmallImage="GUI_Icons.Notifications.NT_Store_256x1286")</Value>
 
 To set this part up along with the `BioGame.xml` please follow this tutorial: [Add your assets to the store in LE3](https://github.com/ME3Tweaks/LegendaryExplorer/wiki/Adding-your-assets-to-the-Store-in-LE3) to add your items to your new store. You can skip over the parts that are covered here.
 
@@ -221,7 +221,7 @@ This is a bit different to the above as you don't need to add the full BioUI sec
 So for example you'd end up with something like this instead;
 
 >		<Section name="sfxgamecontentdlc_mod_new_store_example.sfxguidata_store_dlc_mod_new_store_example">
-			<Property name="storeitemarray">
+>			<Property name="storeitemarray">
 
 and then your items.
 
@@ -246,3 +246,5 @@ If we instead have our store option as an AlternateDLC (Custom DLC) we go to tha
 ![](https://i.imgur.com/htpO2Je.png)
 
 _[Figure 11](https://i.imgur.com/htpO2Je.png)_
+
+Now when a user installs your mod they require the mod that adds the store to the game so your items will show up in the that store.
