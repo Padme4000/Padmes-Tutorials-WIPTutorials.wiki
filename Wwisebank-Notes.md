@@ -1,0 +1,1 @@
+This page is to put together extra notes for making soundbanks with wwise
