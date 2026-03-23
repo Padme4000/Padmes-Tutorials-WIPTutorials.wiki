@@ -2,12 +2,6 @@ Some of these tutorials are a work in progress for Mass Effect tutorials you can
 
 
 ***
-
-
-# Creating New LODs Tutorial
-
-- [How to speed up creating your LODs for Mesh mods with blender](https://github.com/Padme4000/Padmes-snippets/wiki/How-to-speed-up-creating-your-LODs-for-Mesh-mods-with-Blender)
-
 # Tutorials for Mass Effect OT/LE
  
 - **[INTERMEDIATE]** [Mounts, Patching, Moddesc oh my](https://github.com/Padme4000/Padmes-snippets/wiki/How-Mounts-and-Patching-for-Other-Mods-Works)
