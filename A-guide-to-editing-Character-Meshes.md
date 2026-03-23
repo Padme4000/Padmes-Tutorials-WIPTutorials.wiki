@@ -14,7 +14,7 @@ As sometimes the pcc's we use for these characters are shared between multiple c
 
 So I suggest a read of this tutorial as it gives a good idea of how patching works in Mass Effect modding, as well as some tips on creating [Installation Groups](https://github.com/ME3Tweaks/LegendaryExplorer/wiki/Mounts,-Patching-and-Moddesc-oh-my#editing-moddesc-to-add-install-options-for-patch-files) for your mods. The example is for patches but groups can be used when making multiple outfits for one PCC so users can then choose what they want but not accidentally install two of the same option.
 
-However don't be discouraged as modding and seeing your mod in action is a great feeling. This is just to give you a heads up on Mounts, Patching and ModDesc for creating groups.
+However don't be discouraged as modding and seeing your mod in action is a great feeling. This is just to give you a heads up on Mounts, Patching and ModDesc for creating groups so you don't feel overwhelmed later if it comes up.
 
 I also highly suggest to check any patches for the games for files that have been fixed so your mod can include those fixes instead of overriding them. Due to your mod mounting higher than the Patches.
 
@@ -36,7 +36,7 @@ GIMP (or your preferred photo editing software but for this tutorial I will be s
 # Getting Started
 
 From this point onwards I will assume you have your meshes ready for import if not follow these tutorials;
- - [How to get your meshes setup for import into a PCC](https://github.com/ME3Tweaks/LegendaryExplorer/wiki/How-to-get-your-meshes-setup-for-import-into-a-PCC) 
+ - [Guide to exporting and importing meshes (2026)](https://github.com/ME3Tweaks/LegendaryExplorer/wiki/Guide-to-exporting-and-importing-meshes-%282026%29)
  - [A guide for Multiple Material Meshes](https://github.com/ME3Tweaks/LegendaryExplorer/wiki/A-guide-for-Multiple-Material-Meshes)
 
 ## Streaming Levels HUD
@@ -89,7 +89,9 @@ When not using unique assets this does make it a bit harder to locate their pack
 
 ### **LE3 Character File Names** 
 
-Table below is for LE3. 
+First you will want [LE3 Community Patch](https://www.nexusmods.com/masseffectlegendaryedition/mods/13) and from that same page the Information For Modders file. This will help you find which files you need to edit for NPCs and which are covered by the patch.
+
+Table below is for LE3 Squadmates. 
 
 | Character  | Package  | Assets      |
 | ---------- | -------- | ----------- |
@@ -127,6 +129,32 @@ Please be aware some characters use outfits with generic names rather than part 
 | Kasumi     | Thief     | KSM/Kasumi  |
 | Zaeed      | Veteran   | Zad/Zaeed   |
 | Miranda    | Vixen     | Mir/Miranda |
+
+### **LE1 Character File Names** 
+
+LE1 is now much easier thanks to [rondeeno](https://www.nexusmods.com/masseffectlegendaryedition/users/41770405) and the [LE1 Community Patch](https://www.nexusmods.com/masseffectlegendaryedition/mods/23) as most NPCs and Squadmates now have their own package files thanks to the framework that was added.
+
+You will need to download the community patch in order to get some or all of the character files you need to edit.
+
+Squadmates will have an extra package alongside the BioNPC files, their Hench_C file. Characters like Jenkins due to being a squadmate for a short period also has a Hench_C file. If you don't find a Hench_C file in the patch itself you will want to grab that from the game files.
+
+Squadmate example:
+
+Kaidan
+ - BIOG_HumanMale_Hench_C
+ - BIONPC_Kaidan
+ - BIONPC_Kaidan_Normandy
+ - BIONPC_Kaidan_Romance
+
+NPC Example:
+
+Anderson
+ - BIONPC_Anderson
+ - BIONPC_Anderson_Casual
+
+If making new outfits for Squadmates, I suggest [Appearance Modification Menu LE1](https://www.nexusmods.com/masseffectlegendaryedition/mods/2513) as an alternative method as that means your outfits will be more easily compatible with mods giving them new hair, heads and such. 
+
+Unless making a overhaul in which case you may want to patch for mods changing their appearance. For example [Becka's Normandy NPC Tweaks (LE1)](https://www.nexusmods.com/masseffectlegendaryedition/mods/2978) has a patch for my [Kaidanhaul and Jokerhaul (LE1)](https://www.nexusmods.com/masseffectlegendaryedition/mods/1471)
 
 ## Using Asset Database
 
@@ -210,7 +238,7 @@ or dragging our PCC onto the right side of the Package Editor Window (see Image 
 ![](https://i.imgur.com/rIQ1aTb.png)
 <br>[Image 16](https://i.imgur.com/rIQ1aTb.png)
 
-Going back to our [LE2 Character File Names List](https://github.com/Padme4000/Padmes-snippets/wiki/A-guide-to-editing-Character-Meshes#le2-character-file-names)/[LE3 Character File Names List](https://github.com/Padme4000/Padmes-snippets/wiki/A-guide-to-editing-Character-Meshes#le3-character-file-names) we can compare to the file. Such as to make those lists I compared the files.
+Going back to our [LE2 Character File Names List](https://github.com/ME3Tweaks/LegendaryExplorer/wiki/A-guide-to-editing-Character-Meshes#le2-character-file-names)/[LE3 Character File Names List](https://github.com/ME3Tweaks/LegendaryExplorer/wiki/A-guide-to-editing-Character-Meshes#le3-character-file-names) we can compare to the file. Such as to make those lists I compared the files.
 
 In this instance because I am editing Garrus I want to go to BIOG_TUR as TUR is short for Turian and then BIOG_TUR_HED_PROMorph as this is where his head is located. Then open it up and then open up PROGarrus and click on TUR_HED_PROGarrus_Damage_MDL(SKeletalMesh) as this is the head mesh for Garrus as its post recruitment scene so he already has a scarred face. If we click on the Mesh tab we will see the mesh like he did in Asset Database (see Image 17)
 
@@ -372,7 +400,8 @@ Now we want to import our edited/new mesh. So to open Mesh Explorer from within 
 
 Now for importing the mesh over the mesh we are editing, right click on the mesh and click Replace from single LOD from UDK (see image 41)
  - Don't worry if textures look messed up, once we import the mesh they should look correct
- - always use Replace single LOD from UDK for LE2, and in 3 use it if the meshes get issues.
+ - you can use with Replace Mesh from UDK (as of 07. Nov .2025 I advise best to use this instead) 
+ - or Replace single LOD from UDK. If you run into issues see Melting Face Bug section below.
 
 ![](https://i.imgur.com/7fVQZxo.png)
 <br>[Image 41](https://i.imgur.com/7fVQZxo.png)
@@ -381,26 +410,18 @@ Now if I was to load the game to this scene, the mesh due to having a unique nam
 
 ### Melting Face Bug
 
-This bug in LE2 happens to multiple characters including non squadmates, so if you ever run into it and you will know if you do. This is why I advise to test your mesh edits in both cutscenes and when first entering a place, or when they are idle. Such as Miranda at her desk or Garrus doing his calibrating.
+This bug in all 3 games and happens to multiple characters including non squadmates, so if you ever run into it and you will know if you do. This is why I advise to test your mesh edits in both cutscenes and when first entering a place, or when they are idle. Such as Miranda at her desk or Garrus doing his calibrating.
 
 For characters such as Jack, Garrus, Grunt, Miranda, and some others part of their face mesh will look like its stretching or melting. Some more were discovered as initially we believed it was just Garrus and Miranda, then someone experienced it with Grunt and then with Jack. So I am sure others will run into it as well, this is why its good to be aware of this bug if you plan to make character mods that edit their meshes.
 
 ![](https://i.imgur.com/jk3zzea.png)
 [Melting Face Bug Image Link ](https://i.imgur.com/jk3zzea.png)
 
-If you run into this bug, thankfully there is an easy fix. May take some time depending on amount of Packages you needed to edit, but if you already fixed this as I am telling you, then you should be fine. As I am bringing this up before you even import your head mesh.
+If you run into this bug, thankfully there is an easy fix. May take some time depending on amount of Packages you need to edit.
 
-The fix is Export the Body Mesh as Export Mesh as UDK.
+The fix for LE2 is explained nicely [here](https://www.nexusmods.com/masseffectlegendaryedition/articles/178) by beccatoria
 
-Then we import the same body mesh with Replace single LOD from UDK and then import our head mesh the same way. This will fix the melting bug. 
-
-So recap;
-
-1. Export Body Mesh as Export Mesh as UDK
-2. Import Body Mesh as Replace single LOD from UDK
-3. Import Head Mesh as Replace single LOD from UDK
-
-Now you should not have the melting face bug.
+For Le1 you want to add the m_nMinAutoLODLevel property in the BioPawnChallengeScaledType and set it to 0 if it isn't already.
 
 If you were planning on just editing the head mesh you are now finished, and if you haven't already please read [Mounts, Patching, Moddesc oh my](https://github.com/ME3Tweaks/LegendaryExplorer/wiki/Mounts,-Patching-and-Moddesc-oh-my) that I link again now, but also linked at the beginning of the tutorial.
 
