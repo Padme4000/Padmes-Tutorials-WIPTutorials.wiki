@@ -1,11 +1,13 @@
 # Introduction
 
-So you will some repeated information from my other tutorials but a little bit more information too. So you don't have to sieve through the other tutorials. The tutorials I will be repeating information from are;
+So this tutorial will assume you already know how to set up your DLC and have a general idea of where everything is in Legendary Explorer
 
-How to get your meshes setup for import into a PCC found [here](https://github.com/ME3Tweaks/LegendaryExplorer/wiki/How-to-get-your-meshes-setup-for-import-into-a-PCC#setting-up-the-mesh-uvsmaterials-in-blender)
-Adding your outfit armour for Shepard as a new asset found [here](https://github.com/ME3Tweaks/LegendaryExplorer/wiki/Adding-your-outfit-armour-for-Shepard-as-a-new-asset)
-
-So this tutorial will assume you already know how to set up your DLC and have a general idea of where everything is in Lexplorer
+What we'll be using;
+ - Blender
+ - Legendary Explorer
+   - Mesh explorer
+   - Package Editor
+ - Trilogy Save Editor
 
 # Blender
 
@@ -33,6 +35,10 @@ _Figure 02_
 ![](https://i.imgur.com/vfriPpL.png)
 
 _Figure 03_
+
+This blender addon though paid ($5) is one I highly suggest if you have a mesh with many UVs, as it makes merging them much easier. [UV-Outfit - Merge](https://blendermarket.com/products/uv-merge)
+
+If using PSK then still use the below method, **however** if using the latest method [Guide to exporting and importing meshes (2026)](https://github.com/ME3Tweaks/LegendaryExplorer/wiki/Guide-to-exporting-and-importing-meshes-%282026%29) you do not need to do the below as the gltf import will already set up the correct amount of material slots.
 
 # Package Editor
 
