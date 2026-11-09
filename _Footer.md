@@ -3,6 +3,8 @@ Some of these tutorials are a work in progress for Mass Effect tutorials you can
 
 ***
 # Tutorials for Mass Effect OT/LE
+
+- **[Beginner]** [Creating your DLC Mod](https://github.com/Padme4000/Padmes-Tutorials-WIPTutorials/wiki/Creating-your-DLC-Mod)
  
 - **[INTERMEDIATE]** [Mounts, Patching, Moddesc oh my](https://github.com/Padme4000/Padmes-snippets/wiki/How-Mounts-and-Patching-for-Other-Mods-Works)
 - **[INTERMEDIATE]** [Adding your Assets to the Store in LE3](https://github.com/Padme4000/Padmes-snippets/wiki/Adding-your-assets-to-the-Store-in-LE3)
