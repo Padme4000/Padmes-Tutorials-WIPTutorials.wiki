@@ -6,7 +6,7 @@ Some of these tutorials are a work in progress for Mass Effect tutorials you can
  
 - **[INTERMEDIATE]** [Mounts, Patching, Moddesc oh my](https://github.com/Padme4000/Padmes-snippets/wiki/How-Mounts-and-Patching-for-Other-Mods-Works)
 - **[INTERMEDIATE]** [Adding your Assets to the Store in LE3](https://github.com/Padme4000/Padmes-snippets/wiki/Adding-your-assets-to-the-Store-in-LE3)
-- **[INTERMEDIATE]** [Editing the Sounds of Music - Ambient, Music, etc](https://github.com/Padme4000/Padmes-snippets/wiki/Editing-the-Sounds-of-Music) **Still a WIP ** but can be used already to get a good idea, just not the mod it mentions yet.
+- **[INTERMEDIATE]** [Editing the Sounds of Music - Ambient, Music, etc](https://github.com/Padme4000/Padmes-snippets/wiki/Editing-the-Sounds-of-Music) **Still a WIP ** but can be used already to get a good idea, just not the mod it mentions.
 
 ## Coalesced Editing
 
