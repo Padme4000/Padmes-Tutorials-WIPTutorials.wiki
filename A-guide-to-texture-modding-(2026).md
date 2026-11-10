@@ -15,4 +15,13 @@ So this guide will:
 - The MEM mods you wish to convert if you are converting
 - Textures ready if you are creating a m3to from scratch
 
+## Converting an MEM to M3TO
+
+First you need to activate developer mode in ME3Tweaks Mod Manager by going to Actions > Settings > Clicking Developer Mode.
+
+<img width="350" alt="2026-11-10_16h22_26" src="https://github.com/user-attachments/assets/be623cc9-1a47-4ceb-92ac-776d9390038b" />
+
+<img width="600" alt="2026-11-10_16h21_16" src="https://github.com/user-attachments/assets/fbff424c-c157-4339-b972-33bdb09e4990" />
+
+
 
