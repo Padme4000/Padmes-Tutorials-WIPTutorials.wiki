@@ -35,21 +35,21 @@ To use the converter go to Beta > Convert .mem to M3 Texture Override
 
 Now pick the mem mod you want to convert, in my example I am converting my LE2 Black Jeans Dress. Then click Convert.
 
-<img width="609" height="555" alt="2026-11-16_17h24_47" src="https://github.com/user-attachments/assets/7b44b6aa-3747-4eba-aa42-9f53ef672601" />
+<img width="450" alt="2026-11-16_17h24_47" src="https://github.com/user-attachments/assets/7b44b6aa-3747-4eba-aa42-9f53ef672601" />
 
 Now select your DLC mod. If only converting one mod it will be the one DLC mod you created. If you plan to convert multiple for the first one you can target the DLC mod you plan to install. After target the alt DLC mod. Then press Select.
 
-<img width="609" height="555" alt="2026-11-16_17h27_31" src="https://github.com/user-attachments/assets/c340e622-f9db-4202-b1ab-9b1f4d83d4e3" />
+<img width="450" alt="2026-11-16_17h27_31" src="https://github.com/user-attachments/assets/c340e622-f9db-4202-b1ab-9b1f4d83d4e3" />
 
 This then pops up.
 
-<img width="621" height="315" alt="2026-11-16_17h29_09" src="https://github.com/user-attachments/assets/813f4d81-b537-446b-bdd3-aca6daffc6c4" />
+<img width="450" alt="2026-11-16_17h29_09" src="https://github.com/user-attachments/assets/813f4d81-b537-446b-bdd3-aca6daffc6c4" />
 
 So if your mod does target a DLC mod, you want to do what this popup suggests. If not you can press Restore.
 
 If you have the texture already installed you can press Skip Install otherwise click Install Textures.
 
-<img width="619" height="255" alt="2026-11-16_17h30_43" src="https://github.com/user-attachments/assets/967a4f09-1207-4603-828f-8496d7f8fc34" />
+<img width="450" alt="2026-11-16_17h30_43" src="https://github.com/user-attachments/assets/967a4f09-1207-4603-828f-8496d7f8fc34" />
 
 Then wait for the conversion to finish.
 
