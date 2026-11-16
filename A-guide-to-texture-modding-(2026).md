@@ -17,11 +17,16 @@ So this guide will:
 
 ## Converting an MEM to M3TO
 
-First you need to activate developer mode in ME3Tweaks Mod Manager by going to Actions > Settings > Clicking Developer Mode.
+Currently if you want to convert multiple mems to m3to you want two dlc mods setup. One that will be the mod you're using to install to the game and/or release. The second for using the converter, as currently it overrides any m3to's in the dlc folder.
+
+To use the converter you need to activate developer mode in ME3Tweaks Mod Manager by going to Actions > Settings > Clicking Developer Mode.
 
 <img width="350" alt="2026-11-10_16h22_26" src="https://github.com/user-attachments/assets/be623cc9-1a47-4ceb-92ac-776d9390038b" />
 
 <img width="600" alt="2026-11-10_16h21_16" src="https://github.com/user-attachments/assets/fbff424c-c157-4339-b972-33bdb09e4990" />
 
+To use the converter go to Beta > Convert .mem to M3 Texture Override
+
+<img width="424" height="114" alt="2026-11-16_17h12_56" src="https://github.com/user-attachments/assets/b5979eb7-c702-4fc6-be21-94c9cce471e2" />
 
 
