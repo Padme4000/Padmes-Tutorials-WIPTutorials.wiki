@@ -10,7 +10,7 @@ So this guide will:
 ## What you need
 
 - ME3Tweaks Mod Manager
-- a DLC mod
+- a DLC mod for the game you're making the M3TO textures for
   - you can learn how to set one up [here](https://github.com/Padme4000/Padmes-Tutorials-WIPTutorials/wiki/Creating-your-DLC-Mod)
 - The MEM mods you wish to convert if you are converting
 - Textures ready if you are creating a m3to from scratch
