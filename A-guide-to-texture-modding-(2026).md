@@ -25,6 +25,10 @@ To use the converter you need to activate developer mode in ME3Tweaks Mod Manage
 
 <img width="600" alt="2026-11-10_16h21_16" src="https://github.com/user-attachments/assets/fbff424c-c157-4339-b972-33bdb09e4990" />
 
+Now you want to import the MEM mods you want to convert into the ME3Tweaks Mod Manager. Drag and drop the mem mod over the manager and when it gets a pop up click Import.
+
+<img width="386" height="235" alt="2026-11-16_17h15_23" src="https://github.com/user-attachments/assets/e67db552-c677-431a-961b-bc38d4e3c6d2" />
+
 To use the converter go to Beta > Convert .mem to M3 Texture Override
 
 <img width="424" height="114" alt="2026-11-16_17h12_56" src="https://github.com/user-attachments/assets/b5979eb7-c702-4fc6-be21-94c9cce471e2" />
