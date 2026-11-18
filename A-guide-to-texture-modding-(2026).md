@@ -63,7 +63,7 @@ For this we want to make our package where your textures will be stored. In Me3T
 
 <img width="450" alt="2026-11-18_16h26_38" src="https://github.com/user-attachments/assets/6818c273-8d61-4904-b4d6-19a2f37f9cf6" />
 
-Next you want to go to Core Editors in Legendary explorer once it loads and then Package Editor.
+Next you want to go to the Core Editors tab in Legendary explorer once it loads and then Package Editor.
 
 <img width="450" alt="2026-11-18_16h29_37" src="https://github.com/user-attachments/assets/1cec2703-7681-470c-aaf6-373e9130e9fa" />
 
@@ -74,3 +74,36 @@ Once that opens go to File > Create new > New empty package or alternatively pre
 Choose the game you're making the texture override for, in this example Legendary edition 2.
 
 <img width="450" alt="2026-11-18_16h40_41" src="https://github.com/user-attachments/assets/ff5a677b-383b-4823-9f56-65d85db56565" />
+
+Direct the explorer to your DLC mods CookedPCConsole folder, name your new package TO_DLC_MOD_MODNAME for example mine is TO_DLC_MOD_Jeans_Dresses.
+
+Now you will have a blank package file.
+
+So in order to override a texture in the game we need to recreate the path to the texture like it is in vanilla packages. We can find this out via a package that holds the texture. This guide assumes you've already got your textures ready so know what the vanilla name is.
+
+If you haven't yet extracted a texture, you can check [out this guide](https://github.com/ME3Tweaks/LegendaryExplorer/wiki/Extracting-Meshes-Textures). If you want to refresh your memory on how to setup Asset Database or how to use it, please check out that guide as well.
+
+Now like in that guide we do need to use Asset Database to find a package that has the texture we want to override, so we can copy the path it uses.
+
+Go back to Legendary Explorer (don't close your package), and go to Utilities tab > Asset Database
+
+<img width="450" alt="2026-11-18_17h22_28" src="https://github.com/user-attachments/assets/6b4939bf-5018-4076-a944-6af63c69d114" />
+
+Switch to the textures tab and type in the search bar the name of the texture. For example for me it is HMF_ARM_CTHk_ I will be replacing the Diffuse, Norm and Specular but I don't need those names to search for the texture. Just the first part.
+
+Select the texture in the left panel
+- Optionally click Toggle Texture Rendering if you want to double check it is correct texture
+
+<img width="600" alt="2026-11-18_17h30_26" src="https://github.com/user-attachments/assets/66d16a63-9910-4721-9d43-5cb941f5733f" />
+
+Now right click one of the packages in the right panel and open usage.
+
+<img width="319" alt="2026-11-18_17h32_17" src="https://github.com/user-attachments/assets/6c0795b2-2456-4d69-9c2e-08d9bcad479e" />
+
+By choosing open usage it should auto go to the correct texture in the folder(s) it is nested in. As seen in the below image. So you want both your package and the one we just opened side by side. Drag the very first folder in this case CTHk over to the uppermost thing in your new package TO_DLC_MOD_MODNAME and with the pop up select Add only
+
+<img width="1200" alt="2026-11-18_17h33_18" src="https://github.com/user-attachments/assets/2604b11b-e1ba-4493-a568-31917bdb0a93" />
+
+Repeat for other nested folder(s) if there is more than one to get to the texture you are editing. In this case there is only CTHk, one you have all your folders you copy over the textures you are editing. If you are only editing the Diff then you only copy that over.
+
+<img width="1200" alt="2026-11-18_17h35_47" src="https://github.com/user-attachments/assets/4714eacf-9c7a-47a1-af5e-c5963dc55103" />
