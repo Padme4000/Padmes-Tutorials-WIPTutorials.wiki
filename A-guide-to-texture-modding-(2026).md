@@ -138,7 +138,7 @@ Repeat for each texture in your package.
 
 ### Setting up the m3to json for Manual
 
-Create a new text file, and rename it `TextureOverride-DLC_MOD_MODNAME.m3to` for example mine is `TextureOverride-DLC_MOD_Jeans_Dresses.m3to`
+Create a new text file, and rename it `TextureOverride-NAME.m3to` for example mine is `TextureOverride-DLC_MOD_Jeans_Dresses.m3to` though it doesn't have to be named after the DLC_MOD. It can be whatever you want, I just name it after that as it is just easier to do.
 
 Open it in the program you want to use. 
 
