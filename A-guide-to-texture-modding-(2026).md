@@ -122,6 +122,20 @@ You might get a popup like this, it is ok to close this. It is just telling you 
 
 Repeat if you have more than one texture to replace until you have replaced them all.
 
+Now you want to make sure each texture is setup as a ForcedExport. Go to the metadata tab
+
+<img width="1346" alt="2026-11-18_20h08_46" src="https://github.com/user-attachments/assets/c5332cda-7288-43cf-970d-31f25db7e2b6" />
+
+Click on the area for `0x28 ExportFlags` and click on the box next to `ForcedExport`
+
+<img width="452" height="150" alt="2026-11-18_20h09_46" src="https://github.com/user-attachments/assets/b77b06f2-efd8-4624-bcde-2c933252a1f6" />
+
+Then click on `Save all changes`
+
+<img width="480" height="168" alt="2026-11-18_20h09_56" src="https://github.com/user-attachments/assets/1f34d6d0-3ea7-443e-a36f-566241d3d784" />
+
+Repeat for each texture in your package.
+
 ### Setting up the m3to json for Manual
 
 Create a new text file, and rename it `TextureOverride-DLC_MOD_MODNAME.m3to` for example mine is `TextureOverride-DLC_MOD_Jeans_Dresses.m3to`
