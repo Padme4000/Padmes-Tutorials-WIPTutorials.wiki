@@ -61,10 +61,16 @@ If you are making more than one conversion copy the created files into your othe
 
 For this we want to make our package where your textures will be stored. In Me3TweaksModManager go to Tools > Legendary Explorer (Stable)
 
-<img width="669" height="595" alt="2026-11-18_16h26_38" src="https://github.com/user-attachments/assets/6818c273-8d61-4904-b4d6-19a2f37f9cf6" />
+<img width="450" alt="2026-11-18_16h26_38" src="https://github.com/user-attachments/assets/6818c273-8d61-4904-b4d6-19a2f37f9cf6" />
 
 Next you want to go to Core Editors in Legendary explorer once it loads and then Package Editor.
 
-<img width="978" height="829" alt="2026-11-18_16h29_37" src="https://github.com/user-attachments/assets/1cec2703-7681-470c-aaf6-373e9130e9fa" />
+<img width="450" alt="2026-11-18_16h29_37" src="https://github.com/user-attachments/assets/1cec2703-7681-470c-aaf6-373e9130e9fa" />
 
+Once that opens go to File > Create new > New empty package or alternatively press Ctrl + N
 
+<img width="450" alt="2026-11-18_16h39_25" src="https://github.com/user-attachments/assets/ff21c0a0-58c7-4e3a-82a0-84276d31a85e" />
+
+Choose the game you're making the texture override for, in this example Legendary edition 2.
+
+<img width="450" alt="2026-11-18_16h40_41" src="https://github.com/user-attachments/assets/ff5a677b-383b-4823-9f56-65d85db56565" />
