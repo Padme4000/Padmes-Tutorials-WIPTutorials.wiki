@@ -1,6 +1,6 @@
 # Introduction
 
-Originally we would use the .mem format. However some may not know this but there is a new format for texture modding, and while the mem format still exists the new format has the benefit of not needing to vanilla your game every time you want to install another DLC mod with ME3Tweaks Mod Manager. That format is called [texture override or alternatively m3to](https://github.com/ME3Tweaks/ME3TweaksModManager/blob/staticfiles/documentation/texture_overrides.md). The link takes you to the texture override documentation.
+Originally we would use the `.mem` format. However some may not know this but there is a new format for texture modding, and while the mem format still exists the new format has the benefit of not needing to vanilla your game every time you want to install another DLC mod with ME3Tweaks Mod Manager. That format is called [texture override or alternatively m3to](https://github.com/ME3Tweaks/ME3TweaksModManager/blob/staticfiles/documentation/texture_overrides.md). The link takes you to the texture override documentation.
 
 So this guide will:
 - explain how to convert your MEM mods to the m3to format. 
@@ -17,11 +17,7 @@ So this guide will:
 
 ## Converting an MEM to M3TO
 
-Currently if you want to convert multiple mems to m3to you want two dlc mods setup. One that will be the mod you're using to install to the game and/or release. The second for using the converter, as currently it overrides any m3to's in the dlc folder.
-
-However if you're only converting one mod to m3to you are fine with one dlc mod.
-
-To use the converter you need to activate developer mode in ME3Tweaks Mod Manager by going to Actions > Settings > Clicking Developer Mode.
+To use the converter you need to activate developer mode in ME3Tweaks Mod Manager by going to `Actions > Settings > Clicking Developer Mode.`
 
 <img width="350" alt="2026-11-10_16h22_26" src="https://github.com/user-attachments/assets/be623cc9-1a47-4ceb-92ac-776d9390038b" />
 
@@ -29,11 +25,11 @@ To use the converter you need to activate developer mode in ME3Tweaks Mod Manage
 
 Now you want to import the MEM mods you want to convert into the ME3Tweaks Mod Manager. Drag and drop the mem mod over the manager and when it gets a pop up click Import.
 
-<img width="386" height="235" alt="2026-11-16_17h15_23" src="https://github.com/user-attachments/assets/e67db552-c677-431a-961b-bc38d4e3c6d2" />
+<img width="386" alt="2026-11-16_17h15_23" src="https://github.com/user-attachments/assets/e67db552-c677-431a-961b-bc38d4e3c6d2" />
 
 To use the converter go to Beta > Convert .mem to M3 Texture Override
 
-<img width="424" height="114" alt="2026-11-16_17h12_56" src="https://github.com/user-attachments/assets/b5979eb7-c702-4fc6-be21-94c9cce471e2" />
+<img width="424" alt="2026-11-16_17h12_56" src="https://github.com/user-attachments/assets/b5979eb7-c702-4fc6-be21-94c9cce471e2" />
 
 Now pick the mem mod you want to convert, in my example I am converting my LE2 Black Jeans Dress. Then click Convert.
 
@@ -59,15 +55,15 @@ If you are making more than one conversion copy the created files into your othe
 
 ## Creating a M3TO from Scratch
 
-For this we want to make our package where your textures will be stored. In Me3TweaksModManager go to Tools > Legendary Explorer (Stable)
+For this we want to make our package where your textures will be stored. In Me3TweaksModManager go to `Tools > Legendary Explorer (Stable)`
 
 <img width="450" alt="2026-11-18_16h26_38" src="https://github.com/user-attachments/assets/6818c273-8d61-4904-b4d6-19a2f37f9cf6" />
 
-Next you want to go to the Core Editors tab in Legendary explorer once it loads and then Package Editor.
+Next you want to go to the `Core Editors` tab in Legendary explorer once it loads and then `Package Editor`.
 
 <img width="450" alt="2026-11-18_16h29_37" src="https://github.com/user-attachments/assets/1cec2703-7681-470c-aaf6-373e9130e9fa" />
 
-Once that opens go to File > Create new > New empty package or alternatively press Ctrl + N
+Once that opens go to `File > Create new > New empty package` or alternatively press `Ctrl + N`
 
 <img width="450" alt="2026-11-18_16h39_25" src="https://github.com/user-attachments/assets/ff21c0a0-58c7-4e3a-82a0-84276d31a85e" />
 
@@ -75,7 +71,7 @@ Choose the game you're making the texture override for, in this example Legendar
 
 <img width="450" alt="2026-11-18_16h40_41" src="https://github.com/user-attachments/assets/ff5a677b-383b-4823-9f56-65d85db56565" />
 
-Direct the explorer to your DLC mods CookedPCConsole folder, name your new package TO_DLC_MOD_MODNAME for example mine is TO_DLC_MOD_Jeans_Dresses.
+Direct the explorer to your DLC mods CookedPCConsole folder, name your new package `TO_DLC_MOD_MODNAME` for example mine is `TO_DLC_MOD_Jeans_Dresses.`
 
 Now you will have a blank package file.
 
@@ -85,11 +81,11 @@ If you haven't yet extracted a texture, you can check [out this guide](https://g
 
 Now like in that guide we do need to use Asset Database to find a package that has the texture we want to override, so we can copy the path it uses.
 
-Go back to Legendary Explorer (don't close your package), and go to Utilities tab > Asset Database
+Go back to Legendary Explorer (don't close your package), and go to `Utilities tab > Asset Database`
 
 <img width="450" alt="2026-11-18_17h22_28" src="https://github.com/user-attachments/assets/6b4939bf-5018-4076-a944-6af63c69d114" />
 
-Switch to the textures tab and type in the search bar the name of the texture. For example for me it is HMF_ARM_CTHk_ I will be replacing the Diffuse, Norm and Specular but I don't need those names to search for the texture. Just the first part.
+Switch to the textures tab and type in the search bar the name of the texture. For example for me it is `HMF_ARM_CTHk_` I will be replacing the Diffuse, Norm and Specular but I don't need those names to search for the texture. Just the first part.
 
 Select the texture in the left panel
 - Optionally click Toggle Texture Rendering if you want to double check it is correct texture
@@ -100,10 +96,86 @@ Now right click one of the packages in the right panel and open usage.
 
 <img width="319" alt="2026-11-18_17h32_17" src="https://github.com/user-attachments/assets/6c0795b2-2456-4d69-9c2e-08d9bcad479e" />
 
-By choosing open usage it should auto go to the correct texture in the folder(s) it is nested in. As seen in the below image. So you want both your package and the one we just opened side by side. Drag the very first folder in this case CTHk over to the uppermost thing in your new package TO_DLC_MOD_MODNAME and with the pop up select Add only
+By choosing open usage it should auto go to the correct texture in the folder(s) it is nested in. As seen in the below image. So you want both your package and the one we just opened side by side. Drag the very first folder in this case CTHk over to the uppermost thing in your new package `TO_DLC_MOD_MODNAME` and with the pop up select Add only
 
 <img width="1200" alt="2026-11-18_17h33_18" src="https://github.com/user-attachments/assets/2604b11b-e1ba-4493-a568-31917bdb0a93" />
 
-Repeat for other nested folder(s) if there is more than one to get to the texture you are editing. In this case there is only CTHk, one you have all your folders you copy over the textures you are editing. If you are only editing the Diff then you only copy that over.
+Repeat for other nested folder(s) if there is more than one to get to the texture you are editing. In this case there is only `CTHk`, one you have all your folders you copy over the textures you are editing. If you are only editing the Diff then you only copy that over.
 
 <img width="1200" alt="2026-11-18_17h35_47" src="https://github.com/user-attachments/assets/4714eacf-9c7a-47a1-af5e-c5963dc55103" />
+
+Once finished, select the texture you want to override in your package. Then go to the texture tab and click `Import from File`
+
+<img width="1354" alt="2026-11-18_18h57_51" src="https://github.com/user-attachments/assets/52e21fad-25cb-4fec-a087-bad0409c1d0c" />
+
+Press OK in the next pop up if a new dlc mod, if you already have textures in your mod it should technically auto select the correct tfc but if not find it in the drop down.
+
+<img width="601" alt="2026-11-18_18h58_04" src="https://github.com/user-attachments/assets/fa6cea5f-b72d-4c43-8aaa-a76ef7469b4f" />
+
+Now navigate to your new texture and click open. If you have no texture mods yet in your mod it should come up with the below pop up auto filled with the name of your DLC mod. Press OK
+
+<img width="650" alt="2026-11-18_19h04_36" src="https://github.com/user-attachments/assets/83efaa6c-5137-4fac-b0c7-49afd46534b3" />
+
+You might get a popup like this, it is ok to close this. It is just telling you what it did if the format doesn't support something. Your texture should still be ok though.
+
+<img width="450" alt="2026-11-18_19h06_25" src="https://github.com/user-attachments/assets/6bb02c0b-b587-485f-a1c2-0c14572cb7df" />
+
+Repeat if you have more than one texture to replace until you have replaced them all.
+
+### Setting up the m3to json for Manual
+
+Create a new text file, and rename it `TextureOverride-DLC_MOD_MODNAME.m3to` for example mine is `TextureOverride-DLC_MOD_Jeans_Dresses.m3to`
+
+Open it in the program you want to use. 
+
+If you have just one texture that you are overriding then you want something like this:
+
+```jsonc
+{
+    "game":"LE2", // Game your texture is for
+    "textures":[
+        {
+        "sourcepackage":"TO_DLC_MOD_Jeans_Dresses.pcc", // name of your new package
+        "textureifp":"CTHk.HMF_ARM_CTHk_Diff" // the path to your texture and the texture name. 
+         // so in this case Folder.TextureName
+        }
+    ]
+}
+```
+Example when editing the Diff, Norm and Spec:
+
+```jsonc
+{
+    "game":"LE2",
+    "textures":[
+        {
+        "sourcepackage":"TO_DLC_MOD_Jeans_Dresses.pcc",
+        "textureifp":"CTHk.HMF_ARM_CTHk_Diff"
+        },
+        {
+        "sourcepackage":"TO_DLC_MOD_Jeans_Dresses.pcc",
+        "textureifp":"CTHk.HMF_ARM_CTHk_Norm"
+        },
+        {
+        "sourcepackage":"TO_DLC_MOD_Jeans_Dresses.pcc",
+        "textureifp":"CTHk.HMF_ARM_CTHk_Spec"
+        },
+    ]
+}
+```
+
+So for every texture you are editing in the pcc, you want to add to this m3to file. Add a , after the last } and then add a new block of
+
+```json
+
+        {
+        "sourcepackage":"TO_DLC_MOD_MODNAME.pcc",
+        "textureifp":"Folder.TextureName"
+        }
+```
+
+## Setting it up for more than one texture option
+
+Currently if you want to convert multiple mems to m3to you want two dlc mods setup. One that will be the mod you're using to install to the game and/or release. The second for using the converter, as currently it overrides any m3to's in the dlc folder.
+
+
