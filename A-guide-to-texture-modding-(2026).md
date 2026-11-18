@@ -19,6 +19,8 @@ So this guide will:
 
 Currently if you want to convert multiple mems to m3to you want two dlc mods setup. One that will be the mod you're using to install to the game and/or release. The second for using the converter, as currently it overrides any m3to's in the dlc folder.
 
+However if you're only converting one mod to m3to you are fine with one dlc mod.
+
 To use the converter you need to activate developer mode in ME3Tweaks Mod Manager by going to Actions > Settings > Clicking Developer Mode.
 
 <img width="350" alt="2026-11-10_16h22_26" src="https://github.com/user-attachments/assets/be623cc9-1a47-4ceb-92ac-776d9390038b" />
