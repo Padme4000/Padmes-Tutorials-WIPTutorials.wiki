@@ -11,7 +11,7 @@ So this guide will:
 
 - ME3Tweaks Mod Manager
 - a DLC mod for the game you're making the M3TO textures for
-  - you can learn how to set one up [here](https://github.com/Padme4000/Padmes-Tutorials-WIPTutorials/wiki/Creating-your-DLC-Mod)
+  - you can learn how to set one up [here](https://github.com/ME3Tweaks/LegendaryExplorer/wiki/How-to-create-your-DLC-mod-base)
 - The MEM mods you wish to convert if you are converting
 - Textures ready if you are creating a m3to from scratch
 
@@ -54,5 +54,17 @@ If you have the texture already installed you can press Skip Install otherwise c
 <img width="450" alt="2026-11-16_17h30_43" src="https://github.com/user-attachments/assets/967a4f09-1207-4603-828f-8496d7f8fc34" />
 
 Then wait for the conversion to finish.
+
+If you are making more than one conversion copy the created files into your other DLC mod.
+
+## Creating a M3TO from Scratch
+
+For this we want to make our package where your textures will be stored. In Me3TweaksModManager go to Tools > Legendary Explorer (Stable)
+
+<img width="669" height="595" alt="2026-11-18_16h26_38" src="https://github.com/user-attachments/assets/6818c273-8d61-4904-b4d6-19a2f37f9cf6" />
+
+Next you want to go to Core Editors in Legendary explorer once it loads and then Package Editor.
+
+<img width="978" height="829" alt="2026-11-18_16h29_37" src="https://github.com/user-attachments/assets/1cec2703-7681-470c-aaf6-373e9130e9fa" />
 
 
