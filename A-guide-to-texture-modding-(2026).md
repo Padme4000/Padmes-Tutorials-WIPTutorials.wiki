@@ -159,7 +159,7 @@ Example when editing the Diff, Norm and Spec:
         {
         "sourcepackage":"TO_DLC_MOD_Jeans_Dresses.pcc",
         "textureifp":"CTHk.HMF_ARM_CTHk_Spec"
-        },
+        }
     ]
 }
 ```
