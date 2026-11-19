@@ -1,8 +1,8 @@
-A quick place to glance at 
+A quick place to glance at for some of the acronyms in the game files.
 
 # Asset Names
 
-## Race
+## Race/Faction
 
 |  Acronym | What it means |
 | ---------- | --------- |
@@ -10,7 +10,12 @@ A quick place to glance at
 | HMM | Human Male |
 | ASA | Asari |
 | TUR | Turian |
-| 
+| KRO | Krogan |
+| QRN | Quarian |
+| ALN | Vorcha |
+| GTH | Geth |
+| BAT | Batarian |
+| CRB | Cerberus |
 
 ## Outfits/Armour
 
@@ -19,7 +24,12 @@ A quick place to glance at
 | TOR | Torso |
 | SLV | Sleeve |
 | LEG | Leg |
-| CTH | |
+| CTH | Used for non Armour |
+| HVY | Heavy |
+| MED | Medium |
+| LGT | Light |
+| NH | No Helmet |
+| HGR | Helmet |
 | SHP | Shepard |
 
 # Squadmates/NPCs
