@@ -85,6 +85,13 @@ The character lists will not list absolutely everyone, only really ones with the
 | EDI        | EDI      | EDI         |
 | Samara//Morinth* | Samara | SAM |
 | Miranda | Miranda | MIR/Miranda |
+| Mordin | Mordin | Mordin |
+| Legion | GthLeg/Legion | LGN |
+| Thane | Thane | THN |
+| Grunt | KroGru/Grunt | GNT |
+| Jacob | CerJcb/Jacob | JCB |
+| Kasumi | Kasumi | KSM |
+| Zaeed | Zaeed | Zad/Zaeed |
 | Jack       | Jack     | JCK/Jack    |
 | Aria       | Aria     | ARA/Aria    |
 | Cortez     | Cortez   | N/A         |
