@@ -26,7 +26,7 @@ The character lists will not list absolutely everyone, only really ones with the
 
 ## LE1
 
-| Character  | Package   | LE1 CMT Patch |
+| Character  | Package   | LE1 CMTY Patch |
 | ---------- | --------- | ----------- |
 | Ashley | HumanFemale_Hench | Ashley |
 | Kaidan | HumanMale_Hench | Kaidan |
