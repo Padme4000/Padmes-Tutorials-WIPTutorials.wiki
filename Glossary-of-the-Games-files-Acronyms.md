@@ -8,8 +8,10 @@ A quick place to glance at for some of the acronyms in the game files.
 | ---------- | --------- |
 | HMF | Human Female |
 | HMM | Human Male |
+| HMN | Human Gender Neutral |
 | ASA | Asari |
 | TUR | Turian |
+| TUF | Turian Female |
 | KRO | Krogan |
 | QRN | Quarian |
 | ALN | Vorcha |
@@ -23,8 +25,10 @@ A quick place to glance at for some of the acronyms in the game files.
 | ---------- | --------- |
 | TOR | Torso |
 | SLV | Sleeve |
+| SLD | Shoulder |
 | LEG | Leg |
 | CTH | Used for non Armour |
+| NKD | Mostly Skin Showing |
 | HVY | Heavy |
 | MED | Medium |
 | LGT | Light |
@@ -58,12 +62,14 @@ The character lists will not list absolutely everyone, only really ones with the
 | Jacob      | Leading   | JCB/Jacob   |
 | Legion     | Geth      | LEG/Legion  |
 | Garrus     | Garrus    | GAR/Garrus  |
-| Samara     | Mystic    | Sam/Samara  |
+| Samara/Morinth*     | Mystic    | Sam/Samara  |
 | Mordin     | Professor | MOR/Mordin  |
 | Tali       | Tali      | TLI/Tali    |
 | Kasumi     | Thief     | KSM/Kasumi  |
 | Zaeed      | Veteran   | Zad/Zaeed   |
 | Miranda    | Vixen     | Mir/Miranda |
+
+*Morinth uses the same assets as Samara
 
 ## LE3
 
@@ -77,6 +83,8 @@ The character lists will not list absolutely everyone, only really ones with the
 | Javik      | Prothean | Prn/Pro     |
 | Tali       | Tali     | TLI/Tali    |
 | EDI        | EDI      | EDI         |
+| Samara//Morinth* | Samara | SAM |
+| Miranda | Miranda | MIR/Miranda |
 | Jack       | Jack     | JCK/Jack    |
 | Aria       | Aria     | ARA/Aria    |
 | Cortez     | Cortez   | N/A         |
