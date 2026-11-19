@@ -6,9 +6,11 @@ A quick place to glance at
 
 |  Acronym | What it means |
 | ---------- | --------- |
-|    HMF     | Human Female |
-|    HMM     | Human Male |
-|    ASA     | Asari |
+| HMF | Human Female |
+| HMM | Human Male |
+| ASA | Asari |
+| TUR | Turian |
+| 
 
 ## Outfits/Armour
 
@@ -17,7 +19,7 @@ A quick place to glance at
 | TOR | Torso |
 | SLV | Sleeve |
 | LEG | Leg |
-| CTH | Casuals |
+| CTH | |
 | SHP | Shepard |
 
 # Squadmates/NPCs
@@ -30,6 +32,11 @@ The character lists will not list absolutely everyone, only really ones with the
 | ---------- | --------- | ----------- |
 | Ashley | HumanFemale_Hench | Ashley |
 | Kaidan | HumanMale_Hench | Kaidan |
+| Garrus | Turian_Hench | Garrus |
+| Tali | Quarian_Hench | Tali |
+| Liara | Asari_Hench | Liara |
+| Wrex | Krogan_Hench | Wrex |
+| Joker | Pilot_Hench | Joker |
 
 ## LE2
 
