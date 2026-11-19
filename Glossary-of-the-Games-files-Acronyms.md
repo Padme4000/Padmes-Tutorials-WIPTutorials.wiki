@@ -83,6 +83,11 @@ The character lists will not list absolutely everyone, only really ones with the
 | Javik      | Prothean | Prn/Pro     |
 | Tali       | Tali     | TLI/Tali    |
 | EDI        | EDI      | EDI         |
+| Cortez     | Cortez   | N/A         |
+| Brooks     | Femme    | FTL         |
+| Joker      | Joker    | Joker       |
+| Anderson   | Anderson | Anderson    |
+| Hackett    | Hackett  | Hackett     |
 | Samara//Morinth* | Samara | SAM |
 | Miranda | Miranda | MIR/Miranda |
 | Mordin | Mordin | Mordin |
@@ -94,8 +99,5 @@ The character lists will not list absolutely everyone, only really ones with the
 | Zaeed | Zaeed | Zad/Zaeed |
 | Jack       | Jack     | JCK/Jack    |
 | Aria       | Aria     | ARA/Aria    |
-| Cortez     | Cortez   | N/A         |
-| Brooks     | Femme    | FTL         |
-| Joker      | Joker    | Joker       |
-| Anderson   | Anderson | Anderson    |
-| Hackett    | Hackett  | Hackett     |
+
+*Morinth uses the same assets as Samara
