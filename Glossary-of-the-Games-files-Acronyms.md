@@ -52,7 +52,7 @@ A quick place to glance at for some of the acronyms in the game files.
 | SPEC/SPWR | Specular/Specular Power | Very often these are both spec and spwr regardless if their name ends in Spec or SPWR. |
 | NORM | Normal | fakes extra detail, usually created via a higher poly mesh to be used on a lower poly mesh |
 | TNT/Tint | Tints | This texture is used when an asset can be tinted via materials. |
-| Strp | Stripes | this is technically another form of a tint map. And sometimes is used in the texture name alongside Tnt |
+| Strp | Strips | this is technically another form of a tint map. And sometimes is used in the texture name alongside Tnt |
 
 
 # Squadmates/NPCs
