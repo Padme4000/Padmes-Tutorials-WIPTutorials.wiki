@@ -2,11 +2,23 @@ A quick place to glance at
 
 # Asset Names
 
-|  Acronym | Package |
+## Race
+
+|  Acronym | What it means |
 | ---------- | --------- |
 |    HMF     | Human Female |
 |    HMM     | Human Male |
 |    ASA     | Asari |
+
+## Outfits/Armour
+
+|  Acronym | What it means |
+| ---------- | --------- |
+| TOR | Torso |
+| SLV | Sleeve |
+| LEG | Leg |
+| CTH | Casuals |
+| SHP | Shepard |
 
 # Squadmates/NPCs
 
