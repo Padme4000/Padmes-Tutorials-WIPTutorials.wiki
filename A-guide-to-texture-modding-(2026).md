@@ -7,6 +7,10 @@ So this guide will:
   - Those steps also can work for users wanting to convert a mod for personal use. Though do NOT release anything you make if you do NOT have permission for it.
 - go over steps on creating texture mods with the new format without an MEM base.
 
+If you have a mod in the MEM format, it is much better to use the auto converter method than the manual method. This is due to a huge quality loss for dxt1/5 when using the manual texture override method to create the files. 
+
+It is also completely valid to first create your mods as MEMs if that is your preferred method, even without taking the above into account. I just suggest releasing as a texture override rather than an MEM.
+
 ## What you need
 
 - ME3Tweaks Mod Manager
