@@ -152,7 +152,7 @@ Then click on `Save all changes`
 
 Repeat for each texture in your package.
 
-<img width="1359" height="892" alt="2026-11-30_22h52_56" src="https://github.com/user-attachments/assets/a9bbb43e-a297-494a-9523-fc3630b9a039" />
+<img width="600" alt="2026-11-30_22h52_56" src="https://github.com/user-attachments/assets/a9bbb43e-a297-494a-9523-fc3630b9a039" />
 
 When you're done the next step is setting up your m3to json.
 
@@ -207,8 +207,43 @@ So for every texture you are editing in the pcc, you want to add to this m3to fi
         }
 ```
 
+## Setting up your moddesc.ini for the Texture Override asi
+
+This is a quick edit so you can do so via opening your moddesc.ini in your editor of choice. You can find it next to your DLC_MOD_YOURMODNAME folder.
+
+And add below the [CUSTOMDLC] section:
+```json
+[ASIMODS]
+asimodstoinstall = ((GroupID=89))
+```
+<img width="364" alt="2026-11-30_23h11_33" src="https://github.com/user-attachments/assets/9caf4ab6-3543-4ce7-a34b-6055f3987286" />
+
 ## Setting it up for more than one texture option
 
-Currently if you want to convert multiple mems to m3to you want two dlc mods setup. One that will be the mod you're using to install to the game and/or release. The second for using the converter, as currently it overrides any m3to's in the dlc folder.
+Currently if you want to auto convert multiple mems to m3to you want two dlc mods setup. One that will be the mod you're using to install to the game and/or release. The second for using the converter, as currently it overrides any m3to's in the dlc folder.
+
+If you're creating the files manually, you do not need two dlc mods to set this up.
+
+### Setting up your DLC mod for the options.
+
+In your installation/release DLC mod create a folder to house your options. You can in fact call it options. This folder will sit next to your DLC_MOD_YOURMODNAME folder.
+
+<img width="291" alt="2026-11-30_23h09_14" src="https://github.com/user-attachments/assets/f2df4e56-e7d1-406f-be1b-9a2a35ee6f6f" />
+
+In this folder make folders for each option you are making.
+
+Such as for my mod:
+
+<img width="314" alt="2026-11-30_23h09_20" src="https://github.com/user-attachments/assets/96cbc488-33c2-4eb5-8677-53a764d3aa63" />
+
+### Setting up the files in your options
+
+This step assumes you already have your manual or auto converted MEM to m3to setup and ready to go.
+
+Copy your `TextureOverride-DLC_MOD_YOURMODNAME.m3to` and `TO_DLC_MOD_YOURMODNAME.pcc` into the option folder it applies to.
+
+In my case I copy it the folder called Black as it is my Black jeans dress retexture.
+
+
 
 
