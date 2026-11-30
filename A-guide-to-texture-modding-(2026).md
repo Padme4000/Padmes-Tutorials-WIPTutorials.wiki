@@ -203,7 +203,7 @@ So for every texture you are editing in the pcc, you want to add to this m3to fi
 
         {
         "sourcepackage":"TO_DLC_MOD_MODNAME.pcc",
-        "textureifp":"Folder.TextureName"
+        "textureifp":"Package.Package.TextureName"
         }
 ```
 
