@@ -15,7 +15,7 @@ So this guide will:
 - The MEM mods you wish to convert if you are converting
 - Textures ready if you are creating a m3to from scratch
 
-## Converting an MEM to M3TO
+# Converting an MEM to M3TO
 
 To use the converter you need to activate developer mode in ME3Tweaks Mod Manager by going to `Actions > Settings > Clicking Developer Mode.`
 
@@ -53,7 +53,7 @@ Then wait for the conversion to finish.
 
 If you are making more than one conversion copy the created files into your other DLC mod.
 
-## Creating a M3TO from Scratch
+# Creating a M3TO from Scratch
 
 For this we want to make our package where your textures will be stored. In Me3TweaksModManager go to `Tools > Legendary Explorer (Stable)`
 
@@ -156,7 +156,7 @@ Repeat for each texture in your package.
 
 When you're done the next step is setting up your m3to json.
 
-### Setting up the m3to json for Manual
+## Setting up the m3to json for Manual
 
 Create a new text file, and rename it `TextureOverride-NAME.m3to` for example mine is `TextureOverride-DLC_MOD_Jeans_Dresses.m3to` though it doesn't have to be named after the DLC_MOD. It can be whatever you want, I just name it after that as it is just easier to do.
 
@@ -207,7 +207,7 @@ So for every texture you are editing in the pcc, you want to add to this m3to fi
         }
 ```
 
-## Setting up your moddesc.ini for the Texture Override asi
+# Setting up your moddesc.ini for the Texture Override asi
 
 This is a quick edit so you can do so via opening your moddesc.ini in your editor of choice. You can find it next to your DLC_MOD_YOURMODNAME folder.
 
@@ -218,13 +218,13 @@ asimodstoinstall = ((GroupID=89))
 ```
 <img width="364" alt="2026-11-30_23h11_33" src="https://github.com/user-attachments/assets/9caf4ab6-3543-4ce7-a34b-6055f3987286" />
 
-## Setting it up for more than one texture option
+# Setting it up for more than one texture option
 
 Currently if you want to auto convert multiple mems to m3to you want two dlc mods setup. One that will be the mod you're using to install to the game and/or release. The second for using the converter, as currently it overrides any m3to's in the dlc folder.
 
 If you're creating the files manually, you do not need two dlc mods to set this up.
 
-### Setting up your DLC mod for the options.
+## Setting up your DLC mod for the options.
 
 In your installation/release DLC mod create a folder to house your options. You can in fact call it options. This folder will sit next to your DLC_MOD_YOURMODNAME folder.
 
@@ -236,14 +236,37 @@ Such as for my mod:
 
 <img width="314" alt="2026-11-30_23h09_20" src="https://github.com/user-attachments/assets/96cbc488-33c2-4eb5-8677-53a764d3aa63" />
 
-### Setting up the files in your options
-
-This step assumes you already have your manual or auto converted MEM to m3to setup and ready to go.
+This next bit assumes you already have your manual or auto converted MEM to m3to setup and ready to go.
 
 Copy your `TextureOverride-DLC_MOD_YOURMODNAME.m3to` and `TO_DLC_MOD_YOURMODNAME.pcc` into the option folder it applies to.
 
-In my case I copy it the folder called Black as it is my Black jeans dress retexture.
+In my case I copy them into the folder called Black as it is my Black jeans dress retexture.
 
+## Using the Converter
 
+You want to repeat the converter steps, but make sure to target the DLC mod you are not planning on installing. Then repeat the steps of copying into the option folders you make.
 
+## Manually Creating the Options
+
+If you are creating options for the same texture, like for instance my mod is different retextures of the N7 dress. So different colour options of a Jeans variant of the dress I did.
+
+All you need to do is open the `pcc` in the `CookedPCConsole` folder again and import the texture that is **different **. You do **not** need to reimport the textures that don't change across versions.
+
+Repeat the steps of copying into the options folders you created.
+
+### Setting up the moddesc for your options
+
+Now this is where we don't manually edit the moddesc.ini and instead use the editor for it in `ME3TweaksModManager.`
+
+Right click our mod and go to `Moddesc.ini Editor`
+
+<img width="450" alt="2026-11-30_23h28_11" src="https://github.com/user-attachments/assets/ce51df82-dacb-427f-8249-ed6bae9bc46a" />
+
+This is then what will pop up, with some of the information you filled in when setting up your DLC mod.
+
+<img width="600" alt="2026-11-30_23h28_56" src="https://github.com/user-attachments/assets/b8cc8b1d-662f-4e41-9727-dd0990e943bd" />
+
+We want the `Alternate DLC (Custom DLC) tab.
+
+<img width="600" alt="2026-11-30_23h29_40" src="https://github.com/user-attachments/assets/dd75ecd1-c971-4645-9dd4-7c769987d849" />
 
