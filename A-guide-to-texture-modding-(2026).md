@@ -100,7 +100,23 @@ By choosing open usage it should auto go to the correct texture in the folder(s)
 
 <img width="1200" alt="2026-11-18_17h33_18" src="https://github.com/user-attachments/assets/2604b11b-e1ba-4493-a568-31917bdb0a93" />
 
-Repeat for other nested folder(s) if there is more than one to get to the texture you are editing. In this case there is only `CTHk`, one you have all your folders you copy over the textures you are editing. If you are only editing the Diff then you only copy that over.
+Now in this case we only have `CTHk` however when looking at the textures `Metadata` tab we can see the `In-Memory Path` says `BIOG_HMF_ARM_CTH_R.CTHk.HMF_ARM_CTHk_Diff`
+
+<img width="565" alt="image" src="https://github.com/user-attachments/assets/353c6f85-f1a4-4040-b588-ff3060895515" />
+
+So what we first want to do is rename the folder we just copied over to `BIOG_HMF_ARM_CTH_R` in the same Metadata tab, when you have the new name in hit enter key then this should pop up:
+
+<img width="425" alt="2026-11-30_22h37_52" src="https://github.com/user-attachments/assets/b2756a31-3210-4956-8f63-3f9c2b5f1929" />
+
+Press OK.
+
+<img width="348" alt="2026-11-30_22h38_36" src="https://github.com/user-attachments/assets/43cc0452-8cbd-4846-8505-206d09fac57c" />
+
+Then make sure to click save before moving away from the Metadata tab.
+
+Repeat for other nested folder(s) if there is more than one to get to the texture you are editing. Once you have all your folders you copy over the textures you are editing. If you are only editing the Diff then you only copy that over.
+
+Please ignore that the `BIOG_HMF_ARM_CTH_R` isn't yet here, I was going to make it a final step, but realised that was just complicating things.
 
 <img width="1200" alt="2026-11-18_17h35_47" src="https://github.com/user-attachments/assets/4714eacf-9c7a-47a1-af5e-c5963dc55103" />
 
@@ -136,6 +152,10 @@ Then click on `Save all changes`
 
 Repeat for each texture in your package.
 
+<img width="1359" height="892" alt="2026-11-30_22h52_56" src="https://github.com/user-attachments/assets/a9bbb43e-a297-494a-9523-fc3630b9a039" />
+
+When you're done the next step is setting up your m3to json.
+
 ### Setting up the m3to json for Manual
 
 Create a new text file, and rename it `TextureOverride-NAME.m3to` for example mine is `TextureOverride-DLC_MOD_Jeans_Dresses.m3to` though it doesn't have to be named after the DLC_MOD. It can be whatever you want, I just name it after that as it is just easier to do.
@@ -150,8 +170,7 @@ If you have just one texture that you are overriding then you want something lik
     "textures":[
         {
         "sourcepackage":"TO_DLC_MOD_Jeans_Dresses.pcc", // name of your new package
-        "textureifp":"CTHk.HMF_ARM_CTHk_Diff" // the path to your texture and the texture name. 
-         // so in this case Folder.TextureName
+        "textureifp":"BIOG_HMF_ARM_CTH_R.CTHk.HMF_ARM_CTHk_Diff" // the path to your texture and the texture name. 
         }
     ]
 }
@@ -164,15 +183,15 @@ Example when editing the Diff, Norm and Spec:
     "textures":[
         {
         "sourcepackage":"TO_DLC_MOD_Jeans_Dresses.pcc",
-        "textureifp":"CTHk.HMF_ARM_CTHk_Diff"
+        "textureifp":"BIOG_HMF_ARM_CTH_R.CTHk.HMF_ARM_CTHk_Diff"
         },
         {
         "sourcepackage":"TO_DLC_MOD_Jeans_Dresses.pcc",
-        "textureifp":"CTHk.HMF_ARM_CTHk_Norm"
+        "textureifp":"BIOG_HMF_ARM_CTH_R.CTHk.HMF_ARM_CTHk_Norm"
         },
         {
         "sourcepackage":"TO_DLC_MOD_Jeans_Dresses.pcc",
-        "textureifp":"CTHk.HMF_ARM_CTHk_Spec"
+        "textureifp":"BIOG_HMF_ARM_CTH_R.CTHk.HMF_ARM_CTHk_Spec"
         }
     ]
 }
