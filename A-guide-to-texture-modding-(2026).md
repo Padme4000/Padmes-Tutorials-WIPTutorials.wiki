@@ -271,7 +271,7 @@ Right click our mod and go to `Moddesc.ini Editor`
 
 This is then what will pop up, with some of the information you filled in when setting up your DLC mod.
 
-<img width="800" alt="2026-11-30_23h28_56" src="https://github.com/user-attachments/assets/b8cc8b1d-662f-4e41-9727-dd0990e943bd" />
+<img width="1000" alt="2026-11-30_23h28_56" src="https://github.com/user-attachments/assets/b8cc8b1d-662f-4e41-9727-dd0990e943bd" />
 
 We want the `Alternate DLC (Custom DLC) tab. Click the `Add new Alternate DLC` button.
 
