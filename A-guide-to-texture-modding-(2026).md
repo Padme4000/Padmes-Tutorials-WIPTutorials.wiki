@@ -234,7 +234,10 @@ In your installation/release DLC mod create a folder to house your options. You 
 
 <img width="291" alt="2026-11-30_23h09_14" src="https://github.com/user-attachments/assets/f2df4e56-e7d1-406f-be1b-9a2a35ee6f6f" />
 
-In this folder make folders for each option you are making.
+In this folder make folders for each option you are making. If your mod will have several different options for different retextures you can make nested folders. Such as:
+
+- `Options\KasumiDress\Jeans\Black`
+- `Options\N7Dress\Jeans\Black`
 
 Such as for my mod:
 
@@ -268,9 +271,48 @@ Right click our mod and go to `Moddesc.ini Editor`
 
 This is then what will pop up, with some of the information you filled in when setting up your DLC mod.
 
-<img width="600" alt="2026-11-30_23h28_56" src="https://github.com/user-attachments/assets/b8cc8b1d-662f-4e41-9727-dd0990e943bd" />
+<img width="800" alt="2026-11-30_23h28_56" src="https://github.com/user-attachments/assets/b8cc8b1d-662f-4e41-9727-dd0990e943bd" />
 
-We want the `Alternate DLC (Custom DLC) tab.
+We want the `Alternate DLC (Custom DLC) tab. Click the `Add new Alternate DLC` button.
 
-<img width="600" alt="2026-11-30_23h29_40" src="https://github.com/user-attachments/assets/dd75ecd1-c971-4645-9dd4-7c769987d849" />
+<img width="800" alt="2026-11-30_23h29_40" src="https://github.com/user-attachments/assets/dd75ecd1-c971-4645-9dd4-7c769987d849" />
 
+Click the name to expand
+
+<img width="657" alt="2026-12-01_10h58_40" src="https://github.com/user-attachments/assets/7e6d985d-2e14-45ce-8906-87951b5d7c9a" />
+
+Now you want to start filling in information.
+
+Change ModOperation from `OP_Nothing` to `OP_ADD_FOLDERFILES_TO_CUSTOMDLC`
+
+<img width="450" alt="2026-12-01_11h00_12" src="https://github.com/user-attachments/assets/5582bd67-a241-4f60-b584-8b51d2091c28" />
+
+- Condition - COND_MANUAL
+  - this means that the user has to pick the option they want to use
+- ModAltDLC
+  - this will be the path to your option folder in the example below it is `Options\Black`
+- ModDestDLC
+  - this is your mods CookedPCConsole folder. So `DLC_MOD_YOURMODNAME\CookedPCConsole` in the example below it is `DLC_MOD_Jeans_Dresses\CookedPCConsole`
+- FriendlyName
+  - this is the name users see. So for mine I named it `Jeans Dresses - Black` to define what the texture is but also what colour since my mod includes different colour options.
+- Description
+  -  the description of the option. You can use it to explain what the option is in further detail.
+- CheckedByDefault
+  - so when making options you want this set to `true` for the option you want to be the default install option. Only one in each group can be set to `true`.
+- OptionGroup
+  - this is what defines what is in each group. For every option in the same group they need to have the same `OptionGroup` name. 
+  - So if you are making several retexture options for one mesh it is best to make them into `OptionGroup`s one for each group. For example all my jeans dresses because they retexture the same mesh all use the `Jeans Dresses` `OptionGroup`
+
+<img width="533" height="542" alt="2026-12-01_11h02_50" src="https://github.com/user-attachments/assets/6fcc2f27-0027-4a05-8ca3-1c785b05d0cb" />
+
+Repeat for every option, though if you're making something where you have multiple options for retexturing same mesh such as me with the jeans dresses instead of clicking the `Add new Alternate DLC` button again you can click the clone button.
+
+<img width="498" alt="2026-12-01_11h12_21" src="https://github.com/user-attachments/assets/1714e6d8-637d-4b7e-8d55-cd96563217fc" />
+
+<img width="443" alt="2026-12-01_11h13_03" src="https://github.com/user-attachments/assets/31d977b5-f1be-44d0-95a8-41f4e69b92ce" />
+
+Then update the information, as you can see it says 2 but once you update the name it will update that.
+
+<img width="564" alt="2026-12-01_11h15_00" src="https://github.com/user-attachments/assets/f78f908f-96b0-4a89-a105-c91101f95738" />
+
+Repeat until you have all your options. Making sure to turn off `CheckedByDefault` from true to blank or false on all but one option in each `OptionGroup`
